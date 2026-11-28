@@ -1,0 +1,64 @@
+# Every Monday 09:00 IST (03:30 UTC): picks this week's problem of the week, writes the summary of the
+# week that just ended (weekly/<YYYY>-W<ww>.md), regenerates the progress pages, pushes with the deploy
+# key, then opens a GitHub issue (label "weekly") with the summary using the workflow's own token.
+# Safe to run again from the Actions tab: the pick and an existing summary are kept, and the issue is
+# only opened when the summary was written by this run.
+name: Weekly
+
+on:
+  schedule:
+    - cron: '30 3 * * 1'
+  workflow_dispatch:
+
+# No concurrency group on purpose (same as the other bot workflows): runs that race for main retry the push.
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    environment: main-writer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          # Deploy key (environment secret, main only) that is allowed to push to the protected main.
+          ssh-key: ${{ secrets.PROGRESS_DEPLOY_KEY }}
+      - uses: dart-lang/setup-dart@v1
+      - run: dart pub get
+      - name: Pick, summarise, update progress, push
+        id: weekly
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          OUT="$RUNNER_TEMP/weekly.out"
+          for attempt in 1 2 3 4 5 6; do
+            git fetch -q origin main
+            git checkout -q -B main origin/main
+            : > "$OUT"
+            dart run tool/ci/weekly.dart --output "$OUT" --issue-body "$RUNNER_TEMP/issue.md"
+            dart run tool/progress.dart
+            git add -A  # only our tools changed files here (no contributor code runs in this job)
+            if git diff --cached --quiet; then
+              echo "Nothing changed."; cat "$OUT" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            git commit -q -m "chore: weekly summary and problem of the week [skip ci]"
+            if git push -q origin main; then
+              cat "$OUT" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            echo "Push failed (main moved?), retrying…"; sleep $((RANDOM % 10 + 3))
+          done
+          exit 1
+      - name: Open the weekly issue
+        if: steps.weekly.outputs.created == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEEK: ${{ steps.weekly.outputs.week }}
+        run: |
+          gh label create weekly --repo "$GITHUB_REPOSITORY" --color 0E8A16 \
+            --description "Weekly summary" 2>/dev/null || true
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Weekly summary $WEEK" --label weekly \
+            --body-file "$RUNNER_TEMP/issue.md"

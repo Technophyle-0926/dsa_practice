@@ -1,0 +1,487 @@
+[
+ {
+  "a": "Technophyle-0926",
+  "b": "ravi-k",
+  "shared": 18,
+  "aWins": 8,
+  "bWins": 7,
+  "ties": 3,
+  "problems": [
+   {
+    "path": "01_logic_building/01_basic/01_check_even_or_odd",
+    "aUs": 62249,
+    "bUs": 809
+   },
+   {
+    "path": "01_logic_building/01_basic/03_sum_of_naturals",
+    "aUs": 21723,
+    "bUs": 89681
+   },
+   {
+    "path": "01_logic_building/01_basic/05_swap_two_numbers",
+    "aUs": 31032,
+    "bUs": 84398
+   },
+   {
+    "path": "03_array/01_basic/02_leaders_in_an_array",
+    "aUs": 61242,
+    "bUs": 16
+   },
+   {
+    "path": "03_array/01_basic/05_reverse_an_array",
+    "aUs": 774,
+    "bUs": 595
+   },
+   {
+    "path": "04_string/01_basic_operations/02_check_for_same",
+    "aUs": 28099,
+    "bUs": 224
+   },
+   {
+    "path": "04_string/01_basic_operations/03_search_a_character",
+    "aUs": 835,
+    "bUs": 67722
+   },
+   {
+    "path": "04_string/01_basic_operations/05_remove_a_character",
+    "aUs": 68999,
+    "bUs": 86698
+   },
+   {
+    "path": "05_hashing/01_easy/01_check_tor_subset",
+    "aUs": 89633,
+    "bUs": 842
+   },
+   {
+    "path": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+    "aUs": 890,
+    "bUs": 11565
+   },
+   {
+    "path": "12_sorting/01_easy/01_check_if_sorted",
+    "aUs": 544,
+    "bUs": 12551
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+    "aUs": 267,
+    "bUs": 108
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+    "aUs": 28819,
+    "bUs": 27743
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+    "aUs": 118,
+    "bUs": 40427
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/05_order_statistic_tree_using_fenwick_tree",
+    "aUs": 64689,
+    "bUs": 7113
+   },
+   {
+    "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+    "aUs": 318,
+    "bUs": 705
+   },
+   {
+    "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+    "aUs": 693,
+    "bUs": 77966
+   },
+   {
+    "path": "20_trie/01_problems/05_displaying_content_of_trie",
+    "aUs": 79785,
+    "bUs": 77962
+   }
+  ]
+ },
+ {
+  "a": "Technophyle-0926",
+  "b": "meera-codes",
+  "shared": 16,
+  "aWins": 6,
+  "bWins": 8,
+  "ties": 2,
+  "problems": [
+   {
+    "path": "01_logic_building/01_basic/01_check_even_or_odd",
+    "aUs": 62249,
+    "bUs": 86885
+   },
+   {
+    "path": "01_logic_building/01_basic/03_sum_of_naturals",
+    "aUs": 21723,
+    "bUs": 15584
+   },
+   {
+    "path": "03_array/01_basic/02_leaders_in_an_array",
+    "aUs": 61242,
+    "bUs": 759
+   },
+   {
+    "path": "03_array/01_basic/04_generate_all_subarrays",
+    "aUs": 67025,
+    "bUs": 17818
+   },
+   {
+    "path": "04_string/01_basic_operations/05_remove_a_character",
+    "aUs": 68999,
+    "bUs": 305
+   },
+   {
+    "path": "11_searching/01_binary_search_implementations/01_binary_search_lower_bound_and_upper_bound_in_c_plus_plus",
+    "aUs": 57593,
+    "bUs": 765
+   },
+   {
+    "path": "11_searching/01_binary_search_implementations/03_arrays_binarysearch_in_java_for_search_in_subarray",
+    "aUs": 39386,
+    "bUs": 25096
+   },
+   {
+    "path": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+    "aUs": 890,
+    "bUs": 746
+   },
+   {
+    "path": "12_sorting/01_easy/01_check_if_sorted",
+    "aUs": 544,
+    "bUs": 23645
+   },
+   {
+    "path": "17_bitwise_algorithms/01_easy/01_binary_representation",
+    "aUs": 592,
+    "bUs": 68512
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+    "aUs": 267,
+    "bUs": 43978
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+    "aUs": 118,
+    "bUs": 20292
+   },
+   {
+    "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+    "aUs": 318,
+    "bUs": 848
+   },
+   {
+    "path": "20_trie/01_problems/03_word_boggle",
+    "aUs": 80137,
+    "bUs": 813
+   },
+   {
+    "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+    "aUs": 693,
+    "bUs": 5171
+   },
+   {
+    "path": "20_trie/01_problems/05_displaying_content_of_trie",
+    "aUs": 79785,
+    "bUs": 16
+   }
+  ]
+ },
+ {
+  "a": "Technophyle-0926",
+  "b": "alexdev",
+  "shared": 9,
+  "aWins": 5,
+  "bWins": 4,
+  "ties": 0,
+  "problems": [
+   {
+    "path": "01_logic_building/01_basic/01_check_even_or_odd",
+    "aUs": 62249,
+    "bUs": 519
+   },
+   {
+    "path": "04_string/01_basic_operations/02_check_for_same",
+    "aUs": 28099,
+    "bUs": 53524
+   },
+   {
+    "path": "05_hashing/01_easy/03_check_for_equal",
+    "aUs": 58143,
+    "bUs": 488
+   },
+   {
+    "path": "17_bitwise_algorithms/01_easy/01_binary_representation",
+    "aUs": 592,
+    "bUs": 54670
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+    "aUs": 267,
+    "bUs": 10639
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+    "aUs": 28819,
+    "bUs": 686
+   },
+   {
+    "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+    "aUs": 318,
+    "bUs": 13351
+   },
+   {
+    "path": "20_trie/01_problems/03_word_boggle",
+    "aUs": 80137,
+    "bUs": 72552
+   },
+   {
+    "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+    "aUs": 693,
+    "bUs": 27379
+   }
+  ]
+ },
+ {
+  "a": "Technophyle-0926",
+  "b": "sam-lin",
+  "shared": 4,
+  "aWins": 2,
+  "bWins": 1,
+  "ties": 1,
+  "problems": [
+   {
+    "path": "03_array/01_basic/05_reverse_an_array",
+    "aUs": 774,
+    "bUs": 834
+   },
+   {
+    "path": "04_string/01_basic_operations/02_check_for_same",
+    "aUs": 28099,
+    "bUs": 738
+   },
+   {
+    "path": "04_string/01_basic_operations/04_insert_a_character",
+    "aUs": 7097,
+    "bUs": 79933
+   },
+   {
+    "path": "12_sorting/01_easy/01_check_if_sorted",
+    "aUs": 544,
+    "bUs": 31505
+   }
+  ]
+ },
+ {
+  "a": "ravi-k",
+  "b": "meera-codes",
+  "shared": 12,
+  "aWins": 4,
+  "bWins": 6,
+  "ties": 2,
+  "problems": [
+   {
+    "path": "01_logic_building/01_basic/01_check_even_or_odd",
+    "aUs": 809,
+    "bUs": 86885
+   },
+   {
+    "path": "01_logic_building/01_basic/03_sum_of_naturals",
+    "aUs": 89681,
+    "bUs": 15584
+   },
+   {
+    "path": "03_array/01_basic/02_leaders_in_an_array",
+    "aUs": 16,
+    "bUs": 759
+   },
+   {
+    "path": "04_string/01_basic_operations/05_remove_a_character",
+    "aUs": 86698,
+    "bUs": 305
+   },
+   {
+    "path": "05_hashing/01_easy/02_check_for_disjoint",
+    "aUs": 168,
+    "bUs": 84295
+   },
+   {
+    "path": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+    "aUs": 11565,
+    "bUs": 746
+   },
+   {
+    "path": "12_sorting/01_easy/01_check_if_sorted",
+    "aUs": 12551,
+    "bUs": 23645
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+    "aUs": 108,
+    "bUs": 43978
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+    "aUs": 40427,
+    "bUs": 20292
+   },
+   {
+    "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+    "aUs": 705,
+    "bUs": 848
+   },
+   {
+    "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+    "aUs": 77966,
+    "bUs": 5171
+   },
+   {
+    "path": "20_trie/01_problems/05_displaying_content_of_trie",
+    "aUs": 77962,
+    "bUs": 16
+   }
+  ]
+ },
+ {
+  "a": "ravi-k",
+  "b": "alexdev",
+  "shared": 7,
+  "aWins": 4,
+  "bWins": 2,
+  "ties": 1,
+  "problems": [
+   {
+    "path": "01_logic_building/01_basic/01_check_even_or_odd",
+    "aUs": 809,
+    "bUs": 519
+   },
+   {
+    "path": "04_string/01_basic_operations/02_check_for_same",
+    "aUs": 224,
+    "bUs": 53524
+   },
+   {
+    "path": "12_sorting/01_easy/03_sort_a_string",
+    "aUs": 402,
+    "bUs": 10486
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+    "aUs": 108,
+    "bUs": 10639
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+    "aUs": 27743,
+    "bUs": 686
+   },
+   {
+    "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+    "aUs": 705,
+    "bUs": 13351
+   },
+   {
+    "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+    "aUs": 77966,
+    "bUs": 27379
+   }
+  ]
+ },
+ {
+  "a": "ravi-k",
+  "b": "sam-lin",
+  "shared": 3,
+  "aWins": 1,
+  "bWins": 0,
+  "ties": 2,
+  "problems": [
+   {
+    "path": "03_array/01_basic/05_reverse_an_array",
+    "aUs": 595,
+    "bUs": 834
+   },
+   {
+    "path": "04_string/01_basic_operations/02_check_for_same",
+    "aUs": 224,
+    "bUs": 738
+   },
+   {
+    "path": "12_sorting/01_easy/01_check_if_sorted",
+    "aUs": 12551,
+    "bUs": 31505
+   }
+  ]
+ },
+ {
+  "a": "meera-codes",
+  "b": "alexdev",
+  "shared": 6,
+  "aWins": 3,
+  "bWins": 3,
+  "ties": 0,
+  "problems": [
+   {
+    "path": "01_logic_building/01_basic/01_check_even_or_odd",
+    "aUs": 86885,
+    "bUs": 519
+   },
+   {
+    "path": "17_bitwise_algorithms/01_easy/01_binary_representation",
+    "aUs": 68512,
+    "bUs": 54670
+   },
+   {
+    "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+    "aUs": 43978,
+    "bUs": 10639
+   },
+   {
+    "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+    "aUs": 848,
+    "bUs": 13351
+   },
+   {
+    "path": "20_trie/01_problems/03_word_boggle",
+    "aUs": 813,
+    "bUs": 72552
+   },
+   {
+    "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+    "aUs": 5171,
+    "bUs": 27379
+   }
+  ]
+ },
+ {
+  "a": "meera-codes",
+  "b": "sam-lin",
+  "shared": 1,
+  "aWins": 1,
+  "bWins": 0,
+  "ties": 0,
+  "problems": [
+   {
+    "path": "12_sorting/01_easy/01_check_if_sorted",
+    "aUs": 23645,
+    "bUs": 31505
+   }
+  ]
+ },
+ {
+  "a": "alexdev",
+  "b": "sam-lin",
+  "shared": 1,
+  "aWins": 0,
+  "bWins": 1,
+  "ties": 0,
+  "problems": [
+   {
+    "path": "04_string/01_basic_operations/02_check_for_same",
+    "aUs": 53524,
+    "bUs": 738
+   }
+  ]
+ }
+]

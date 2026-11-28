@@ -1,0 +1,1811 @@
+[
+ {
+  "path": "01_logic_building/01_basic/01_check_even_or_odd",
+  "title": "Check Even or Odd",
+  "category": "Logic Building",
+  "level": "Basic",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/check-whether-given-number-even-odd/",
+   "practice": "https://www.geeksforgeeks.org/problems/odd-or-even3618/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 40,
+    "total": 40,
+    "timeUs": 62249,
+    "memoryMb": 0.6,
+    "points": 1.6
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 40,
+    "total": 40,
+    "timeUs": 809,
+    "memoryMb": 3.4,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 21,
+    "total": 21,
+    "timeUs": 86885,
+    "memoryMb": 0.5,
+    "points": 1.2
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 43,
+    "total": 43,
+    "timeUs": 519,
+    "memoryMb": 2.2,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "alexdev",
+   "timeUs": 519
+  }
+ },
+ {
+  "path": "01_logic_building/01_basic/02_multiplication_table",
+  "title": "Multiplication Table",
+  "category": "Logic Building",
+  "level": "Basic",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/program-to-print-multiplication-table-of-a-number/",
+   "practice": "https://www.geeksforgeeks.org/problems/multiplication-table/1"
+  },
+  "results": {
+   "meera-codes": {
+    "status": "error",
+    "passed": 1,
+    "total": 47,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 66182,
+    "memoryMb": 3.2,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "alexdev",
+   "timeUs": 66182
+  }
+ },
+ {
+  "path": "01_logic_building/01_basic/03_sum_of_naturals",
+  "title": "Sum of Naturals",
+  "category": "Logic Building",
+  "level": "Basic",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/program-find-sum-first-n-natural-numbers/",
+   "practice": "https://www.geeksforgeeks.org/problems/reverse-coding2452/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 21723,
+    "memoryMb": 0.9,
+    "points": 71.7
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 30,
+    "total": 30,
+    "timeUs": 89681,
+    "memoryMb": 1.5,
+    "points": 17.4
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 32,
+    "total": 32,
+    "timeUs": 15584,
+    "memoryMb": 2.1,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 15584
+  }
+ },
+ {
+  "path": "01_logic_building/01_basic/04_sum_of_squares",
+  "title": "Sum of Squares",
+  "category": "Logic Building",
+  "level": "Basic",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/sum-of-squares-of-first-n-natural-numbers/",
+   "practice": "https://www.geeksforgeeks.org/problems/sum-of-squares-of-first-n-natural-numbers/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 26237,
+    "memoryMb": 3.3,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "timeout",
+    "passed": 17,
+    "total": 37,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 26237
+  }
+ },
+ {
+  "path": "01_logic_building/01_basic/05_swap_two_numbers",
+  "title": "Swap Two Numbers",
+  "category": "Logic Building",
+  "level": "Basic",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/swap-two-numbers/",
+   "practice": "https://www.geeksforgeeks.org/problems/swap-the-numbers/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 22,
+    "total": 22,
+    "timeUs": 31032,
+    "memoryMb": 2,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 20,
+    "total": 20,
+    "timeUs": 84398,
+    "memoryMb": 2.5,
+    "points": 36.8
+   },
+   "meera-codes": {
+    "status": "timeout",
+    "passed": 6,
+    "total": 26,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 31032
+  }
+ },
+ {
+  "path": "02_analysis_of_algorithms/00_basics/01_why_is_analysis_important",
+  "title": "Why is Analysis Important?",
+  "category": "Analysis of Algorithms",
+  "level": "Basics",
+  "number": 1,
+  "kind": "concept",
+  "tested": false,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/what-is-algorithm-and-why-analysis-of-it-is-important/",
+   "practice": null
+  },
+  "results": {},
+  "record": null
+ },
+ {
+  "path": "02_analysis_of_algorithms/00_basics/02_order_of_growth",
+  "title": "Order of Growth",
+  "category": "Analysis of Algorithms",
+  "level": "Basics",
+  "number": 2,
+  "kind": "concept",
+  "tested": false,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/gate/order-o-f-growth/",
+   "practice": null
+  },
+  "results": {},
+  "record": null
+ },
+ {
+  "path": "02_analysis_of_algorithms/00_basics/03_asymptotic_analysis",
+  "title": "Asymptotic Analysis",
+  "category": "Analysis of Algorithms",
+  "level": "Basics",
+  "number": 3,
+  "kind": "concept",
+  "tested": false,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/asymptotic-notation-and-analysis-based-on-input-size-of-algorithms/",
+   "practice": null
+  },
+  "results": {},
+  "record": null
+ },
+ {
+  "path": "03_array/01_basic/01_print_alternates",
+  "title": "Print Alternates",
+  "category": "Array",
+  "level": "Basic",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/print-alternate-elements-of-an-array/",
+   "practice": "https://www.geeksforgeeks.org/problems/print-alternate-elements-of-an-array/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 801,
+    "memoryMb": 2.2,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 801
+  }
+ },
+ {
+  "path": "03_array/01_basic/02_leaders_in_an_array",
+  "title": "Leaders in an array",
+  "category": "Array",
+  "level": "Basic",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/leaders-in-an-array/",
+   "practice": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 21,
+    "total": 21,
+    "timeUs": 61242,
+    "memoryMb": 3.4,
+    "points": 1.6
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 36,
+    "total": 36,
+    "timeUs": 16,
+    "memoryMb": 0.7,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 23,
+    "total": 23,
+    "timeUs": 759,
+    "memoryMb": 3,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 16
+  }
+ },
+ {
+  "path": "03_array/01_basic/03_remove_duplicates_from_sorted",
+  "title": "Remove Duplicates from Sorted",
+  "category": "Array",
+  "level": "Basic",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/remove-duplicates-sorted-array/",
+   "practice": "https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "timeout",
+    "passed": 5,
+    "total": 32,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "sam-lin": {
+    "status": "pass",
+    "passed": 41,
+    "total": 41,
+    "timeUs": 57912,
+    "memoryMb": 1.8,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "sam-lin",
+   "timeUs": 57912
+  }
+ },
+ {
+  "path": "03_array/01_basic/04_generate_all_subarrays",
+  "title": "Generate all Subarrays",
+  "category": "Array",
+  "level": "Basic",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/generating-subarrays-using-recursion/",
+   "practice": "https://www.geeksforgeeks.org/problems/generating-all-subarrays/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 49,
+    "total": 49,
+    "timeUs": 67025,
+    "memoryMb": 2.3,
+    "points": 26.6
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 17818,
+    "memoryMb": 0.7,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 17818
+  }
+ },
+ {
+  "path": "03_array/01_basic/05_reverse_an_array",
+  "title": "Reverse an Array",
+  "category": "Array",
+  "level": "Basic",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/program-to-reverse-an-array/",
+   "practice": "https://www.geeksforgeeks.org/problems/reverse-an-array/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 39,
+    "total": 39,
+    "timeUs": 774,
+    "memoryMb": 3.5,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 595,
+    "memoryMb": 1.7,
+    "points": 100
+   },
+   "sam-lin": {
+    "status": "pass",
+    "passed": 21,
+    "total": 21,
+    "timeUs": 834,
+    "memoryMb": 1.1,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 595
+  }
+ },
+ {
+  "path": "04_string/01_basic_operations/01_length_of_a_string",
+  "title": "Length of a String",
+  "category": "String",
+  "level": "Basic Operations",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/find-the-length-of-a-string/",
+   "practice": "https://www.geeksforgeeks.org/problems/length-of-string/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 26,
+    "total": 26,
+    "timeUs": 56937,
+    "memoryMb": 2.5,
+    "points": 100
+   },
+   "sam-lin": {
+    "status": "error",
+    "passed": 1,
+    "total": 49,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 56937
+  }
+ },
+ {
+  "path": "04_string/01_basic_operations/02_check_for_same",
+  "title": "Check for Same",
+  "category": "String",
+  "level": "Basic Operations",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/program-to-check-if-two-strings-are-same-or-not/",
+   "practice": "https://www.geeksforgeeks.org/problems/check-if-two-strings-are-same-or-not--155406/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 28099,
+    "memoryMb": 1.2,
+    "points": 3.6
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 224,
+    "memoryMb": 3.4,
+    "points": 100
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 38,
+    "total": 38,
+    "timeUs": 53524,
+    "memoryMb": 1,
+    "points": 1.9
+   },
+   "sam-lin": {
+    "status": "pass",
+    "passed": 20,
+    "total": 20,
+    "timeUs": 738,
+    "memoryMb": 3.5,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 224
+  }
+ },
+ {
+  "path": "04_string/01_basic_operations/03_search_a_character",
+  "title": "Search a Character",
+  "category": "String",
+  "level": "Basic Operations",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/program-to-search-a-character-in-a-string/",
+   "practice": "https://www.geeksforgeeks.org/problems/search-a-character-in-a-string/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 30,
+    "total": 30,
+    "timeUs": 835,
+    "memoryMb": 3.2,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 30,
+    "total": 30,
+    "timeUs": 67722,
+    "memoryMb": 2.5,
+    "points": 1.5
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 835
+  }
+ },
+ {
+  "path": "04_string/01_basic_operations/04_insert_a_character",
+  "title": "Insert a Character",
+  "category": "String",
+  "level": "Basic Operations",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/how-to-insert-a-character-in-a-string/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 7097,
+    "memoryMb": 1.9,
+    "points": 100
+   },
+   "sam-lin": {
+    "status": "pass",
+    "passed": 43,
+    "total": 43,
+    "timeUs": 79933,
+    "memoryMb": 1.8,
+    "points": 8.9
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 7097
+  }
+ },
+ {
+  "path": "04_string/01_basic_operations/05_remove_a_character",
+  "title": "Remove a Character",
+  "category": "String",
+  "level": "Basic Operations",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/remove-a-character-from-a-given-position/",
+   "practice": "https://www.geeksforgeeks.org/problems/remove-a-character-from-a-given-position/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 31,
+    "total": 31,
+    "timeUs": 68999,
+    "memoryMb": 0.5,
+    "points": 1.4
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 22,
+    "total": 22,
+    "timeUs": 86698,
+    "memoryMb": 2.7,
+    "points": 1.2
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 48,
+    "total": 48,
+    "timeUs": 305,
+    "memoryMb": 0.4,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 305
+  }
+ },
+ {
+  "path": "05_hashing/01_easy/01_check_tor_subset",
+  "title": "Check tor Subset",
+  "category": "Hashing",
+  "level": "Easy",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/find-whether-an-array-is-subset-of-another-array-set-1/",
+   "practice": "https://www.geeksforgeeks.org/problems/array-subset-of-another-array2317/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 43,
+    "total": 43,
+    "timeUs": 89633,
+    "memoryMb": 2.3,
+    "points": 1.1
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 48,
+    "total": 48,
+    "timeUs": 842,
+    "memoryMb": 3.8,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 842
+  }
+ },
+ {
+  "path": "05_hashing/01_easy/02_check_for_disjoint",
+  "title": "Check for Disjoint",
+  "category": "Hashing",
+  "level": "Easy",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/check-two-given-sets-disjoint/",
+   "practice": "https://www.geeksforgeeks.org/problems/check-for-disjoint-sets-or-arrays/1"
+  },
+  "results": {
+   "ravi-k": {
+    "status": "pass",
+    "passed": 22,
+    "total": 22,
+    "timeUs": 168,
+    "memoryMb": 1.4,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 20,
+    "total": 20,
+    "timeUs": 84295,
+    "memoryMb": 3.4,
+    "points": 1.2
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 168
+  }
+ },
+ {
+  "path": "05_hashing/01_easy/03_check_for_equal",
+  "title": "Check for Equal",
+  "category": "Hashing",
+  "level": "Easy",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/check-if-two-arrays-are-equal-or-not/",
+   "practice": "https://www.geeksforgeeks.org/problems/check-if-two-arrays-are-equal-or-not3847/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 42,
+    "total": 42,
+    "timeUs": 58143,
+    "memoryMb": 3.5,
+    "points": 1.7
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 24,
+    "total": 24,
+    "timeUs": 488,
+    "memoryMb": 0.1,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "alexdev",
+   "timeUs": 488
+  }
+ },
+ {
+  "path": "05_hashing/01_easy/04_fizz_buzz",
+  "title": "Fizz Buzz",
+  "category": "Hashing",
+  "level": "Easy",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/fizz-buzz-implementation/",
+   "practice": "https://www.geeksforgeeks.org/problems/fizz-buzz/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "compile",
+    "passed": 15,
+    "total": 41,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": null
+ },
+ {
+  "path": "05_hashing/01_easy/05_max_distance_between_two_occurrences",
+  "title": "Max distance between two occurrences",
+  "category": "Hashing",
+  "level": "Easy",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/maximum-distance-two-occurrences-element-array/",
+   "practice": "https://www.geeksforgeeks.org/problems/max-distance-between-same-elements/1"
+  },
+  "results": {
+   "ravi-k": {
+    "status": "pass",
+    "passed": 43,
+    "total": 43,
+    "timeUs": 47759,
+    "memoryMb": 2.4,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 47759
+  }
+ },
+ {
+  "path": "11_searching/01_binary_search_implementations/01_binary_search_lower_bound_and_upper_bound_in_c_plus_plus",
+  "title": "binary_search, lower_bound and upper_bound in C++",
+  "category": "Searching",
+  "level": "Binary Search Implementations",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/cpp/binary-search-functions-in-c-stl-binary_search-lower_bound-and-upper_bound/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 45,
+    "total": 45,
+    "timeUs": 57593,
+    "memoryMb": 3.9,
+    "points": 1.7
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 765,
+    "memoryMb": 1.7,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 765
+  }
+ },
+ {
+  "path": "11_searching/01_binary_search_implementations/02_arrays_binarysearch_in_java",
+  "title": "Arrays.binarySearch() in Java",
+  "category": "Searching",
+  "level": "Binary Search Implementations",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/java/arrays-binarysearch-java-examples-set-1/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "compile",
+    "passed": 26,
+    "total": 43,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "ravi-k": {
+    "status": "compile",
+    "passed": 34,
+    "total": 46,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": null
+ },
+ {
+  "path": "11_searching/01_binary_search_implementations/03_arrays_binarysearch_in_java_for_search_in_subarray",
+  "title": "Arrays.binarySearch() in Java for Search in subarray",
+  "category": "Searching",
+  "level": "Binary Search Implementations",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/java/arrays-binarysearch-in-java-with-examples-set-2-search-in-subarray/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 38,
+    "total": 38,
+    "timeUs": 39386,
+    "memoryMb": 1.1,
+    "points": 63.7
+   },
+   "ravi-k": {
+    "status": "timeout",
+    "passed": 30,
+    "total": 34,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 43,
+    "total": 43,
+    "timeUs": 25096,
+    "memoryMb": 3.2,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 25096
+  }
+ },
+ {
+  "path": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+  "title": "Collections.binarySearch() in Java",
+  "category": "Searching",
+  "level": "Binary Search Implementations",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/java/collections-binarysearch-java-examples/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 42,
+    "total": 42,
+    "timeUs": 890,
+    "memoryMb": 0.6,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 21,
+    "total": 21,
+    "timeUs": 11565,
+    "memoryMb": 2.1,
+    "points": 8.6
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 20,
+    "total": 20,
+    "timeUs": 746,
+    "memoryMb": 0.9,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 746
+  }
+ },
+ {
+  "path": "11_searching/01_binary_search_implementations/05_bisect_in_python",
+  "title": "Bisect in Python",
+  "category": "Searching",
+  "level": "Binary Search Implementations",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/python/bisect-algorithm-functions-in-python/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "timeout",
+    "passed": 0,
+    "total": 22,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 23,
+    "total": 23,
+    "timeUs": 89510,
+    "memoryMb": 1.9,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 89510
+  }
+ },
+ {
+  "path": "12_sorting/01_easy/01_check_if_sorted",
+  "title": "Check if Sorted",
+  "category": "Sorting",
+  "level": "Easy",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/program-check-array-sorted-not-iterative-recursive/",
+   "practice": "https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 49,
+    "total": 49,
+    "timeUs": 544,
+    "memoryMb": 1.8,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 12551,
+    "memoryMb": 1.1,
+    "points": 8
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 23645,
+    "memoryMb": 1.7,
+    "points": 4.2
+   },
+   "sam-lin": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 31505,
+    "memoryMb": 1.9,
+    "points": 3.2
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 544
+  }
+ },
+ {
+  "path": "12_sorting/01_easy/02_sort_an_array_of_two_types",
+  "title": "Sort an array of two types",
+  "category": "Sorting",
+  "level": "Easy",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/sort-array-containing-two-types-elements/",
+   "practice": "https://www.geeksforgeeks.org/problems/segregate-0s-and-1s5106/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 25,
+    "total": 25,
+    "timeUs": 10290,
+    "memoryMb": 2,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "timeout",
+    "passed": 13,
+    "total": 24,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 10290
+  }
+ },
+ {
+  "path": "12_sorting/01_easy/03_sort_a_string",
+  "title": "Sort a String",
+  "category": "Sorting",
+  "level": "Easy",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/sort-string-characters/",
+   "practice": "https://www.geeksforgeeks.org/problems/sort-a-string2943/1"
+  },
+  "results": {
+   "ravi-k": {
+    "status": "pass",
+    "passed": 35,
+    "total": 35,
+    "timeUs": 402,
+    "memoryMb": 0,
+    "points": 100
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 41,
+    "total": 41,
+    "timeUs": 10486,
+    "memoryMb": 0.8,
+    "points": 9.5
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 402
+  }
+ },
+ {
+  "path": "12_sorting/01_easy/04_sort_a_matrix",
+  "title": "Sort a Matrix",
+  "category": "Sorting",
+  "level": "Easy",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/sort-given-matrix/",
+   "practice": "https://www.geeksforgeeks.org/problems/sorted-matrix2333/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "compile",
+    "passed": 35,
+    "total": 49,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 24,
+    "total": 24,
+    "timeUs": 777,
+    "memoryMb": 0.2,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 777
+  }
+ },
+ {
+  "path": "12_sorting/01_easy/05_sort_a_linked_list",
+  "title": "Sort a Linked List",
+  "category": "Sorting",
+  "level": "Easy",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/sorting-a-singly-linked-list/",
+   "practice": "https://www.geeksforgeeks.org/problems/insertion-sort-for-singly-linked-list/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 48,
+    "total": 48,
+    "timeUs": 58431,
+    "memoryMb": 2.3,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "fail",
+    "passed": 14,
+    "total": 28,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 58431
+  }
+ },
+ {
+  "path": "17_bitwise_algorithms/01_easy/01_binary_representation",
+  "title": "Binary Representation",
+  "category": "Bitwise Algorithms",
+  "level": "Easy",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/binary-representation-of-a-given-number/",
+   "practice": "https://www.geeksforgeeks.org/problems/binary-representation5003/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 22,
+    "total": 22,
+    "timeUs": 592,
+    "memoryMb": 1.7,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 30,
+    "total": 30,
+    "timeUs": 68512,
+    "memoryMb": 3.7,
+    "points": 1.5
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 43,
+    "total": 43,
+    "timeUs": 54670,
+    "memoryMb": 3.9,
+    "points": 1.8
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 592
+  }
+ },
+ {
+  "path": "17_bitwise_algorithms/01_easy/02_turn_off_the_rightmost_set_bit",
+  "title": "Turn off the rightmost set bit",
+  "category": "Bitwise Algorithms",
+  "level": "Easy",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/turn-off-the-rightmost-set-bit/",
+   "practice": null
+  },
+  "results": {
+   "meera-codes": {
+    "status": "pass",
+    "passed": 42,
+    "total": 42,
+    "timeUs": 382,
+    "memoryMb": 0.7,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 382
+  }
+ },
+ {
+  "path": "17_bitwise_algorithms/01_easy/03_check_if_k_th_bit_set",
+  "title": "Check if K-th Bit Set",
+  "category": "Bitwise Algorithms",
+  "level": "Easy",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/check-whether-k-th-bit-set-not/",
+   "practice": "https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1"
+  },
+  "results": {},
+  "record": null
+ },
+ {
+  "path": "17_bitwise_algorithms/01_easy/04_set_the_k_th_bit",
+  "title": "Set the K-th Bit",
+  "category": "Bitwise Algorithms",
+  "level": "Easy",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/set-k-th-bit-given-number/",
+   "practice": "https://www.geeksforgeeks.org/problems/set-kth-bit3724/1"
+  },
+  "results": {},
+  "record": null
+ },
+ {
+  "path": "17_bitwise_algorithms/01_easy/05_modulus_division_by_2s_power",
+  "title": "Modulus division by 2's Power",
+  "category": "Bitwise Algorithms",
+  "level": "Easy",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/compute-modulus-division-by-a-power-of-2-number/",
+   "practice": null
+  },
+  "results": {
+   "ravi-k": {
+    "status": "pass",
+    "passed": 22,
+    "total": 22,
+    "timeUs": 307,
+    "memoryMb": 3.5,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 307
+  }
+ },
+ {
+  "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+  "title": "Range Updates and Point Queries",
+  "category": "Binary Indexed Tree",
+  "level": "Problems",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/binary-indexed-tree-range-updates-point-queries/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 25,
+    "total": 25,
+    "timeUs": 267,
+    "memoryMb": 0.9,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 36,
+    "total": 36,
+    "timeUs": 108,
+    "memoryMb": 0.5,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 27,
+    "total": 27,
+    "timeUs": 43978,
+    "memoryMb": 0.5,
+    "points": 2.3
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 24,
+    "total": 24,
+    "timeUs": 10639,
+    "memoryMb": 0.3,
+    "points": 9.4
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 108
+  }
+ },
+ {
+  "path": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+  "title": "Range Update and Range Queries",
+  "category": "Binary Indexed Tree",
+  "level": "Problems",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/binary-indexed-tree-range-update-range-queries/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 39,
+    "total": 39,
+    "timeUs": 28819,
+    "memoryMb": 2.2,
+    "points": 3.5
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 45,
+    "total": 45,
+    "timeUs": 27743,
+    "memoryMb": 0.3,
+    "points": 3.6
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 34,
+    "total": 34,
+    "timeUs": 686,
+    "memoryMb": 3.6,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "alexdev",
+   "timeUs": 686
+  }
+ },
+ {
+  "path": "19_binary_indexed_tree/01_problems/03_inversion_count_using_bit",
+  "title": "Inversion Count using BIT",
+  "category": "Binary Indexed Tree",
+  "level": "Problems",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/inversion-count-in-array-using-bit/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "fail",
+    "passed": 17,
+    "total": 25,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 47,
+    "total": 47,
+    "timeUs": 31901,
+    "memoryMb": 0.8,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 31901
+  }
+ },
+ {
+  "path": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+  "title": "2D Binary Indexed Tree",
+  "category": "Binary Indexed Tree",
+  "level": "Problems",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/two-dimensional-binary-indexed-tree-or-fenwick-tree/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 22,
+    "total": 22,
+    "timeUs": 118,
+    "memoryMb": 2.3,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 37,
+    "total": 37,
+    "timeUs": 40427,
+    "memoryMb": 1.1,
+    "points": 2.5
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 35,
+    "total": 35,
+    "timeUs": 20292,
+    "memoryMb": 4,
+    "points": 4.9
+   },
+   "alexdev": {
+    "status": "timeout",
+    "passed": 1,
+    "total": 25,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 118
+  }
+ },
+ {
+  "path": "19_binary_indexed_tree/01_problems/05_order_statistic_tree_using_fenwick_tree",
+  "title": "Order Statistic Tree using Fenwick Tree",
+  "category": "Binary Indexed Tree",
+  "level": "Problems",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/order-statistic-tree-using-fenwick-tree-bit/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 49,
+    "total": 49,
+    "timeUs": 64689,
+    "memoryMb": 0,
+    "points": 11
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 24,
+    "total": 24,
+    "timeUs": 7113,
+    "memoryMb": 2.6,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 7113
+  }
+ },
+ {
+  "path": "20_trie/01_problems/01_unique_rows_in_a_binary_matrix",
+  "title": "Unique rows in a binary matrix",
+  "category": "Trie",
+  "level": "Problems",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": null,
+   "practice": "https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "timeout",
+    "passed": 4,
+    "total": 36,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": null
+ },
+ {
+  "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+  "title": "Count of distinct substrings",
+  "category": "Trie",
+  "level": "Problems",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": null,
+   "practice": "https://www.geeksforgeeks.org/problems/count-of-distinct-substrings/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 49,
+    "total": 49,
+    "timeUs": 318,
+    "memoryMb": 1.7,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 36,
+    "total": 36,
+    "timeUs": 705,
+    "memoryMb": 1.8,
+    "points": 100
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 32,
+    "total": 32,
+    "timeUs": 848,
+    "memoryMb": 2.4,
+    "points": 100
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 38,
+    "total": 38,
+    "timeUs": 13351,
+    "memoryMb": 2.5,
+    "points": 7.5
+   },
+   "sam-lin": {
+    "status": "timeout",
+    "passed": 32,
+    "total": 41,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 318
+  }
+ },
+ {
+  "path": "20_trie/01_problems/03_word_boggle",
+  "title": "Word Boggle",
+  "category": "Trie",
+  "level": "Problems",
+  "number": 3,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": null,
+   "practice": "https://www.geeksforgeeks.org/problems/word-boggle4143/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 21,
+    "total": 21,
+    "timeUs": 80137,
+    "memoryMb": 3.2,
+    "points": 1.2
+   },
+   "ravi-k": {
+    "status": "fail",
+    "passed": 18,
+    "total": 39,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 27,
+    "total": 27,
+    "timeUs": 813,
+    "memoryMb": 1.7,
+    "points": 100
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 29,
+    "total": 29,
+    "timeUs": 72552,
+    "memoryMb": 3.8,
+    "points": 1.4
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 813
+  }
+ },
+ {
+  "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+  "title": "Sorting array of strings (or words) using Trie",
+  "category": "Trie",
+  "level": "Problems",
+  "number": 4,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/sorting-array-strings-words-using-trie/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 31,
+    "total": 31,
+    "timeUs": 693,
+    "memoryMb": 3.3,
+    "points": 100
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 49,
+    "total": 49,
+    "timeUs": 77966,
+    "memoryMb": 0.8,
+    "points": 1.3
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 37,
+    "total": 37,
+    "timeUs": 5171,
+    "memoryMb": 1.2,
+    "points": 19.3
+   },
+   "alexdev": {
+    "status": "pass",
+    "passed": 40,
+    "total": 40,
+    "timeUs": 27379,
+    "memoryMb": 3.3,
+    "points": 3.7
+   }
+  },
+  "record": {
+   "user": "Technophyle-0926",
+   "timeUs": 693
+  }
+ },
+ {
+  "path": "20_trie/01_problems/05_displaying_content_of_trie",
+  "title": "Displaying content of Trie",
+  "category": "Trie",
+  "level": "Problems",
+  "number": 5,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/trie-display-content/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "pass",
+    "passed": 27,
+    "total": 27,
+    "timeUs": 79785,
+    "memoryMb": 0.5,
+    "points": 1.3
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 48,
+    "total": 48,
+    "timeUs": 77962,
+    "memoryMb": 2.6,
+    "points": 1.3
+   },
+   "meera-codes": {
+    "status": "pass",
+    "passed": 25,
+    "total": 25,
+    "timeUs": 16,
+    "memoryMb": 1.6,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "meera-codes",
+   "timeUs": 16
+  }
+ },
+ {
+  "path": "21_sqrt_decomposition/01_problems/01_mos_algorithm",
+  "title": "MO’s Algorithm",
+  "category": "Sqrt Decomposition",
+  "level": "Problems",
+  "number": 1,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/mos-algorithm-query-square-root-decomposition-set-1-introduction/",
+   "practice": "https://www.geeksforgeeks.org/problems/interesting-queries4742/1"
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "compile",
+    "passed": 6,
+    "total": 24,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 23,
+    "total": 23,
+    "timeUs": 44870,
+    "memoryMb": 0.6,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 44870
+  }
+ },
+ {
+  "path": "21_sqrt_decomposition/01_problems/02_range_minimum_query",
+  "title": "Range Minimum Query",
+  "category": "Sqrt Decomposition",
+  "level": "Problems",
+  "number": 2,
+  "kind": "problem",
+  "tested": true,
+  "gfg": {
+   "article": "https://www.geeksforgeeks.org/dsa/range-minimum-query-for-static-array/",
+   "practice": null
+  },
+  "results": {
+   "Technophyle-0926": {
+    "status": "fail",
+    "passed": 33,
+    "total": 36,
+    "timeUs": null,
+    "memoryMb": null,
+    "points": 0
+   },
+   "ravi-k": {
+    "status": "pass",
+    "passed": 20,
+    "total": 20,
+    "timeUs": 100,
+    "memoryMb": 1.5,
+    "points": 100
+   }
+  },
+  "record": {
+   "user": "ravi-k",
+   "timeUs": 100
+  }
+ }
+]

@@ -106,7 +106,11 @@ GitHub runs everyone's solution to the problems you submitted:
   (see [LEADERBOARD.md](LEADERBOARD.md));
 - **failing** solutions (wrong answer, error, too slow, over the memory limit) are still merged, but are
   marked ❌ and score nothing until you fix them and submit again;
-- `./dsa status` tells you how each submitted problem did.
+- `./dsa status` tells you how each submitted problem did (and warns if you got slower than your best).
+
+There's more to chase than points: streaks, badges, records ([HALL_OF_FAME.md](HALL_OF_FAME.md)), a
+problem of the week every Monday, `./dsa vs <friend>`, and the
+[dashboard](https://technophyle-0926.github.io/dsa_practice/). See [COMMANDS.md](COMMANDS.md).
 
 The tests use generated inputs; only fingerprints of the expected answers are stored, so the repo never
 shows them. Run `./dsa test` to see which case fails and what you returned.

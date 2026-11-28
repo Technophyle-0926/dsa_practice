@@ -2,7 +2,12 @@
 
 Practising the [GeeksforGeeks DSA Tutorial](https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/) problems in Dart, together. Every contributor keeps their own solutions and progress.
 
-📊 **[See everyone's progress → PROGRESS.md](PROGRESS.md)**
+📊 **[Dashboard](https://technophyle-0926.github.io/dsa_practice/)** · **[Progress](PROGRESS.md)** ·
+**[Leaderboard](LEADERBOARD.md)**
+
+<!-- weekly:start -->
+🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week)
+<!-- weekly:end -->
 
 ## Quick start
 
@@ -16,10 +21,11 @@ dart pub get
 ./dsa test              # test it (problems with tests: Array so far)
 ./dsa submit            # sends your solutions; GitHub checks + merges them (~1 min)
 ./dsa status            # merged? passed?
-./dsa me                # your progress and points (LEADERBOARD.md has everyone's)
+./dsa me                # your progress, points, streak and badges (LEADERBOARD.md has everyone's)
+./dsa vs <friend>       # you vs a friend, problem by problem
 ```
 
-Short forms: `n`, `s`, `r`, `t`, `sub`, `st`, `p` (`./dsa help` lists them). On Windows use `dsa next` or
+Short forms: `n`, `s`, `r`, `t`, `sub`, `st`, `p`, `v` (`./dsa help` lists them). On Windows use `dsa next` or
 `.\dsa next`. All commands: **[COMMANDS.md](COMMANDS.md)**.
 
 New here? Read **[CONTRIBUTING.md](CONTRIBUTING.md)**.
@@ -40,8 +46,18 @@ tool/dsa.dart + ./dsa           the `./dsa` command (see COMMANDS.md)
 tool/start.dart                  creates your solution file from the signature
 tool/next.dart                   opens your next unsolved problem
 tool/submit.dart                 sends your solutions; GitHub checks and merges them automatically
-tool/progress.dart               builds PROGRESS.md, progress/<user>.md and the "Solved by" columns
+tool/progress.dart               builds PROGRESS.md, LEADERBOARD.md, HALL_OF_FAME.md, progress/<user>.md
+                                 (+ heatmap SVGs) and the "Solved by" columns
+tool/vs.dart                     ./dsa vs: head-to-head with another contributor
+tool/export_site.dart            JSON for the dashboard (site/, deployed to GitHub Pages)
+progress/history/<user>.json     everyone's submission history (written by GitHub)
+progress/records.json            record holder per tested problem (written by GitHub)
+progress/weekly.json             problem of the week (written by the Monday workflow)
+weekly/<YYYY>-W<ww>.md           weekly summaries
 ```
+
+The **[dashboard](https://technophyle-0926.github.io/dsa_practice/)** shows the same data with charts:
+leaderboard, problems, each contributor's heatmap, points over time, personal bests and badges.
 
 ## Categories (1048 problems)
 

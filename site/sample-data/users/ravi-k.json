@@ -1,0 +1,743 @@
+{
+ "user": "ravi-k",
+ "points": 1682.2,
+ "rank": 2,
+ "solved": 29,
+ "passing": 26,
+ "failing": [
+  {
+   "path": "01_logic_building/01_basic/04_sum_of_squares",
+   "status": "timeout",
+   "failure": "over 2 s on a large case"
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/02_arrays_binarysearch_in_java",
+   "status": "compile",
+   "failure": "doesn't compile with the required signature"
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/03_arrays_binarysearch_in_java_for_search_in_subarray",
+   "status": "timeout",
+   "failure": "over 2 s on a large case"
+  },
+  {
+   "path": "12_sorting/01_easy/05_sort_a_linked_list",
+   "status": "fail",
+   "failure": {
+    "case": 3,
+    "large": false,
+    "input": "[3, 1, 2]",
+    "output": "[1, 2]"
+   }
+  },
+  {
+   "path": "20_trie/01_problems/03_word_boggle",
+   "status": "fail",
+   "failure": {
+    "case": 3,
+    "large": false,
+    "input": "[3, 1, 2]",
+    "output": "[1, 2]"
+   }
+  }
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 3
+ },
+ "badges": [
+  {
+   "id": "first-solve",
+   "name": "First solve",
+   "earnedAt": "2026-07-12T12:57:01.164Z"
+  },
+  {
+   "id": "solved-10",
+   "name": "10 solved",
+   "earnedAt": "2026-09-04T01:22:50.710Z"
+  },
+  {
+   "id": "fastest-1",
+   "name": "Fastest on 1",
+   "earnedAt": "2026-07-12T12:57:01.164Z"
+  },
+  {
+   "id": "fastest-5",
+   "name": "Fastest on 5",
+   "earnedAt": "2026-08-06T13:49:02.761Z"
+  }
+ ],
+ "personalBests": [
+  {
+   "path": "01_logic_building/01_basic/01_check_even_or_odd",
+   "bestUs": 809,
+   "bestAt": "2026-07-12T12:57:01.164Z",
+   "currentUs": 809
+  },
+  {
+   "path": "01_logic_building/01_basic/03_sum_of_naturals",
+   "bestUs": 89681,
+   "bestAt": "2026-11-28T05:00:00.000Z",
+   "currentUs": 89681
+  },
+  {
+   "path": "01_logic_building/01_basic/05_swap_two_numbers",
+   "bestUs": 84398,
+   "bestAt": "2026-09-27T07:11:11.567Z",
+   "currentUs": 84398
+  },
+  {
+   "path": "03_array/01_basic/02_leaders_in_an_array",
+   "bestUs": 16,
+   "bestAt": "2026-11-27T05:00:00.000Z",
+   "currentUs": 16
+  },
+  {
+   "path": "03_array/01_basic/05_reverse_an_array",
+   "bestUs": 595,
+   "bestAt": "2026-10-05T03:37:28.617Z",
+   "currentUs": 595
+  },
+  {
+   "path": "04_string/01_basic_operations/02_check_for_same",
+   "bestUs": 179,
+   "bestAt": "2026-08-13T11:38:01.682Z",
+   "currentUs": 224
+  },
+  {
+   "path": "04_string/01_basic_operations/03_search_a_character",
+   "bestUs": 67722,
+   "bestAt": "2026-11-01T12:06:55.240Z",
+   "currentUs": 67722
+  },
+  {
+   "path": "04_string/01_basic_operations/05_remove_a_character",
+   "bestUs": 77355,
+   "bestAt": "2026-07-24T22:54:13.121Z",
+   "currentUs": 86698
+  },
+  {
+   "path": "05_hashing/01_easy/01_check_tor_subset",
+   "bestUs": 842,
+   "bestAt": "2026-11-04T01:59:42.667Z",
+   "currentUs": 842
+  },
+  {
+   "path": "05_hashing/01_easy/02_check_for_disjoint",
+   "bestUs": 132,
+   "bestAt": "2026-10-26T19:01:22.526Z",
+   "currentUs": 168
+  },
+  {
+   "path": "05_hashing/01_easy/05_max_distance_between_two_occurrences",
+   "bestUs": 47759,
+   "bestAt": "2026-07-31T11:49:44.440Z",
+   "currentUs": 47759
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+   "bestUs": 11565,
+   "bestAt": "2026-08-06T13:49:02.761Z",
+   "currentUs": 11565
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/05_bisect_in_python",
+   "bestUs": 89510,
+   "bestAt": "2026-09-11T22:25:29.788Z",
+   "currentUs": 89510
+  },
+  {
+   "path": "12_sorting/01_easy/01_check_if_sorted",
+   "bestUs": 12551,
+   "bestAt": "2026-09-13T08:38:09.963Z",
+   "currentUs": 12551
+  },
+  {
+   "path": "12_sorting/01_easy/03_sort_a_string",
+   "bestUs": 367,
+   "bestAt": "2026-10-25T04:20:21.040Z",
+   "currentUs": 402
+  },
+  {
+   "path": "12_sorting/01_easy/04_sort_a_matrix",
+   "bestUs": 777,
+   "bestAt": "2026-08-24T10:08:47.897Z",
+   "currentUs": 777
+  },
+  {
+   "path": "17_bitwise_algorithms/01_easy/05_modulus_division_by_2s_power",
+   "bestUs": 307,
+   "bestAt": "2026-07-13T11:40:54.326Z",
+   "currentUs": 307
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+   "bestUs": 108,
+   "bestAt": "2026-11-29T05:00:00.000Z",
+   "currentUs": 108
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+   "bestUs": 27743,
+   "bestAt": "2026-08-31T03:56:16.154Z",
+   "currentUs": 27743
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+   "bestUs": 40427,
+   "bestAt": "2026-11-21T23:20:44.981Z",
+   "currentUs": 40427
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/05_order_statistic_tree_using_fenwick_tree",
+   "bestUs": 7113,
+   "bestAt": "2026-11-17T21:15:55.499Z",
+   "currentUs": 7113
+  },
+  {
+   "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+   "bestUs": 599,
+   "bestAt": "2026-08-26T14:45:11.128Z",
+   "currentUs": 705
+  },
+  {
+   "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+   "bestUs": 75467,
+   "bestAt": "2026-09-27T11:49:22.234Z",
+   "currentUs": 77966
+  },
+  {
+   "path": "20_trie/01_problems/05_displaying_content_of_trie",
+   "bestUs": 77962,
+   "bestAt": "2026-09-04T01:22:50.710Z",
+   "currentUs": 77962
+  },
+  {
+   "path": "21_sqrt_decomposition/01_problems/01_mos_algorithm",
+   "bestUs": 43217,
+   "bestAt": "2026-10-14T04:28:44.051Z",
+   "currentUs": 44870
+  },
+  {
+   "path": "21_sqrt_decomposition/01_problems/02_range_minimum_query",
+   "bestUs": 60,
+   "bestAt": "2026-11-18T13:15:46.265Z",
+   "currentUs": 100
+  }
+ ],
+ "heatmap": {
+  "2026-07-12": 1,
+  "2026-07-13": 1,
+  "2026-07-25": 1,
+  "2026-07-31": 1,
+  "2026-08-06": 1,
+  "2026-08-13": 1,
+  "2026-08-24": 1,
+  "2026-08-26": 1,
+  "2026-08-31": 1,
+  "2026-09-04": 1,
+  "2026-09-12": 1,
+  "2026-09-13": 2,
+  "2026-09-27": 2,
+  "2026-10-05": 1,
+  "2026-10-06": 1,
+  "2026-10-14": 1,
+  "2026-10-25": 1,
+  "2026-10-26": 1,
+  "2026-10-27": 1,
+  "2026-11-01": 1,
+  "2026-11-04": 1,
+  "2026-11-18": 2,
+  "2026-11-22": 1,
+  "2026-11-27": 1,
+  "2026-11-28": 1,
+  "2026-11-29": 1
+ },
+ "pointsOverTime": [
+  {
+   "date": "2026-07-12",
+   "points": 100
+  },
+  {
+   "date": "2026-07-13",
+   "points": 200
+  },
+  {
+   "date": "2026-07-25",
+   "points": 201.2
+  },
+  {
+   "date": "2026-07-31",
+   "points": 301.2
+  },
+  {
+   "date": "2026-08-06",
+   "points": 309.8
+  },
+  {
+   "date": "2026-08-13",
+   "points": 409.8
+  },
+  {
+   "date": "2026-08-24",
+   "points": 509.8
+  },
+  {
+   "date": "2026-08-26",
+   "points": 609.8
+  },
+  {
+   "date": "2026-08-31",
+   "points": 613.4
+  },
+  {
+   "date": "2026-09-04",
+   "points": 614.7
+  },
+  {
+   "date": "2026-09-12",
+   "points": 714.7
+  },
+  {
+   "date": "2026-09-13",
+   "points": 722.7
+  },
+  {
+   "date": "2026-09-27",
+   "points": 760.8
+  },
+  {
+   "date": "2026-10-05",
+   "points": 860.8
+  },
+  {
+   "date": "2026-10-14",
+   "points": 960.8
+  },
+  {
+   "date": "2026-10-25",
+   "points": 1060.8
+  },
+  {
+   "date": "2026-10-27",
+   "points": 1160.8
+  },
+  {
+   "date": "2026-11-01",
+   "points": 1162.3
+  },
+  {
+   "date": "2026-11-04",
+   "points": 1262.3
+  },
+  {
+   "date": "2026-11-18",
+   "points": 1462.3
+  },
+  {
+   "date": "2026-11-22",
+   "points": 1464.8
+  },
+  {
+   "date": "2026-11-27",
+   "points": 1564.8
+  },
+  {
+   "date": "2026-11-28",
+   "points": 1582.2
+  },
+  {
+   "date": "2026-11-29",
+   "points": 1682.2
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-07-12T12:57:01.164Z",
+   "problem": "01_logic_building/01_basic/01_check_even_or_odd",
+   "status": "pass",
+   "timeUs": 809,
+   "memoryMb": 3.4,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-07-13T11:40:54.326Z",
+   "problem": "17_bitwise_algorithms/01_easy/05_modulus_division_by_2s_power",
+   "status": "pass",
+   "timeUs": 307,
+   "memoryMb": 3.5,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-07-18T15:57:43.382Z",
+   "problem": "01_logic_building/01_basic/04_sum_of_squares",
+   "status": "timeout",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-07-24T22:54:13.121Z",
+   "problem": "04_string/01_basic_operations/05_remove_a_character",
+   "status": "pass",
+   "timeUs": 77355,
+   "memoryMb": 2.7,
+   "points": 1.2,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-07-28T17:04:47.478Z",
+   "problem": "11_searching/01_binary_search_implementations/02_arrays_binarysearch_in_java",
+   "status": "compile",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-07-29T22:54:13.121Z",
+   "problem": "04_string/01_basic_operations/05_remove_a_character",
+   "status": "pass",
+   "timeUs": 86698,
+   "memoryMb": 2.7,
+   "points": 1.2,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-07-31T11:49:44.440Z",
+   "problem": "05_hashing/01_easy/05_max_distance_between_two_occurrences",
+   "status": "pass",
+   "timeUs": 47759,
+   "memoryMb": 2.4,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-08-06T13:49:02.761Z",
+   "problem": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+   "status": "pass",
+   "timeUs": 11565,
+   "memoryMb": 2.1,
+   "points": 8.6,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-08-13T11:38:01.682Z",
+   "problem": "04_string/01_basic_operations/02_check_for_same",
+   "status": "pass",
+   "timeUs": 179,
+   "memoryMb": 3.4,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-08-18T11:38:01.682Z",
+   "problem": "04_string/01_basic_operations/02_check_for_same",
+   "status": "pass",
+   "timeUs": 224,
+   "memoryMb": 3.4,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-08-24T10:08:47.897Z",
+   "problem": "12_sorting/01_easy/04_sort_a_matrix",
+   "status": "pass",
+   "timeUs": 777,
+   "memoryMb": 0.2,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-08-26T14:45:11.128Z",
+   "problem": "20_trie/01_problems/02_count_of_distinct_substrings",
+   "status": "pass",
+   "timeUs": 599,
+   "memoryMb": 1.8,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-08-31T03:56:16.154Z",
+   "problem": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+   "status": "pass",
+   "timeUs": 27743,
+   "memoryMb": 0.3,
+   "points": 3.6,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-08-31T14:45:11.128Z",
+   "problem": "20_trie/01_problems/02_count_of_distinct_substrings",
+   "status": "pass",
+   "timeUs": 705,
+   "memoryMb": 1.8,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-04T01:22:50.710Z",
+   "problem": "20_trie/01_problems/05_displaying_content_of_trie",
+   "status": "pass",
+   "timeUs": 77962,
+   "memoryMb": 2.6,
+   "points": 1.3,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-05T10:31:27.651Z",
+   "problem": "12_sorting/01_easy/05_sort_a_linked_list",
+   "status": "fail",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-11T22:25:29.788Z",
+   "problem": "11_searching/01_binary_search_implementations/05_bisect_in_python",
+   "status": "pass",
+   "timeUs": 89510,
+   "memoryMb": 1.9,
+   "points": 100,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-13T08:38:09.963Z",
+   "problem": "12_sorting/01_easy/01_check_if_sorted",
+   "status": "pass",
+   "timeUs": 12551,
+   "memoryMb": 1.1,
+   "points": 8,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-13T11:34:47.945Z",
+   "problem": "02_analysis_of_algorithms/00_basics/01_why_is_analysis_important",
+   "status": "solved",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-27T07:11:11.567Z",
+   "problem": "01_logic_building/01_basic/05_swap_two_numbers",
+   "status": "pass",
+   "timeUs": 84398,
+   "memoryMb": 2.5,
+   "points": 36.8,
+   "kind": "backfill"
+  },
+  {
+   "at": "2026-09-27T11:49:22.234Z",
+   "problem": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+   "status": "pass",
+   "timeUs": 75467,
+   "memoryMb": 0.8,
+   "points": 1.3,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-02T11:49:22.234Z",
+   "problem": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+   "status": "pass",
+   "timeUs": 77966,
+   "memoryMb": 0.8,
+   "points": 1.3,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-05T03:37:28.617Z",
+   "problem": "03_array/01_basic/05_reverse_an_array",
+   "status": "pass",
+   "timeUs": 595,
+   "memoryMb": 1.7,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-06T16:48:26.701Z",
+   "problem": "02_analysis_of_algorithms/00_basics/03_asymptotic_analysis",
+   "status": "solved",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-14T04:28:44.051Z",
+   "problem": "21_sqrt_decomposition/01_problems/01_mos_algorithm",
+   "status": "pass",
+   "timeUs": 43217,
+   "memoryMb": 0.6,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-19T04:28:44.051Z",
+   "problem": "21_sqrt_decomposition/01_problems/01_mos_algorithm",
+   "status": "pass",
+   "timeUs": 44870,
+   "memoryMb": 0.6,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-22T00:57:12.390Z",
+   "problem": "11_searching/01_binary_search_implementations/03_arrays_binarysearch_in_java_for_search_in_subarray",
+   "status": "timeout",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-25T04:20:21.040Z",
+   "problem": "12_sorting/01_easy/03_sort_a_string",
+   "status": "pass",
+   "timeUs": 367,
+   "memoryMb": 0,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-26T11:31:48.213Z",
+   "problem": "02_analysis_of_algorithms/00_basics/02_order_of_growth",
+   "status": "solved",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-26T19:01:22.526Z",
+   "problem": "05_hashing/01_easy/02_check_for_disjoint",
+   "status": "pass",
+   "timeUs": 132,
+   "memoryMb": 1.4,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-30T04:20:21.040Z",
+   "problem": "12_sorting/01_easy/03_sort_a_string",
+   "status": "pass",
+   "timeUs": 402,
+   "memoryMb": 0,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-10-31T19:01:22.526Z",
+   "problem": "05_hashing/01_easy/02_check_for_disjoint",
+   "status": "pass",
+   "timeUs": 168,
+   "memoryMb": 1.4,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-01T12:06:55.240Z",
+   "problem": "04_string/01_basic_operations/03_search_a_character",
+   "status": "pass",
+   "timeUs": 67722,
+   "memoryMb": 2.5,
+   "points": 1.5,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-04T01:59:42.667Z",
+   "problem": "05_hashing/01_easy/01_check_tor_subset",
+   "status": "pass",
+   "timeUs": 842,
+   "memoryMb": 3.8,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-17T21:15:55.499Z",
+   "problem": "19_binary_indexed_tree/01_problems/05_order_statistic_tree_using_fenwick_tree",
+   "status": "pass",
+   "timeUs": 7113,
+   "memoryMb": 2.6,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-18T13:15:46.265Z",
+   "problem": "21_sqrt_decomposition/01_problems/02_range_minimum_query",
+   "status": "pass",
+   "timeUs": 60,
+   "memoryMb": 1.5,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-19T20:55:26.789Z",
+   "problem": "20_trie/01_problems/03_word_boggle",
+   "status": "fail",
+   "timeUs": null,
+   "memoryMb": null,
+   "points": null,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-21T23:20:44.981Z",
+   "problem": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+   "status": "pass",
+   "timeUs": 40427,
+   "memoryMb": 1.1,
+   "points": 2.5,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-23T13:15:46.265Z",
+   "problem": "21_sqrt_decomposition/01_problems/02_range_minimum_query",
+   "status": "pass",
+   "timeUs": 100,
+   "memoryMb": 1.5,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-27T05:00:00.000Z",
+   "problem": "03_array/01_basic/02_leaders_in_an_array",
+   "status": "pass",
+   "timeUs": 16,
+   "memoryMb": 0.7,
+   "points": 100,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-28T02:00:00.000Z",
+   "problem": "01_logic_building/01_basic/03_sum_of_naturals",
+   "status": "pass",
+   "timeUs": 98984,
+   "memoryMb": 1.5,
+   "points": 17.4,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-28T05:00:00.000Z",
+   "problem": "01_logic_building/01_basic/03_sum_of_naturals",
+   "status": "pass",
+   "timeUs": 89681,
+   "memoryMb": 1.5,
+   "points": 17.4,
+   "kind": "submit"
+  },
+  {
+   "at": "2026-11-29T05:00:00.000Z",
+   "problem": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+   "status": "pass",
+   "timeUs": 108,
+   "memoryMb": 0.5,
+   "points": 100,
+   "kind": "submit"
+  }
+ ]
+}

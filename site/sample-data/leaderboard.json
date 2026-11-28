@@ -1,0 +1,67 @@
+[
+ {
+  "user": "Technophyle-0926",
+  "rank": 1,
+  "points": 1791.7,
+  "passing": 30,
+  "failing": 9,
+  "solved": 33,
+  "streak": {
+   "current": 6,
+   "longest": 6
+  },
+  "badges": 4
+ },
+ {
+  "user": "ravi-k",
+  "rank": 2,
+  "points": 1682.2,
+  "passing": 26,
+  "failing": 5,
+  "solved": 29,
+  "streak": {
+   "current": 3,
+   "longest": 3
+  },
+  "badges": 4
+ },
+ {
+  "user": "meera-codes",
+  "rank": 3,
+  "points": 1234.6,
+  "passing": 19,
+  "failing": 3,
+  "solved": 21,
+  "streak": {
+   "current": 0,
+   "longest": 2
+  },
+  "badges": 5
+ },
+ {
+  "user": "alexdev",
+  "rank": 4,
+  "points": 435.2,
+  "passing": 11,
+  "failing": 1,
+  "solved": 13,
+  "streak": {
+   "current": 0,
+   "longest": 1
+  },
+  "badges": 3
+ },
+ {
+  "user": "sam-lin",
+  "rank": 5,
+  "points": 312.1,
+  "passing": 5,
+  "failing": 2,
+  "solved": 6,
+  "streak": {
+   "current": 0,
+   "longest": 1
+  },
+  "badges": 2
+ }
+]

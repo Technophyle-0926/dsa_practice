@@ -1,0 +1,238 @@
+{
+ "records": [
+  {
+   "path": "01_logic_building/01_basic/01_check_even_or_odd",
+   "user": "alexdev",
+   "timeUs": 519
+  },
+  {
+   "path": "01_logic_building/01_basic/02_multiplication_table",
+   "user": "alexdev",
+   "timeUs": 66182
+  },
+  {
+   "path": "01_logic_building/01_basic/03_sum_of_naturals",
+   "user": "meera-codes",
+   "timeUs": 15584
+  },
+  {
+   "path": "01_logic_building/01_basic/04_sum_of_squares",
+   "user": "Technophyle-0926",
+   "timeUs": 26237
+  },
+  {
+   "path": "01_logic_building/01_basic/05_swap_two_numbers",
+   "user": "Technophyle-0926",
+   "timeUs": 31032
+  },
+  {
+   "path": "03_array/01_basic/01_print_alternates",
+   "user": "Technophyle-0926",
+   "timeUs": 801
+  },
+  {
+   "path": "03_array/01_basic/02_leaders_in_an_array",
+   "user": "ravi-k",
+   "timeUs": 16
+  },
+  {
+   "path": "03_array/01_basic/03_remove_duplicates_from_sorted",
+   "user": "sam-lin",
+   "timeUs": 57912
+  },
+  {
+   "path": "03_array/01_basic/04_generate_all_subarrays",
+   "user": "meera-codes",
+   "timeUs": 17818
+  },
+  {
+   "path": "03_array/01_basic/05_reverse_an_array",
+   "user": "ravi-k",
+   "timeUs": 595
+  },
+  {
+   "path": "04_string/01_basic_operations/01_length_of_a_string",
+   "user": "Technophyle-0926",
+   "timeUs": 56937
+  },
+  {
+   "path": "04_string/01_basic_operations/02_check_for_same",
+   "user": "ravi-k",
+   "timeUs": 224
+  },
+  {
+   "path": "04_string/01_basic_operations/03_search_a_character",
+   "user": "Technophyle-0926",
+   "timeUs": 835
+  },
+  {
+   "path": "04_string/01_basic_operations/04_insert_a_character",
+   "user": "Technophyle-0926",
+   "timeUs": 7097
+  },
+  {
+   "path": "04_string/01_basic_operations/05_remove_a_character",
+   "user": "meera-codes",
+   "timeUs": 305
+  },
+  {
+   "path": "05_hashing/01_easy/01_check_tor_subset",
+   "user": "ravi-k",
+   "timeUs": 842
+  },
+  {
+   "path": "05_hashing/01_easy/02_check_for_disjoint",
+   "user": "ravi-k",
+   "timeUs": 168
+  },
+  {
+   "path": "05_hashing/01_easy/03_check_for_equal",
+   "user": "alexdev",
+   "timeUs": 488
+  },
+  {
+   "path": "05_hashing/01_easy/05_max_distance_between_two_occurrences",
+   "user": "ravi-k",
+   "timeUs": 47759
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/01_binary_search_lower_bound_and_upper_bound_in_c_plus_plus",
+   "user": "meera-codes",
+   "timeUs": 765
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/03_arrays_binarysearch_in_java_for_search_in_subarray",
+   "user": "meera-codes",
+   "timeUs": 25096
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/04_collections_binarysearch_in_java",
+   "user": "meera-codes",
+   "timeUs": 746
+  },
+  {
+   "path": "11_searching/01_binary_search_implementations/05_bisect_in_python",
+   "user": "ravi-k",
+   "timeUs": 89510
+  },
+  {
+   "path": "12_sorting/01_easy/01_check_if_sorted",
+   "user": "Technophyle-0926",
+   "timeUs": 544
+  },
+  {
+   "path": "12_sorting/01_easy/02_sort_an_array_of_two_types",
+   "user": "Technophyle-0926",
+   "timeUs": 10290
+  },
+  {
+   "path": "12_sorting/01_easy/03_sort_a_string",
+   "user": "ravi-k",
+   "timeUs": 402
+  },
+  {
+   "path": "12_sorting/01_easy/04_sort_a_matrix",
+   "user": "ravi-k",
+   "timeUs": 777
+  },
+  {
+   "path": "12_sorting/01_easy/05_sort_a_linked_list",
+   "user": "Technophyle-0926",
+   "timeUs": 58431
+  },
+  {
+   "path": "17_bitwise_algorithms/01_easy/01_binary_representation",
+   "user": "Technophyle-0926",
+   "timeUs": 592
+  },
+  {
+   "path": "17_bitwise_algorithms/01_easy/02_turn_off_the_rightmost_set_bit",
+   "user": "meera-codes",
+   "timeUs": 382
+  },
+  {
+   "path": "17_bitwise_algorithms/01_easy/05_modulus_division_by_2s_power",
+   "user": "ravi-k",
+   "timeUs": 307
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/01_range_updates_and_point_queries",
+   "user": "ravi-k",
+   "timeUs": 108
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/02_range_update_and_range_queries",
+   "user": "alexdev",
+   "timeUs": 686
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/03_inversion_count_using_bit",
+   "user": "meera-codes",
+   "timeUs": 31901
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/04_2d_binary_indexed_tree",
+   "user": "Technophyle-0926",
+   "timeUs": 118
+  },
+  {
+   "path": "19_binary_indexed_tree/01_problems/05_order_statistic_tree_using_fenwick_tree",
+   "user": "ravi-k",
+   "timeUs": 7113
+  },
+  {
+   "path": "20_trie/01_problems/02_count_of_distinct_substrings",
+   "user": "Technophyle-0926",
+   "timeUs": 318
+  },
+  {
+   "path": "20_trie/01_problems/03_word_boggle",
+   "user": "meera-codes",
+   "timeUs": 813
+  },
+  {
+   "path": "20_trie/01_problems/04_sorting_array_of_strings_or_words_using_trie",
+   "user": "Technophyle-0926",
+   "timeUs": 693
+  },
+  {
+   "path": "20_trie/01_problems/05_displaying_content_of_trie",
+   "user": "meera-codes",
+   "timeUs": 16
+  },
+  {
+   "path": "21_sqrt_decomposition/01_problems/01_mos_algorithm",
+   "user": "ravi-k",
+   "timeUs": 44870
+  },
+  {
+   "path": "21_sqrt_decomposition/01_problems/02_range_minimum_query",
+   "user": "ravi-k",
+   "timeUs": 100
+  }
+ ],
+ "champions": [
+  {
+   "week": "2026-W47",
+   "users": [
+    "ravi-k"
+   ],
+   "points": 412.5
+  },
+  {
+   "week": "2026-W46",
+   "users": [
+    "Technophyle-0926",
+    "meera-codes"
+   ],
+   "points": 300
+  },
+  {
+   "week": "2026-W45",
+   "users": [
+    "Technophyle-0926"
+   ],
+   "points": 518.2
+  }
+ ]
+}

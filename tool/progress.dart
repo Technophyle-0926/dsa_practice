@@ -11,8 +11,10 @@
 
 import 'dart:io';
 
+import 'src/heatmap.dart';
 import 'src/repo.dart';
 import 'src/results.dart';
+import 'src/stats.dart';
 
 const _start = '<!-- progress:start -->';
 const _end = '<!-- progress:end -->';
@@ -20,12 +22,15 @@ const _sigStart = '<!-- signature:start -->';
 const _sigEnd = '<!-- signature:end -->';
 const _resStart = '<!-- results:start -->';
 const _resEnd = '<!-- results:end -->';
+const _weeklyStart = '<!-- weekly:start -->';
+const _weeklyEnd = '<!-- weekly:end -->';
 
 void main(List<String> args) {
   final problems = loadProblems();
   final standings = {for (final p in problems) p.path: ProblemStanding.of(p)};
   final solved = {for (final p in problems) p.path: standings[p.path]!.solvers};
   final users = {for (final st in standings.values) ...st.implemented}.toList();
+  final snap = Snapshot.load(problems: problems, standings: standings);
 
   if (args.contains('--me')) {
     final me = readUser();
@@ -33,7 +38,7 @@ void main(List<String> args) {
       stderr.writeln('No username yet. Run: $dsa user <github-username>');
       exit(1);
     }
-    _printUser(me, problems, standings);
+    _printUser(me, problems, standings, snap);
     return;
   }
 
@@ -50,18 +55,28 @@ void main(List<String> args) {
   });
 
   _writeIfChanged('PROGRESS.md', _overall(users, problems, categories, count));
-  _writeIfChanged('LEADERBOARD.md', _leaderboard(users, categories, standings));
+  _writeIfChanged('LEADERBOARD.md', _leaderboard(users, categories, standings, snap));
+  _writeIfChanged('HALL_OF_FAME.md', _hallOfFame(snap, categories));
+  _replaceBetween('README.md', _weeklyStart, _weeklyEnd, _readmeWeekly(snap));
 
   final progressDir = Directory('${repoRoot.path}/progress')..createSync(recursive: true);
   final expected = <String>{};
   for (final u in users) {
     expected.add('$u.md');
-    _writeIfChanged('progress/$u.md', _userPage(u, categories, solved, count, standings));
+    _writeIfChanged('progress/$u.md', _userPage(u, categories, solved, count, standings, snap));
   }
   // Remove pages of users who no longer have any solved problems.
   for (final f in progressDir.listSync().whereType<File>()) {
     final name = f.uri.pathSegments.last;
     if (name.endsWith('.md') && !expected.contains(name)) f.deleteSync();
+  }
+  final heatDir = Directory('${progressDir.path}/heatmap')..createSync(recursive: true);
+  for (final u in users) {
+    _writeIfChanged('progress/heatmap/$u.svg', heatmapSvg(u, snap.stats[u]!.solveDays, istDay(snap.at)));
+  }
+  for (final f in heatDir.listSync().whereType<File>()) {
+    final name = f.uri.pathSegments.last;
+    if (name.endsWith('.svg') && !users.contains(name.substring(0, name.length - 4))) f.deleteSync();
   }
 
   // README tables (category + level).
@@ -125,7 +140,7 @@ String _overall(List<String> users, List<Problem> problems, Map<String, List<Pro
 }
 
 String _userPage(String user, Map<String, List<Problem>> categories, Map<String, List<String>> solved,
-    int Function(String, Iterable<Problem>) count, Map<String, ProblemStanding> standings) {
+    int Function(String, Iterable<Problem>) count, Map<String, ProblemStanding> standings, Snapshot snap) {
   final all = categories.values.expand((e) => e).toList();
   final points = standings.values.fold<double>(0, (a, st) => a + (st.points[user] ?? 0));
   final failing = all.where((p) => standings[p.path]!.failingFor(user)).toList();
@@ -137,6 +152,24 @@ String _userPage(String user, Map<String, List<Problem>> categories, Map<String,
     ..writeln('**Solved:** ${count(user, all)} / ${all.length} · **Points:** ${points.toStringAsFixed(1)} '
         '([leaderboard](../LEADERBOARD.md))')
     ..writeln();
+  final us = snap.stats[user]!;
+  b
+    ..writeln('**Streak:** ${_days(us.currentStreak)} (longest ${_days(us.longestStreak)}) · '
+        '**Badges:** ${us.badges.length}')
+    ..writeln()
+    ..writeln('![New solves per day](heatmap/$user.svg)')
+    ..writeln();
+  if (us.badges.isNotEmpty) {
+    b
+      ..writeln('## Badges')
+      ..writeln()
+      ..writeln('| Badge | Earned |')
+      ..writeln('|---|---|');
+    for (final badge in us.badges) {
+      b.writeln('| ${badgeIcon(badge.id)} ${badge.name} | ${badge.earnedAt} |');
+    }
+    b.writeln();
+  }
   if (failing.isNotEmpty) {
     b
       ..writeln('## Not passing yet')
@@ -146,6 +179,24 @@ String _userPage(String user, Map<String, List<Problem>> categories, Map<String,
     for (final p in failing) {
       b.writeln('| [${p.category} ${p.level} ${p.number}. ${p.title.replaceAll('|', '\\|')}](../${p.path}/README.md) | '
           '❌ ${statusLabel(standings[p.path]!.results[user])} |');
+    }
+    b.writeln();
+  }
+  final pbs = snap.stats[user]?.personalBests ?? const [];
+  if (pbs.isNotEmpty) {
+    b
+      ..writeln('## Personal bests')
+      ..writeln()
+      ..writeln('Your fastest passing time per problem, from your submission history. Points always come from '
+          'your current code.')
+      ..writeln()
+      ..writeln('| Problem | Best time | Date | Current time | |')
+      ..writeln('|---|---|---|---|---|');
+    for (final pb in pbs) {
+      final p = snap.problem(pb.path)!;
+      b.writeln('| [${problemName(p).replaceAll('|', '\\|')}](../${p.path}/README.md) | ${formatMs(pb.bestUs)} | '
+          '${istDay(DateTime.parse(pb.bestAt))} | ${pb.currentUs == null ? 'not passing' : formatMs(pb.currentUs)} | '
+          '${pb.slowerNow ? '🐢 slower now' : ''} |');
     }
     b.writeln();
   }
@@ -261,7 +312,7 @@ void _writeIfChanged(String rel, String content) {
   f.writeAsStringSync(content);
 }
 
-void _printUser(String me, List<Problem> problems, Map<String, ProblemStanding> standings) {
+void _printUser(String me, List<Problem> problems, Map<String, ProblemStanding> standings, Snapshot snap) {
   final mine = problems.where((p) => standings[p.path]!.solvedBy(me)).toList();
   final points = standings.values.fold<double>(0, (a, st) => a + (st.points[me] ?? 0));
   stdout.writeln('$me: ${mine.length} / ${problems.length} solved, ${points.toStringAsFixed(1)} points\n');
@@ -272,6 +323,24 @@ void _printUser(String me, List<Problem> problems, Map<String, ProblemStanding> 
   for (final e in byCat.entries) {
     final c = e.value.where(mine.contains).length;
     if (c > 0) stdout.writeln('  ${e.key.padRight(24)} $c / ${e.value.length}');
+  }
+  final us = snap.stats[me];
+  if (us != null) {
+    stdout.writeln('\nStreak: ${_days(us.currentStreak)} (longest ${_days(us.longestStreak)})');
+    stdout.writeln(us.badges.isEmpty
+        ? 'Badges: none yet'
+        : 'Badges (${us.badges.length}): ${us.badges.map((b) => b.name).join(', ')}');
+    final friends = snap.ranked.where((u) => u != me).toList();
+    if (friends.isNotEmpty) {
+      stdout.writeln('\nYou vs your friends (tested problems you both pass):');
+      final width = friends.map((u) => u.length).reduce((a, b) => a > b ? a : b);
+      for (final f in friends) {
+        final h = headToHead(me, f, problems, standings);
+        stdout.writeln('  ${f.padRight(width)}  ${h.problems.length} shared · ${h.aWins} won, ${h.bWins} lost, '
+            '${h.ties} tied · points ${formatPoints(snap.points(me))} vs ${formatPoints(snap.points(f))}');
+      }
+      stdout.writeln('  Details: $dsa vs <user>');
+    }
   }
   final failing = problems.where((p) => standings[p.path]!.failingFor(me)).toList();
   if (failing.isNotEmpty) {
@@ -290,7 +359,8 @@ void _printUser(String me, List<Problem> problems, Map<String, ProblemStanding> 
   }
 }
 
-String _leaderboard(List<String> users, Map<String, List<Problem>> categories, Map<String, ProblemStanding> standings) {
+String _leaderboard(
+    List<String> users, Map<String, List<Problem>> categories, Map<String, ProblemStanding> standings, Snapshot snap) {
   double pts(String u, Iterable<Problem> ps) => ps.fold<double>(0, (a, p) => a + (standings[p.path]!.points[u] ?? 0));
   int passed(String u) => standings.values.where((st) => st.tested && st.solvedBy(u)).length;
   int failing(String u) => standings.values.where((st) => st.failingFor(u)).length;
@@ -304,7 +374,14 @@ String _leaderboard(List<String> users, Map<String, List<Problem>> categories, M
     ..writeln('# Leaderboard')
     ..writeln()
     ..writeln('_Generated by `tool/progress.dart` after every merge to `main`. Do not edit by hand._')
-    ..writeln()
+    ..writeln();
+  final potw = _potwLine(snap);
+  if (potw != null) {
+    b
+      ..writeln(potw)
+      ..writeln();
+  }
+  b
     ..writeln('For every problem with tests that you pass, you get **100 × fastest time / your time** points:')
     ..writeln('the fastest solution gets 100, one taking twice as long gets 50. Failing solutions get 0.')
     ..writeln('Times under 1 ms count as 1 ms (smaller differences are just measurement noise).')
@@ -317,12 +394,18 @@ String _leaderboard(List<String> users, Map<String, List<Problem>> categories, M
     return b.toString();
   }
   b
-    ..writeln('| Rank | Contributor | Points | Passing tests | Not passing |')
-    ..writeln('|---|---|---|---|---|');
+    ..writeln('| Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |')
+    ..writeln('|---|---|---|---|---|---|---|');
   for (var i = 0; i < ranked.length; i++) {
     final u = ranked[i];
-    b.writeln('| ${i + 1} | [$u](progress/$u.md) | ${pts(u, all).toStringAsFixed(1)} | ${passed(u)} | ${failing(u)} |');
+    final us = snap.stats[u]!;
+    b.writeln('| ${i + 1} | [$u](progress/$u.md) | ${pts(u, all).toStringAsFixed(1)} | ${passed(u)} | ${failing(u)} | '
+        '${us.currentStreak > 0 ? '🔥 ${us.currentStreak}' : '0'} | ${us.badges.length} |');
   }
+  b
+    ..writeln()
+    ..writeln('Streak: days in a row (IST) with at least one new solve. '
+        'Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor\'s page.');
   final testedCats = categories.entries.where((e) => e.value.any((p) => standings[p.path]!.tested)).toList();
   if (testedCats.isNotEmpty) {
     b
@@ -335,6 +418,24 @@ String _leaderboard(List<String> users, Map<String, List<Problem>> categories, M
       final n = e.value.where((p) => standings[p.path]!.tested).length;
       b.writeln('| [${e.value.first.category}](${e.key}/README.md) | $n | '
           '${ranked.map((u) => pts(u, e.value).toStringAsFixed(1)).join(' | ')} |');
+    }
+  }
+  b
+    ..writeln()
+    ..writeln('## Head-to-head')
+    ..writeln()
+    ..writeln('Every pair of contributors on the tested problems both pass: who is faster (times under 1 ms are ties). '
+        'Wins and losses are counted for the first name of each pair. Details for yourself: `./dsa vs <user>`.')
+    ..writeln();
+  final pairs = snap.pairs();
+  if (pairs.isEmpty) {
+    b.writeln('_Needs at least two contributors._');
+  } else {
+    b
+      ..writeln('| Contributors | Shared problems | Wins | Losses | Ties |')
+      ..writeln('|---|---|---|---|---|');
+    for (final h in pairs) {
+      b.writeln('| ${h.a} vs ${h.b} | ${h.problems.length} | ${h.aWins} | ${h.bWins} | ${h.ties} |');
     }
   }
   return b.toString();
@@ -375,4 +476,106 @@ void _ensureMarkers(String rel) {
   final text = f.readAsStringSync();
   if (text.contains(_resStart)) return;
   f.writeAsStringSync('${text.trimRight()}\n\n$_resStart\n$_resEnd\n');
+}
+
+String _days(int n) => '$n day${n == 1 ? '' : 's'}';
+
+/// "🗓️ Problem of the week (2026-W48): …", or null when there is no pick yet.
+String? _potwLine(Snapshot snap) {
+  final cur = snap.weekly.current;
+  final p = cur == null ? null : snap.problem(cur.path);
+  if (cur == null || p == null) return null;
+  final solvers = snap.potwSolvers(cur);
+  return '🗓️ **Problem of the week (${cur.week}):** [${problemName(p).replaceAll('|', '\\|')}](${p.path}/README.md): '
+      '`./dsa start ${shortcut(p)}`${solvers.isEmpty ? '' : ' · solved this week by ${solvers.join(', ')}'}';
+}
+
+String _readmeWeekly(Snapshot snap) {
+  final b = StringBuffer();
+  final potw = _potwLine(snap);
+  if (potw != null) {
+    b
+      ..writeln(potw)
+      ..writeln();
+  }
+  final dir = Directory('${repoRoot.path}/$weeklyDirName');
+  final summaries = dir.existsSync()
+      ? (dir.listSync().whereType<File>().map((f) => f.uri.pathSegments.last).where((n) => n.endsWith('.md')).toList()
+        ..sort())
+      : <String>[];
+  b.write('🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week)');
+  if (summaries.isNotEmpty) {
+    final latest = summaries.last;
+    b.write(' · 📰 Weekly summary: [${latest.substring(0, latest.length - 3)}]($weeklyDirName/$latest) '
+        '([all]($weeklyDirName/))');
+  }
+  return b.toString().trimRight();
+}
+
+String _hallOfFame(Snapshot snap, Map<String, List<Problem>> categories) {
+  final b = StringBuffer()
+    ..writeln('# Hall of Fame')
+    ..writeln()
+    ..writeln('_Generated by `tool/progress.dart`. Do not edit by hand._')
+    ..writeln()
+    ..writeln('## Champions of the week')
+    ..writeln()
+    ..writeln('Most points gained in a week (Monday to Sunday, IST), from the submission history.')
+    ..writeln();
+  final champions = snap.champions();
+  if (champions.isEmpty) {
+    b.writeln('_No finished weeks with points yet._');
+  } else {
+    b
+      ..writeln('| Week | Champion | Points gained |')
+      ..writeln('|---|---|---|');
+    for (final c in champions) {
+      final summary = File('${repoRoot.path}/$weeklyDirName/${c.week}.md').existsSync();
+      b.writeln('| ${summary ? '[${c.week}]($weeklyDirName/${c.week}.md)' : c.week} (${weekLabel(c.week)}) | '
+          '${c.users.map((u) => '🏆 $u').join(', ')} | +${formatPoints(c.points)} |');
+    }
+  }
+  b
+    ..writeln()
+    ..writeln('## Records')
+    ..writeln()
+    ..writeln('The record holder of a problem has its fastest passing solution. A record changes hands only when a '
+        'new submission is at least 5% faster than the holder (times under 1 ms count as 1 ms); retests never '
+        'change holders.')
+    ..writeln();
+  if (snap.records.isEmpty) {
+    b.writeln('_No records yet._');
+    return b.toString();
+  }
+  final holds = <String, int>{};
+  for (final r in snap.records.values) {
+    holds.update(r.user, (n) => n + 1, ifAbsent: () => 1);
+  }
+  final top = holds.entries.toList()
+    ..sort((a, c) {
+      final x = c.value.compareTo(a.value);
+      return x != 0 ? x : a.key.toLowerCase().compareTo(c.key.toLowerCase());
+    });
+  b
+    ..writeln('| Contributor | Records held |')
+    ..writeln('|---|---|');
+  for (final e in top) {
+    b.writeln('| [${e.key}](progress/${e.key}.md) | ${e.value} |');
+  }
+  for (final e in categories.entries) {
+    final rows = e.value.where((p) => snap.records.containsKey(p.path)).toList();
+    if (rows.isEmpty) continue;
+    b
+      ..writeln()
+      ..writeln('### ${e.value.first.category}')
+      ..writeln()
+      ..writeln('| Problem | Holder | Time | Since |')
+      ..writeln('|---|---|---|---|');
+    for (final p in rows) {
+      final r = snap.records[p.path]!;
+      b.writeln('| [${p.level} ${p.number}. ${p.title.replaceAll('|', '\\|')}](${p.path}/README.md) | ${r.user} | '
+          '${formatMs(r.timeUs)} | ${istDay(DateTime.parse(r.at))} |');
+    }
+  }
+  return b.toString();
 }

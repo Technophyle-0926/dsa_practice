@@ -1,0 +1,52 @@
+# Builds the dashboard (GitHub Pages) from main: the static files in site/ plus site/data/*.json
+# exported by tool/export_site.dart. Bot commits carry [skip ci] and don't trigger push events, so this
+# runs after the bot workflows finish instead, plus on pushes that change the site or the tools.
+# Needs Settings → Pages → Source: "GitHub Actions".
+name: Pages
+
+on:
+  workflow_run:
+    workflows: [Update progress, Retest, Weekly, Merge submission]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'tool/**'
+  workflow_dispatch:
+
+# One deployment at a time; a newer run waits and then deploys the newest main.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: dart-lang/setup-dart@v1
+      - run: dart pub get
+      - name: Export data
+        run: |
+          # Static files come from site/ on main; only the generated data is added.
+          rm -rf site/data
+          dart run tool/export_site.dart --out site/data
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

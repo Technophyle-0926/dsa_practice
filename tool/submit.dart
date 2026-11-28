@@ -20,6 +20,7 @@ import 'dart:io';
 
 import 'src/repo.dart';
 import 'src/results.dart';
+import 'src/stats.dart';
 
 Future<void> main(List<String> args) async {
   final user = requireUser();
@@ -231,6 +232,7 @@ void _testSummary(String user, String sha, String mainBranch) {
       .toSet();
   if (changed.isEmpty) return;
   final all = {for (final p in loadProblems()) p.path: p};
+  final history = _history(user, upstream);
   stdout.writeln('\nTests:');
   var failing = 0;
   for (final path in changed.toList()..sort()) {
@@ -248,6 +250,14 @@ void _testSummary(String user, String sha, String mainBranch) {
     } catch (_) {}
     if (r?['status'] == 'pass') {
       stdout.writeln('  ✅ $name: ${formatMs(r!['timeUs'])}');
+      final now = (r['timeUs'] as num?)?.toInt();
+      final best = history
+          .where((e) => e.problem == path && e.status == 'pass' && e.timeUs != null)
+          .map((e) => e.timeUs!)
+          .fold<int?>(null, (a, t) => a == null || t < a ? t : a);
+      if (now != null && best != null && PersonalBest(path, best, '', now).slowerNow) {
+        stdout.writeln('     🐢 slower than your best: ${formatMs(now)} vs ${formatMs(best)}');
+      }
     } else {
       failing++;
       stdout.writeln('  ❌ $name: ${statusLabel(r)}');
@@ -255,6 +265,20 @@ void _testSummary(String user, String sha, String mainBranch) {
     }
   }
   if (failing > 0) stdout.writeln('Failing solutions are merged but score nothing until they pass.');
+}
+
+/// Your history as it is on [ref] (empty if there is none yet).
+List<SolveEvent> _history(String user, String ref) {
+  final shown = git(['show', '$ref:$historyDirName/$user.json'], check: false);
+  if (shown.exitCode != 0) return const [];
+  try {
+    return [
+      for (final e in (jsonDecode(shown.stdout as String) as List).cast<Map>())
+        SolveEvent.fromJson(e.cast<String, Object?>()),
+    ];
+  } catch (_) {
+    return const [];
+  }
 }
 
 /// After a merge: switch to main, fast-forward it, and delete the finished local branch.
@@ -304,12 +328,12 @@ String _describe(Map<String, dynamic> run) {
 }
 
 void _warnOthers(List<String> all) {
-  final generated = RegExp(r'^(PROGRESS\.md|LEADERBOARD\.md|progress/.*|\d\d_[^/]+/README\.md|'
+  final generated = RegExp(r'^(PROGRESS\.md|LEADERBOARD\.md|HALL_OF_FAME\.md|README\.md|progress/.*|weekly/.*|\d\d_[^/]+/README\.md|'
       r'\d\d_[^/]+/\d\d_[^/]+/README\.md|\d\d_[^/]+/\d\d_[^/]+/\d\d_[^/]+/(README\.md|results\.json))$');
   final others = all.where((f) => !generated.hasMatch(f)).toList();
   if (others.length < all.length) {
     stdout.writeln('\nIgnored ${all.length - others.length} generated progress file(s); GitHub updates those. '
-        'Discard them with: git checkout -- PROGRESS.md LEADERBOARD.md progress "*/README.md" "*/results.json"');
+        'Discard them with: git checkout -- PROGRESS.md LEADERBOARD.md HALL_OF_FAME.md README.md progress weekly "*/README.md" "*/results.json"');
   }
   if (others.isEmpty) return;
   stdout.writeln('\nNot submitted (only your own solution files are sent):');

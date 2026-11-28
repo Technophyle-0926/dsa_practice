@@ -10,6 +10,7 @@ import 'src/repo.dart';
 import 'start.dart' as start;
 import 'submit.dart' as submit;
 import 'test.dart' as test;
+import 'vs.dart' as vs;
 
 Future<void> main(List<String> args) async {
   final cmd = args.isEmpty ? 'help' : args.first;
@@ -36,6 +37,8 @@ Future<void> main(List<String> args) async {
       await submit.main(['--status', ...rest]);
     case 'me' || 'p':
       progress.main(['--me', ...rest]);
+    case 'vs' || 'v':
+      vs.main(rest);
     case 'progress': // maintainer: regenerate PROGRESS.md etc.
       progress.main(rest);
     case 'help' || 'h' || '-h' || '--help':
@@ -57,7 +60,8 @@ Usage: $dsa <command> [options]          (short form in brackets)
   test   [t]    test it against the test cases  test · test array basic 5 · test --all
   submit [sub]  send your solutions to GitHub   submit -m "message" · --force
   status [st]   was it merged? did it pass?     (then back to an up-to-date main)
-  me     [p]    your progress and points
+  me     [p]    your progress, points, streak and badges
+  vs     [v]    you vs another contributor      vs <user>
   user   [u]    show or set your GitHub username   user <github-username>
   help   [h]    this list
 
