@@ -23,7 +23,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "If the strings have different lengths, return false."
   },
   "example": {
     "call": "checkKAnagrams(\"anagram\", \"grammar\", 3)",

@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Elements are distinct; the array is given as a finite list, so stay within its bounds."
   },
   "example": {
     "call": "searchSortedInfinite([3, 5, 7, 9, 10, 90, 100, 130, 140, 160, 170], 10)",

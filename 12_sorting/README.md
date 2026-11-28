@@ -45,7 +45,7 @@ Source: [GeeksforGeeks – Sorting Algorithms](https://www.geeksforgeeks.org/dsa
 | Medium | 9 | [Sort an array of 0s, 1s and 2s](02_medium/09_sort_an_array_of_0s_1s_and_2s/README.md) | [link](https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1) |  |
 | Medium | 10 | [Sort a linked list of 0s, 1s and 2s](02_medium/10_sort_a_linked_list_of_0s_1s_and_2s/README.md) | [link](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) |  |
 | Medium | 11 | [Inversion count](02_medium/11_inversion_count/README.md) | [link](https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1) |  |
-| Medium | 12 | [K-th Smallest](02_medium/12_k_th_smallest/README.md) | [link](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) |  |
+| Medium | 12 | [K Largest Elements](02_medium/12_k_th_smallest/README.md) | [link](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) |  |
 | Medium | 13 | [3 Sum - Find Any](02_medium/13_3_sum_find_any/README.md) | [link](https://www.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1) |  |
 | Medium | 14 | [3 Sum - Closest Triplet](02_medium/14_3_sum_closest_triplet/README.md) | [link](https://www.geeksforgeeks.org/problems/three-sum-closest/1) |  |
 | Medium | 15 | [Smallest Difference Triplet from Three arrays](02_medium/15_smallest_difference_triplet_from_three_arrays/README.md) | [link](https://www.geeksforgeeks.org/problems/happiest-triplet2921/1) |  |
@@ -61,7 +61,7 @@ Source: [GeeksforGeeks – Sorting Algorithms](https://www.geeksforgeeks.org/dsa
 | Hard | 2 | [Top K Frequent Elements](03_hard/02_top_k_frequent_elements/README.md) | [link](https://www.geeksforgeeks.org/problems/top-k-frequent-elements-in-array/1) |  |
 | Hard | 3 | [3 Sum - Distinct Triplets](03_hard/03_3_sum_distinct_triplets/README.md) | [link](https://www.geeksforgeeks.org/problems/find-all-distinct-triplets-with-given-sum/1) |  |
 | Hard | 4 | [4 Sum - Distinct Quadruples](03_hard/04_4_sum_distinct_quadruples/README.md) | [link](https://www.geeksforgeeks.org/problems/find-all-four-sum-numbers1732/1) |  |
-| Hard | 5 | [4 Sum - All Quadruples](03_hard/05_4_sum_all_quadruples/README.md) | [link](https://www.geeksforgeeks.org/dsa/4-sum-find-a-quadruplet-with-closest-sum/) |  |
+| Hard | 5 | [4 Sum - Closest Quadruplet](03_hard/05_4_sum_all_quadruples/README.md) | [link](https://www.geeksforgeeks.org/dsa/4-sum-find-a-quadruplet-with-closest-sum/) |  |
 | Hard | 6 | [Surpasser Counts in an Array](03_hard/06_surpasser_counts_in_an_array/README.md) | [link](https://www.geeksforgeeks.org/problems/surpasser-count0615/1) |  |
 | Hard | 7 | [Minimum consecutive number subsets](03_hard/07_minimum_consecutive_number_subsets/README.md) | [link](https://www.geeksforgeeks.org/problems/split-array-into-minimum-subsets/1) |  |
 | Hard | 8 | [Min swaps to reach given array](03_hard/08_min_swaps_to_reach_given_array/README.md) | [link](https://www.geeksforgeeks.org/dsa/minimum-swaps-reach-permuted-array-2-positions-left-swaps-allowed/) |  |

@@ -33,6 +33,8 @@ Explanation: Valid substrings are "11" (first and second), "11" (second and thir
 int substringsCornersAs1s(String s)
 ```
 
+> **Note:** Adjacent ones count too: "11" is a valid substring.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `substringsCornersAs1s("00100101")` → `3`
@@ -52,3 +54,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string easy 3`
+
+_No solutions yet._
+<!-- results:end -->

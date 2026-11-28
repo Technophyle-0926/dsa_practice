@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Inputs are binary strings; return the product as a decimal int."
+    "note": "Inputs are binary strings of length 1–31 (the two lengths may differ; leading zeros allowed). Return the product as a decimal int."
   },
   "example": {
     "call": "karatsubaMultiply(\"1100\", \"1010\")",

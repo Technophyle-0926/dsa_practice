@@ -19,7 +19,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "The pair must use two different positions (equal values are fine)."
   },
   "example": {
     "call": "pairSumSortedRotated([11, 15, 6, 8, 9, 10], 16)",

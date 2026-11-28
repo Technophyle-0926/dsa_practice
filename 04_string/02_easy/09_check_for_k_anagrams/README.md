@@ -32,6 +32,8 @@ Explanation: We can update or modify only 1 value but there is a need of modifyi
 bool checkKAnagrams(String str1, String str2, int k)
 ```
 
+> **Note:** If the strings have different lengths, return false.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `checkKAnagrams("anagram", "grammar", 3)` → `true`
@@ -51,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string easy 9`
+
+_No solutions yet._
+<!-- results:end -->

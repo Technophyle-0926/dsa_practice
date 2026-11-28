@@ -27,6 +27,8 @@ Explanation: As 10%2 = 0
 int modulusPowerOfTwo(int n, int d)
 ```
 
+> **Note:** 0 <= n <= 10^18; d is a power of 2 up to 2^62.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `modulusPowerOfTwo(6, 4)` → `2`
@@ -45,3 +47,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 5`
+
+_No solutions yet._
+<!-- results:end -->

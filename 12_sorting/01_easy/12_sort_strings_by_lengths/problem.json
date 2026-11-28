@@ -15,10 +15,11 @@
       }
     ],
     "returns": "List<String>",
-    "verified": true
+    "verified": true,
+    "note": "Strings of equal length keep their original order. Dart's List.sort is not stable, so a plain length comparator can reorder them: break ties by original index, or use a stable method such as bucketing by length."
   },
   "example": {
-    "call": "sortStringsLengths([\"GeeksforGeeeks\", \"I\", \"from\", \"am\"])",
+    "call": "sortStringsLengths([\"GeeksforGeeks\", \"I\", \"from\", \"am\"])",
     "expected": "[\"I\", \"am\", \"from\", \"GeeksforGeeks\"]"
   }
 }

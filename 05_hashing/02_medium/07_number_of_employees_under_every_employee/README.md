@@ -23,7 +23,7 @@ Explanation: 'A' and 'B' are reporting to 'C', thus for 'C' the count is 2. And 
 Map<String, int> numberEmployeesUnderEveryEmployee(List<List<String>> arr)
 ```
 
-> **Note:** arr[i] = [employee, manager]; map each employee to the total number of employees under them.
+> **Note:** arr[i] = [employee, manager]; map each employee to the total number of employees under them. Every employee appears once as arr[i][0]; exactly one CEO, who reports to himself; include every employee in the map.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -43,3 +43,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 7`
+
+_No solutions yet._
+<!-- results:end -->

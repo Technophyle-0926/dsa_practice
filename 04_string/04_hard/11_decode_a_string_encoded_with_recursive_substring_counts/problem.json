@@ -15,7 +15,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "1 <= k <= 100. Counts can have several digits (e.g. 10[a]), letters can appear outside brackets, and groups can follow each other (e.g. \"ab2[c]3[de]f\")."
   },
   "example": {
     "call": "decodeStringEncodedRecursiveSubstring(\"3[b2[ca]]\")",

@@ -15,7 +15,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "n can be 0 (0 <= n <= 10^18); 0 is not a power of 2."
   },
   "example": {
     "call": "powerTwo(16)",

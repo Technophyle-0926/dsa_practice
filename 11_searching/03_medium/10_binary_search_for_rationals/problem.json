@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Each rational is [p, q] meaning p/q; return the index of a value equal to x, or -1."
+    "note": "Each rational is [p, q] meaning p/q, with p and q positive; values in arr are distinct and strictly increasing, and equality is by value (2/4 equals 1/2). Return the index of a value equal to x, or -1."
   },
   "example": {
     "call": "searchRational([[1, 5], [2, 3], [3, 2], [13, 2]], [3, 2])",

@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Return -1 if no two elements can be made equal."
+    "note": "Return -1 if no two elements can be made equal. Each operation changes one element; if both elements of the pair must be changed, that costs 2 operations."
   },
   "example": {
     "call": "minimumOrOperations([1, 9, 4, 3], 3)",

@@ -25,6 +25,8 @@ Output: Hello!World
 String insertCharacter(String s, String c, int pos)
 ```
 
+> **Note:** pos is 0-based; 0 <= pos <= s.length (pos == s.length appends c). c is a single-character string.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `insertCharacter("Geeks", "A", 3)` → `GeeAks`
@@ -43,3 +45,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string basic_operations 4`
+
+_No solutions yet._
+<!-- results:end -->

@@ -31,6 +31,8 @@ Explanation: No Fixed Point
 int fixedPoint(List<int> arr)
 ```
 
+> **Note:** If several indices are fixed points, return the smallest one; return -1 if there is none.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `fixedPoint([-10, -5, 0, 3, 7])` → `3`
@@ -49,3 +51,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching medium 7`
+
+_No solutions yet._
+<!-- results:end -->

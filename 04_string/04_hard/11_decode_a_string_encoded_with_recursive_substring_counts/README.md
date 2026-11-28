@@ -32,6 +32,8 @@ Explanation: The substring "ab" is repeated 3 times giving "ababab".
 String decodeStringEncodedRecursiveSubstring(String s)
 ```
 
+> **Note:** 1 <= k <= 100. Counts can have several digits (e.g. 10[a]), letters can appear outside brackets, and groups can follow each other (e.g. "ab2[c]3[de]f").
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `decodeStringEncodedRecursiveSubstring("3[b2[ca]]")` → `"bcacabcacabcaca"`
@@ -51,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string hard 11`
+
+_No solutions yet._
+<!-- results:end -->

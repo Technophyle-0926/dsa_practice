@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Positions are 1-based from the right; return 0 for n = 0."
   },
   "example": {
     "call": "rightmostBit(18)",

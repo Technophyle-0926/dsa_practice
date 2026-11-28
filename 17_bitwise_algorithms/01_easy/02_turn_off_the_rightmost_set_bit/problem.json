@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "0 <= n <= 2^63 - 1 (n can use all 63 bits of a Dart int)."
   },
   "example": {
     "call": "turnOffRightmostBit(12)",

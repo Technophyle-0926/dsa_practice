@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "x is A ^ B and y is A & B; return A | B."
+    "note": "x is A ^ B and y is A & B; return A | B. Inputs are always consistent (x & y == 0)."
   },
   "example": {
     "call": "calculateBitwiseOrTwoIntegers(5, 2)",

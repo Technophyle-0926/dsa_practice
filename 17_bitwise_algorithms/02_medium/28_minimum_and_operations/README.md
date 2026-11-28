@@ -33,7 +33,7 @@ this array will never have equal element pair. So the answer is -1
 int minimumAndOperations(List<int> arr, int k)
 ```
 
-> **Note:** Return -1 if no two elements can be made equal.
+> **Note:** Return -1 if no two elements can be made equal. Each operation changes one element; if both elements of the pair must be changed, that costs 2 operations.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -53,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 28`
+
+_No solutions yet._
+<!-- results:end -->

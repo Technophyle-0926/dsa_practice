@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "list is sorted; return the index of item, else the bitwise complement (~) of the index of the next larger element (or of list.length)."
+    "note": "list is sorted ascending; return an index of item (any one if item repeats), else the bitwise complement (~) of the index of the first element greater than item (or of list.length)."
   },
   "example": {
     "call": "listBinarySearch([1, 3, 5, 7], 4)",

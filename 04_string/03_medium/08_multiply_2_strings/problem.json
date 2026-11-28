@@ -19,7 +19,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "Inputs may start with '-' and have leading zeros; return the product with no leading zeros, and return \"0\" (never \"-0\") for zero."
   },
   "example": {
     "call": "multiply2Strings(\"0033\", \"2\")",

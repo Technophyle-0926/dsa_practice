@@ -25,6 +25,8 @@ Explanation: 50/22 = 2.27272727... Since fractional part (27) is repeating, it i
 String representFractionAsString(int a, int b)
 ```
 
+> **Note:** 1 <= a, b; if b divides a, return just the integer (no decimal point), e.g. 4/2 -> "2".
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `representFractionAsString(1, 2)` → `"0.5"`
@@ -44,3 +46,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing hard 1`
+
+_No solutions yet._
+<!-- results:end -->

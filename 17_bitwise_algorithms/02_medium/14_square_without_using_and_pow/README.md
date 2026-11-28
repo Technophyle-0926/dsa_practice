@@ -28,6 +28,8 @@ A **Simple Solution** is to repeatedly add n to result.
 int squareWithoutPow(int n)
 ```
 
+> **Note:** n may be negative; return n².
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `squareWithoutPow(5)` → `25`
@@ -46,3 +48,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 14`
+
+_No solutions yet._
+<!-- results:end -->

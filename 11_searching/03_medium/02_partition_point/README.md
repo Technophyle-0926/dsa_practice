@@ -6,7 +6,7 @@
 
 Given an array **arr[]**, find an element before which all elements are equal or smaller than it, and after which all the elements are equal or greater.
 
-**Note:** Print -1, if no such element exists.
+**Note:** Return -1 if no such element exists.
 
 **Examples:**
 
@@ -29,6 +29,8 @@ Explanation: No such element exists.
 int partitionPoint(List<int> arr)
 ```
 
+> **Note:** Return the value of the first (leftmost) element that qualifies. The first and last elements never count. Return -1 if none qualifies.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `partitionPoint([5, 1, 4, 3, 6, 8, 10, 7, 9])` → `6`
@@ -48,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching medium 2`
+
+_No solutions yet._
+<!-- results:end -->

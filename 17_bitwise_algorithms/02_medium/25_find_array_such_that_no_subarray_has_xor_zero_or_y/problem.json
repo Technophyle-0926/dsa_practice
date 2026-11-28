@@ -20,7 +20,7 @@
     ],
     "returns": "List<int>",
     "verified": true,
-    "note": "Any valid maximum-length array is accepted; return [-1] if none exists."
+    "note": "Elements must be in 1..2^x − 1 (strictly less than 2^x). Any valid maximum-length array is accepted; return [-1] if none exists."
   },
   "example": {
     "call": "findArraySuchThatNo(3, 5)",

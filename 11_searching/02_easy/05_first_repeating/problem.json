@@ -15,10 +15,11 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Return the 1-based position of the first occurrence of the repeating element whose first occurrence comes earliest; return -1 if no element repeats."
   },
   "example": {
     "call": "firstRepeating([10, 5, 3, 4, 3, 5, 6])",
-    "expected": "5"
+    "expected": "2"
   }
 }

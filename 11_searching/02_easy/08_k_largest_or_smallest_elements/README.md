@@ -33,6 +33,8 @@ Explanation: 1st Largest element in the array is 23.
 List<int> kLargestOrSmallestElements(List<int> arr, int k)
 ```
 
+> **Note:** Return the k largest elements in decreasing order; equal values count separately (e.g. [5, 5, 3], k = 2 -> [5, 5]).
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `kLargestOrSmallestElements([12, 5, 787, 1, 23], 2)` → `[787, 23]`
@@ -52,3 +54,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching easy 8`
+
+_No solutions yet._
+<!-- results:end -->

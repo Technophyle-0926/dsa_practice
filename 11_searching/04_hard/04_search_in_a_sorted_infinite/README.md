@@ -27,6 +27,8 @@ Explanation: 3 is not present in array.
 int searchSortedInfinite(List<int> arr, int k)
 ```
 
+> **Note:** Elements are distinct; the array is given as a finite list, so stay within its bounds.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `searchSortedInfinite([3, 5, 7, 9, 10, 90, 100, 130, 140, 160, 170], 10)` → `4`
@@ -45,3 +47,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching hard 4`
+
+_No solutions yet._
+<!-- results:end -->

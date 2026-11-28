@@ -12,7 +12,7 @@ Given an array of integers, sort the array (in descending order) according to co
 
 ```
 Input: arr[] = [5, 2, 3, 9, 4, 6, 7, 15, 32]
-Output: 15 7 5 3 9 6 2 4 32
+Output: [15, 7, 5, 3, 9, 6, 2, 4, 32]
 Explanation: The integers in their binary representation are:
     15 - 1111
     7  - 0111
@@ -28,7 +28,7 @@ Hence the non-increasing sorted order is: {15}, {7}, {5, 3, 9, 6}, {2, 4, 32}.
 
 ```
 Input: arr[] = [1, 2, 3, 4, 5, 6]
-Output: 3 5 6 1 2 4
+Output: [3, 5, 6, 1, 2, 4]
 Explanation: The integers in their binary representation are:
     3  - 0011
     5  - 0101
@@ -46,9 +46,11 @@ hence the non-increasing sorted order is {3, 5, 6}, {1, 2, 4}.
 List<int> sortBitsCounts(List<int> arr)
 ```
 
+> **Note:** Elements with equal set-bit counts keep their original relative order (Dart's List.sort is not stable).
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
-**Example:** `sortBitsCounts([5, 2, 3, 9, 4, 6, 7, 15, 32])` → `15 7 5 3 9 6 2 4 32`
+**Example:** `sortBitsCounts([5, 2, 3, 9, 4, 6, 7, 15, 32])` → `[15, 7, 5, 3, 9, 6, 2, 4, 32]`
 <!-- signature:end -->
 
 ## Links
@@ -65,3 +67,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting easy 10`
+
+_No solutions yet._
+<!-- results:end -->

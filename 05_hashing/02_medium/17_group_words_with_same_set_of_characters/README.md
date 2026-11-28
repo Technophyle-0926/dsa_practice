@@ -34,7 +34,7 @@ All words with same set of characters are printed together in a line.
 List<List<String>> groupWordsSameCharacters(List<String> words)
 ```
 
-> **Note:** Groups ordered by first appearance, words within a group in input order; single-word groups included.
+> **Note:** Groups ordered by first appearance, words within a group in input order; single-word groups included. Duplicate words are kept: every occurrence is listed in its group.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -54,3 +54,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 17`
+
+_No solutions yet._
+<!-- results:end -->

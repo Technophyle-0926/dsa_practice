@@ -29,6 +29,8 @@ Explanation: Binary representation of 19 is 10011, hence position of first set b
 int rightmostBit(int n)
 ```
 
+> **Note:** Positions are 1-based from the right; return 0 for n = 0.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `rightmostBit(18)` → `2`
@@ -48,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 2`
+
+_No solutions yet._
+<!-- results:end -->

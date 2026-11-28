@@ -15,7 +15,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "A part with a leading zero (e.g. \"01\" or \"00\") is invalid; \"0\" on its own is valid."
   },
   "example": {
     "call": "isValidIpv4(\"172.16.254.1\")",

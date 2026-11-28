@@ -113,12 +113,17 @@ Each tested problem has, in this repo:
 
 The correct answers come from **reference solutions** kept out of this public repo, in
 `~/Dev/Personal/dsa_practice_reference` (also pushed to the private repo `dsa_practice_reference`),
-with the same folder layout: `reference.dart` (efficient) and `brute.dart` (simple, independent).
+with the same folder layout: `reference.dart` (efficient, using the approach the course teaches),
+`brute.dart` (simple, independent) and `alt_*.dart` (other reasonable solutions a learner might write:
+hashing vs sorting, recursive vs iterative, Dart built-ins).
 
 - **Add or change tests**: edit `tests.dart`, then `dart run tool/lock_tests.dart <problem>` (needs the
   reference repo next to this one, or `--ref <dir>`). It runs the reference on every case, checks the
-  brute force agrees on all small cases, and rewrites `expected.json`. Push both files to `main`;
-  *Retest* re-runs those problems for everyone.
+  brute force agrees on all small cases, and rewrites `expected.json`. Then it grades every
+  `alt_*.dart` like a contributor's solution on all cases: each must pass within the time and memory
+  limits, which proves the large cases are fair to every sensible approach. A reference that averages
+  over 1 s per large case is flagged. Run it on a quiet machine: under heavy load timings are inflated
+  and the flags are noise. Push the changed files to `main`; *Retest* re-runs those problems for everyone.
 - **A friend says a test is wrong**: run their solution and the reference on the failing case
   (`./dsa test` shows the input) and compare.
 - **Limits**: 30 s per solution locally and 60 s on GitHub in total, 256 MB extra memory (per problem

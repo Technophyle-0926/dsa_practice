@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "n may be negative; return n²."
   },
   "example": {
     "call": "squareWithoutPow(5)",

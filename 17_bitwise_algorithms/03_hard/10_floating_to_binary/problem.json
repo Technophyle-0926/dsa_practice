@@ -16,7 +16,7 @@
     ],
     "returns": "String",
     "verified": true,
-    "note": "Return the 32-bit IEEE 754 single-precision bit string."
+    "note": "Return the 32-bit IEEE 754 single-precision bit string (1 sign, 8 exponent, 23 mantissa bits). x is 0 or a normal value exactly representable as a 32-bit float (no rounding, no subnormals)."
   },
   "example": {
     "call": "floatToBinary(10.75)",

@@ -19,7 +19,8 @@
       }
     ],
     "returns": "List<int>",
-    "verified": true
+    "verified": true,
+    "note": "Return any one quadruplet of elements at four different indices whose sum is target, in any order; return [] if none exists."
   },
   "example": {
     "call": "solve4SumFindAny([2, 4, 6, 8, 1, 3], 15)",

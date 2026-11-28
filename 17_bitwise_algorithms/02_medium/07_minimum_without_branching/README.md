@@ -15,7 +15,7 @@ Below are the methods to get minimum(or maximum) without using branching. Typica
 int minWithoutBranching(int x, int y)
 ```
 
-> **Note:** Return min(x, y) using bitwise operations, without branching.
+> **Note:** Return min(x, y) using bitwise operations, without branching. Inputs are in the range −1e9..1e9.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 <!-- signature:end -->
@@ -33,3 +33,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 7`
+
+_No solutions yet._
+<!-- results:end -->

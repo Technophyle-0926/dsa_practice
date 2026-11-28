@@ -17,5 +17,8 @@
     "returns": "int",
     "verified": true
   },
-  "example": null
+  "example": {
+    "call": "romanToInteger(\"MCMIV\")",
+    "expected": "1904"
+  }
 }

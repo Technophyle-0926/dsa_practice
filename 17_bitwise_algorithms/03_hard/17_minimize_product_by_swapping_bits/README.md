@@ -35,7 +35,7 @@ Hence, the minimum product = 1*1*1*6*6*6*7 = 1512 % 1e9+7 = 1512.
 int minimizeProductSwappingBits(int n)
 ```
 
-> **Note:** n is a power of 2; answer modulo 10^9 + 7.
+> **Note:** n is a power of 2, 2 ≤ n ≤ 2^59; answer modulo 10^9 + 7.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -55,3 +55,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms hard 17`
+
+_No solutions yet._
+<!-- results:end -->

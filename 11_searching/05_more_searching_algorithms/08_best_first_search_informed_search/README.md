@@ -35,6 +35,8 @@ Explanation: Following describes the working of best first search:
 List<int> bestFirstSearchInformedSearch(int source, int target, List<List<int>> edgeList)
 ```
 
+> **Note:** Graph is undirected; node ids are 0..V-1 and each appears in edgeList. Start from source with a min-priority queue of (edge weight, node), ties to the smaller node. Mark a node visited when it is pushed. Append each popped node to the result and stop after popping target. If target is unreachable, return all popped nodes.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `bestFirstSearchInformedSearch(0, 9, [[0, 1, 3], [0, 2, 6], [0, 3, 5], [1, 4, 9], [1, 5, 8], [2, 6, 12], [2, 7, 14], [3, 8, 7], [8, 9, 5], [8, 10, 6], [9, 11, 1], [9, 12, 10], [9, 13, 2]])` → `0 1 3 2 8 9`
@@ -53,3 +55,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching more_searching_algorithms 8`
+
+_No solutions yet._
+<!-- results:end -->

@@ -15,7 +15,8 @@
       }
     ],
     "returns": "List<String>",
-    "verified": true
+    "verified": true,
+    "note": "Return each distinct permutation once, sorted in ascending (lexicographic) order (e.g. \"AAA\" → [\"AAA\"], \"AAB\" → [\"AAB\", \"ABA\", \"BAA\"])."
   },
   "example": {
     "call": "permutationsString(\"ABC\")",

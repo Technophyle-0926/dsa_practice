@@ -28,7 +28,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Search only arr[fromIndex, toIndex) (sorted); return the index of key, else -(insertionPoint) - 1."
+    "note": "Search only arr[fromIndex, toIndex) (fromIndex <= toIndex; only that range is sorted). Return the index in arr of key (any one if key repeats), else -(insertionPoint) - 1, where insertionPoint is an index into arr between fromIndex and toIndex: the first index in the range whose element is greater than key, or toIndex if none."
   },
   "example": {
     "call": "binarySearchInRange([10, 15, 20, 22, 35], 1, 4, 22)",

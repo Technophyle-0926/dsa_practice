@@ -44,8 +44,8 @@ Source: [GeeksforGeeks – Hashing](https://www.geeksforgeeks.org/dsa/hashing-da
 | Medium | 6 | [Longest Subarray with Majority Greater Than K](02_medium/06_longest_subarray_with_majority_greater_than_k/README.md) | [link](https://www.geeksforgeeks.org/problems/longest-subarray-with-majority-greater-than-k/1) |  |
 | Medium | 7 | [Number of Employees Under every Employee](02_medium/07_number_of_employees_under_every_employee/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-number-of-employees-under-every-manager/) |  |
 | Medium | 8 | [Largest subarray with 0 sum](02_medium/08_largest_subarray_with_0_sum/README.md) | [link](https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1) |  |
-| Medium | 9 | [Subarray with given sum](02_medium/09_subarray_with_given_sum/README.md) | [link](https://www.geeksforgeeks.org/problems/hopscotch4857/1) |  |
-| Medium | 10 | [Longest Consecutive subsequence](02_medium/10_longest_consecutive_subsequence/README.md) | [link](https://www.geeksforgeeks.org/problems/split-array-into-minimum-subsets/1) |  |
+| Medium | 9 | [Subarray with given sum](02_medium/09_subarray_with_given_sum/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-subarray-with-given-sum-in-array-of-integers/) |  |
+| Medium | 10 | [Longest Consecutive subsequence](02_medium/10_longest_consecutive_subsequence/README.md) | [link](https://www.geeksforgeeks.org/problems/longest-consecutive-subsequence2449/1) |  |
 | Medium | 11 | [Largest Fibonacci Subset](02_medium/11_largest_fibonacci_subset/README.md) | [link](https://www.geeksforgeeks.org/problems/largest-fibonacci-subsequence2206/1) |  |
 | Medium | 12 | [Distincts in every window of size k](02_medium/12_distincts_in_every_window_of_size_k/README.md) | [link](https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1) |  |
 | Medium | 13 | [Insert, delete, search and getRandom](02_medium/13_insert_delete_search_and_getrandom/README.md) | [link](https://www.geeksforgeeks.org/dsa/design-a-data-structure-that-supports-insert-delete-search-and-getrandom-in-constant-time/) |  |

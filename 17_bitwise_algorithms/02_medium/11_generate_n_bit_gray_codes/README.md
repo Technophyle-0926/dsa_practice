@@ -27,6 +27,8 @@ Explanation: The sequence starts with 000, and every consecutive pair of codes d
 List<String> generateNBitGrayCodes(int n)
 ```
 
+> **Note:** Any sequence of all 2^n codes that starts with n zeros and changes exactly one bit at each step is accepted.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `generateNBitGrayCodes(2)` → `["00", "01", "11", "10"]`
@@ -46,3 +48,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 11`
+
+_No solutions yet._
+<!-- results:end -->

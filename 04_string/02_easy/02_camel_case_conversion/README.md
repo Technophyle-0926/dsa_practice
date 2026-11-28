@@ -25,6 +25,8 @@ Output: "hereComesTheGarden"
 String camelCaseConversion(String s)
 ```
 
+> **Note:** Words are separated by single spaces; there are no leading or trailing spaces.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `camelCaseConversion("i got intern at geeksforgeeks")` → `"iGotInternAtGeeksforgeeks"`
@@ -44,3 +46,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string easy 2`
+
+_No solutions yet._
+<!-- results:end -->

@@ -29,6 +29,8 @@ Explanation: Frequency of 5 is 3, frequency of 11 is 2, frequency of 7 is 2, and
 List<int> topKFrequentElements(List<int> arr, int k)
 ```
 
+> **Note:** Order by frequency descending; for equal frequency, larger value first.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `topKFrequentElements([3, 1, 4, 4, 5, 2, 6, 1], 2)` → `[4, 1]`
@@ -48,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting hard 2`
+
+_No solutions yet._
+<!-- results:end -->

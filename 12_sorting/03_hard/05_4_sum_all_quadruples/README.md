@@ -1,4 +1,4 @@
-# 5. 4 Sum - All Quadruples
+# 5. 4 Sum - Closest Quadruplet
 
 **Category:** Sorting → Hard
 
@@ -11,28 +11,21 @@ Given an array **arr[]** of **n** integers and an integer **target**, the task i
 **Examples:**
 
 ```
-Input: arr[] = {4, 5, 3, 4, 1, 2}, target = 13
-Output: {4, 5, 3, 1}
-Explanation:
-Sum of quadruplets:
-4 + 5 + 3 + 4 = 16
-4 + 5 + 3 + 1 = 13
-4 + 5 + 3 + 2 = 14
-5 + 3 + 4 + 4 = 16
-....
-Quadruplet having sum 13 is closest to the target.
+Input: arr[] = [4, 5, 3, 4, 1, 2], target = 13
+Output: [1, 3, 4, 5]
+Explanation: 1 + 3 + 4 + 5 = 13 equals the target. [2, 3, 4, 4] (sum 13) is also a valid answer.
 ```
 
 ```
-Input: arr[] = {1, 2, 3, 4, 10}, target = 20
-Output: {1, 3, 5, 10}
+Input: arr[] = [1, 2, 3, 4, 10], target = 20
+Output: [2, 3, 4, 10]
 Explanation:
 Sum of quadruplets:
 1 + 2 + 3 + 4 = 10
 1 + 2 + 3 + 10 = 16
+1 + 2 + 4 + 10 = 17
+1 + 3 + 4 + 10 = 18
 2 + 3 + 4 + 10 = 19
-1 + 3 + 4  + 10 = 18
-...
 Quadruplet having sum 19 is closest to the target.
 ```
 
@@ -63,3 +56,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting hard 5`
+
+_No solutions yet._
+<!-- results:end -->

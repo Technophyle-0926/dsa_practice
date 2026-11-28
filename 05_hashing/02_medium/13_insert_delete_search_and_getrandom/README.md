@@ -33,7 +33,7 @@ Swapping is done because the last element can be removed in O(1) time.
 List<int> randomizedSet(List<String> ops, List<List<int>> args)
 ```
 
-> **Note:** ops[i] is 'insert', 'remove', 'search' (args[i] = [x]) or 'getRandom' (args[i] = []); returns one value per op: 1/0 for insert/remove/search success, the element for getRandom.
+> **Note:** ops[i] is 'insert', 'remove', 'search' (args[i] = [x]) or 'getRandom' (args[i] = []); returns one value per op: 1/0 for insert/remove/search success, the element for getRandom. getRandom is only called when the set is non-empty; it must return a uniformly random current element.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -53,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 13`
+
+_No solutions yet._
+<!-- results:end -->

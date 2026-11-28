@@ -27,6 +27,8 @@ Explanation: In this case, the common difference is 5, and 26 is missing between
 int missingAp(List<int> arr)
 ```
 
+> **Note:** The array has at least 3 elements and the progression is non-decreasing.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `missingAp([2, 4, 8, 10, 12, 14])` → `6`
@@ -46,3 +48,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching medium 11`
+
+_No solutions yet._
+<!-- results:end -->

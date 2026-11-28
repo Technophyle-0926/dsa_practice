@@ -49,6 +49,8 @@ which is 704 in decimal.
 List<int> rotateBits(int n, int d)
 ```
 
+> **Note:** n is treated as 16-bit unsigned; d can be larger than 16 (rotate by d mod 16); return [leftRotation, rightRotation].
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `rotateBits(28, 2)` → `[112, 7]`
@@ -68,3 +70,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 5`
+
+_No solutions yet._
+<!-- results:end -->

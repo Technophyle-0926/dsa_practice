@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Return the value of the most significant set bit, not its position, e.g. 10 -> 8 (n itself if n is a power of two). Return 0 for n = 0."
   },
   "example": {
     "call": "mostSignificantBit(10)",

@@ -29,6 +29,8 @@ Explanation: No quadruplet adds up to a sum of 20.
 List<int> solve4SumFindAny(List<int> arr, int target)
 ```
 
+> **Note:** Return any one quadruplet of elements at four different indices whose sum is target, in any order; return [] if none exists.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `solve4SumFindAny([2, 4, 6, 8, 1, 3], 15)` → `[2, 4, 6, 3]`
@@ -47,3 +49,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting medium 23`
+
+_No solutions yet._
+<!-- results:end -->

@@ -19,10 +19,11 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Both strings have the same length; a manipulation replaces one character with another."
   },
   "example": {
-    "call": "makeTwoStringsAnagramWithout(\"abc\", \"cb\")",
-    "expected": "1"
+    "call": "makeTwoStringsAnagramWithout(\"ddcf\", \"cedk\")",
+    "expected": "2"
   }
 }

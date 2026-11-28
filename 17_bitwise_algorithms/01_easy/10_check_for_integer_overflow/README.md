@@ -34,6 +34,8 @@ Explanation: The sum -100 + 100 = 0 is within the valid integer range, so no ove
 int checkIntegerOverflow(int a, int b)
 ```
 
+> **Note:** Treat a and b as 32-bit signed integers. Return -1 if a + b is outside [-2^31, 2^31 - 1], otherwise return the sum.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `checkIntegerOverflow(1000000000, 1000000000)` → `2000000000`
@@ -52,3 +54,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 10`
+
+_No solutions yet._
+<!-- results:end -->

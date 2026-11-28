@@ -15,7 +15,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "The answer must contain exactly the letters that appear in words, each once. A longer word placed before its own prefix (e.g. [\"abc\", \"ab\"]) is invalid -> return \"\"."
   },
   "example": {
     "call": "alienDictionary([\"baa\", \"abcd\", \"abca\", \"cab\", \"cad\"])",

@@ -9,9 +9,9 @@ Given an array **arr[]** of strings, which needs to be sorted in ascending order
 **Examples:**
 
 ```
-Input: arr[] = ["GeeksforGeeeks", "I", "from", "am"]
+Input: arr[] = ["GeeksforGeeks", "I", "from", "am"]
 Output: ["I", "am", "from", "GeeksforGeeks"]
-Explanation: The strings are sorted in increasing order of their lengths, starting from the shortest string "I" to the longest one "GeeksforGeeeks".
+Explanation: The strings are sorted in increasing order of their lengths, starting from the shortest string "I" to the longest one "GeeksforGeeks".
 ```
 
 ```
@@ -27,9 +27,11 @@ Explanation: The strings are sorted by length: "You", "are", "looking", and then
 List<String> sortStringsLengths(List<String> arr)
 ```
 
+> **Note:** Strings of equal length keep their original order. Dart's List.sort is not stable, so a plain length comparator can reorder them: break ties by original index, or use a stable method such as bucketing by length.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
-**Example:** `sortStringsLengths(["GeeksforGeeeks", "I", "from", "am"])` → `["I", "am", "from", "GeeksforGeeks"]`
+**Example:** `sortStringsLengths(["GeeksforGeeks", "I", "from", "am"])` → `["I", "am", "from", "GeeksforGeeks"]`
 <!-- signature:end -->
 
 ## Links
@@ -46,3 +48,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting easy 12`
+
+_No solutions yet._
+<!-- results:end -->

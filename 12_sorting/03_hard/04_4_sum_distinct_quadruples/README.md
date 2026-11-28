@@ -36,6 +36,8 @@ Output: [[1, 1, 1, 1]]
 List<List<int>> solve4SumDistinctQuadruples(List<int> arr, int target)
 ```
 
+> **Note:** Quadruplets may be returned in any order; each must be sorted ascending.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `solve4SumDistinctQuadruples([10, 11, 10, 12, 11], 43)` → `[[10, 10, 11, 12]]`
@@ -55,3 +57,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting hard 4`
+
+_No solutions yet._
+<!-- results:end -->

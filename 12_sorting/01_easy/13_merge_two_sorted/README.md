@@ -6,11 +6,12 @@
 
 Given two sorted arrays **arr1[]** of size n and **arr2[]** of size m. Merge these two arrays.
 After the merge, the first n smallest elements of the combined sorted array should be stored in arr1[], and the remaining m largest elements should be stored in arr2[]. After the merging process, both arr1[] and arr2[] must remain sorted in non-decreasing order.
+
 **Examples:**
 
 ```
 Input: arr1[] = [1, 3, 4, 5], arr2[] = [2, 4, 6, 8]
-Output: arr1[] = [1, 2, 3, 4], arr2[] = [4 5, 6, 8]
+Output: arr1[] = [1, 2, 3, 4], arr2[] = [4, 5, 6, 8]
 Explanation: Combined sorted array = [1, 2, 3, 4, 4, 5, 6, 8], array arr1[] contains smallest 4 elements: 1, 2, 3, 4, and array arr2[] contains the remaining 4 elements: 4, 5, 6, 8.
 ```
 
@@ -48,3 +49,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting easy 13`
+
+_No solutions yet._
+<!-- results:end -->

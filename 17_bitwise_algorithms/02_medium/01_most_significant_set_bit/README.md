@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given a number, find the greatest number less than the given a number which is the power of two or find the most significant bit number .
+Given a number, find the greatest power of two less than or equal to the given number or find the most significant bit number .
 
 **Examples:**
 
@@ -36,6 +36,8 @@ An **efficient solution** for a fixed size integer (say 32 bits) is to one by on
 int mostSignificantBit(int n)
 ```
 
+> **Note:** Return the value of the most significant set bit, not its position, e.g. 10 -> 8 (n itself if n is a power of two). Return 0 for n = 0.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `mostSignificantBit(10)` → `8`
@@ -54,3 +56,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 1`
+
+_No solutions yet._
+<!-- results:end -->

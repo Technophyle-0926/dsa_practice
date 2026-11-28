@@ -19,7 +19,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "|s| can be 3000: trying every split point with substring lookups (O(n³)) is too slow; loop over the dictionary words, or limit each split to the longest word length."
   },
   "example": {
     "call": "wordBreakProblem(\"ilike\", [\"i\", \"like\", \"gfg\"])",

@@ -72,7 +72,7 @@ Please refer Add two binary strings for detailed explanation and solution.
 String addBitStrings(String s1, String s2)
 ```
 
-> **Note:** Return the binary sum as a string without leading zeros.
+> **Note:** Return the sum without leading zeros, or "0" if the sum is zero. The strings can be 10^6 characters long; converting them to BigInt is too slow, so add digit by digit.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -92,3 +92,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 9`
+
+_No solutions yet._
+<!-- results:end -->

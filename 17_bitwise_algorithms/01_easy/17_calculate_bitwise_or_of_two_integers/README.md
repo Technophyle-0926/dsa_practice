@@ -31,7 +31,7 @@ Therefore, (A | B) = (7 | 9) = 15.
 int calculateBitwiseOrTwoIntegers(int x, int y)
 ```
 
-> **Note:** x is A ^ B and y is A & B; return A | B.
+> **Note:** x is A ^ B and y is A & B; return A | B. Inputs are always consistent (x & y == 0).
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -51,3 +51,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 17`
+
+_No solutions yet._
+<!-- results:end -->

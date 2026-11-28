@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Treat a and b as 32-bit signed integers. Return -1 if a + b is outside [-2^31, 2^31 - 1], otherwise return the sum."
   },
   "example": {
     "call": "checkIntegerOverflow(1000000000, 1000000000)",

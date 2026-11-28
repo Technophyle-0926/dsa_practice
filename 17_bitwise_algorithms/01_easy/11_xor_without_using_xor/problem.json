@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "x, y >= 0."
   },
   "example": {
     "call": "xorWithoutXor(1, 2)",

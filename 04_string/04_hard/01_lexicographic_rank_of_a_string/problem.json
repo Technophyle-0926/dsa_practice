@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "s has at most 20 distinct letters; return the exact rank (it fits in a 64-bit int, no modulo)."
   },
   "example": {
     "call": "lexicographicRankString(\"acb\")",

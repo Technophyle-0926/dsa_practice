@@ -4,8 +4,8 @@
   "category": "Hashing",
   "level": "Medium",
   "kind": "problem",
-  "article": "https://www.geeksforgeeks.org/dsa/count-minimum-number-subsets-subsequences-consecutive-numbers/",
-  "practice": "https://www.geeksforgeeks.org/problems/split-array-into-minimum-subsets/1",
+  "article": "https://www.geeksforgeeks.org/dsa/longest-consecutive-subsequence/",
+  "practice": "https://www.geeksforgeeks.org/problems/longest-consecutive-subsequence2449/1",
   "function": {
     "name": "longestConsecutiveSubsequence",
     "params": [
@@ -15,10 +15,11 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Duplicates may appear; they count once (e.g. [1, 2, 2, 3] → 3)."
   },
   "example": {
-    "call": "longestConsecutiveSubsequence([100, 56, 5, 6, 102, 58, 101, 57, 7, 103, 59])",
-    "expected": "3"
+    "call": "longestConsecutiveSubsequence([2, 6, 1, 9, 4, 5, 3])",
+    "expected": "6"
   }
 }

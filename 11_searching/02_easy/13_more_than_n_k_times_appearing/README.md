@@ -17,7 +17,7 @@ Explanation: The elements 2 and 3 each occur 3 times, which is more than n/k = 2
 ```
 Input: arr[ ] = [9, 10, 7, 9, 2, 9, 10], k = 3
 Output: 1
-Explanation: Both 2 and 3 appear 2 times in the array, which is more than n/k.
+Explanation: n/k = 7/3 ≈ 2.33. Only 9 appears more often than that (3 times); 10 appears only 2 times.
 ```
 
 <!-- signature:start -->
@@ -46,3 +46,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching easy 13`
+
+_No solutions yet._
+<!-- results:end -->

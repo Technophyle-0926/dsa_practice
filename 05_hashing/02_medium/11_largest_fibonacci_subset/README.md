@@ -27,6 +27,8 @@ Explanation: The output numbers are the only Fibonacci numbers in array.
 List<int> largestFibonacciSubset(List<int> arr)
 ```
 
+> **Note:** Return the Fibonacci elements (0, 1, 2, 3, 5, 8, …) in their original order, keeping duplicates.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `largestFibonacciSubset([1, 4, 3, 9, 10, 13, 7])` → `[1, 3, 13]`
@@ -46,3 +48,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 11`
+
+_No solutions yet._
+<!-- results:end -->

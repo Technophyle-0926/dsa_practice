@@ -23,7 +23,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Inputs are in the range −1e9..1e9."
   },
   "example": {
     "call": "smallestThree(2, 5, 7)",

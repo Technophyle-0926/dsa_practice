@@ -15,7 +15,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "Replace every space, including leading, trailing and consecutive ones; do not trim."
   },
   "example": {
     "call": "urlify(\"i love programming\")",

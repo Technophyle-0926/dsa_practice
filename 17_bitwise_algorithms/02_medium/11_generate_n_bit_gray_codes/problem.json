@@ -15,7 +15,8 @@
       }
     ],
     "returns": "List<String>",
-    "verified": true
+    "verified": true,
+    "note": "Any sequence of all 2^n codes that starts with n zeros and changes exactly one bit at each step is accepted."
   },
   "example": {
     "call": "generateNBitGrayCodes(2)",

@@ -33,7 +33,7 @@ The above algorithm is called Karatsuba algorithm and it can be used for any bas
 int karatsubaMultiply(String x, String y)
 ```
 
-> **Note:** Inputs are binary strings; return the product as a decimal int.
+> **Note:** Inputs are binary strings of length 1–31 (the two lengths may differ; leading zeros allowed). Return the product as a decimal int.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -53,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms hard 2`
+
+_No solutions yet._
+<!-- results:end -->

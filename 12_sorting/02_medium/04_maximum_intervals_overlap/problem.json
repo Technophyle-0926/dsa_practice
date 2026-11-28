@@ -20,7 +20,7 @@
     ],
     "returns": "List<int>",
     "verified": true,
-    "note": "Returns [maxGuests, earliest time at which that maximum occurs]."
+    "note": "Returns [maxGuests, earliest time at which that maximum occurs]. A guest is present from entry time to exit time inclusive, so a guest entering at time t overlaps one leaving at t."
   },
   "example": {
     "call": "maximumIntervalsOverlap([1, 2, 9, 5, 5], [4, 5, 12, 9, 12])",

@@ -58,7 +58,7 @@ Output: 3
 ```
 
 ```
-charArr[] = {'g','p','q','c','i'}
+charArr[] = {'c','g','i','p','q'}
 ```
 
 ```
@@ -94,7 +94,7 @@ Output: -2 as it is the insertion point of 1.5
 ```
 
 ```
-floatArr[] = {10.2f,15.1f,2.2f,3.5f}
+floatArr[] = {10.2f,2.2f,3.5f,15.1f}
 ```
 
 ```
@@ -106,7 +106,7 @@ Output: -5
 ```
 
 ```
-shortArr[] = {10,20,15,22,35}
+shortArr[] = {10,15,20,22,35}
 ```
 
 ```
@@ -124,7 +124,7 @@ Output: -1
 int binarySearchInRange(List<int> arr, int fromIndex, int toIndex, int key)
 ```
 
-> **Note:** Search only arr[fromIndex, toIndex) (sorted); return the index of key, else -(insertionPoint) - 1.
+> **Note:** Search only arr[fromIndex, toIndex) (fromIndex <= toIndex; only that range is sorted). Return the index in arr of key (any one if key repeats), else -(insertionPoint) - 1, where insertionPoint is an index into arr between fromIndex and toIndex: the first index in the range whose element is greater than key, or toIndex if none.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -144,3 +144,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching binary_search_implementations 3`
+
+_No solutions yet._
+<!-- results:end -->

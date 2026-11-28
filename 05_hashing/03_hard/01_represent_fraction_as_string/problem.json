@@ -19,7 +19,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "1 <= a, b; if b divides a, return just the integer (no decimal point), e.g. 4/2 -> \"2\"."
   },
   "example": {
     "call": "representFractionAsString(1, 2)",

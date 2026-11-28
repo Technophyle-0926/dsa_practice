@@ -25,6 +25,8 @@ Explanation: Numbers 50, 52, 53, 54 and 55 lie in the range [50, 55] but are not
 List<int> missingRange(List<int> arr, int low, int high)
 ```
 
+> **Note:** Return an empty list if no number in [low, high] is missing; values in arr may repeat or lie outside the range.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `missingRange([10, 12, 11, 15], 10, 15)` → `[13, 14]`
@@ -44,3 +46,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing easy 14`
+
+_No solutions yet._
+<!-- results:end -->

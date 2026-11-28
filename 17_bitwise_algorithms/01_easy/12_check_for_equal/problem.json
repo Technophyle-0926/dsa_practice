@@ -22,5 +22,8 @@
     "verified": true,
     "note": "Return true if a == b, without arithmetic or comparison operators (e.g. using XOR)."
   },
-  "example": null
+  "example": {
+    "call": "checkEqual(10, 10)",
+    "expected": "true"
+  }
 }

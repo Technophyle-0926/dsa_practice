@@ -33,6 +33,8 @@ Explanation: The smallest of the 3 integers is b, which is equal to 1.
 int smallestThree(int a, int b, int c)
 ```
 
+> **Note:** Inputs are in the range −1e9..1e9.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `smallestThree(2, 5, 7)` → `2`
@@ -51,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 6`
+
+_No solutions yet._
+<!-- results:end -->

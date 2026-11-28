@@ -30,7 +30,7 @@ Output :  "a"
 List<String> generateAllSubstrings(String s)
 ```
 
-> **Note:** Ordered by start index, then by increasing length.
+> **Note:** Ordered by start index, then by increasing length. Duplicates are kept (|s|(|s|+1)/2 strings in total).
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -50,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string basic_operations 9`
+
+_No solutions yet._
+<!-- results:end -->
