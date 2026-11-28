@@ -416,7 +416,13 @@
     Object.keys(ctx.users).forEach((u) => arr(obj(ctx.users[u]).history).forEach((e) => {
       if (e && parseTime(e.at) != null) ev.push(Object.assign({ user: u }, e));
     }));
-    return ev.sort((a, b) => parseTime(b.at) - parseTime(a.at));
+    // Mark each user's first passing event per problem; later passing ones are resubmissions.
+    const seen = new Set();
+    ev.sort((a, b) => parseTime(a.at) - parseTime(b.at)).forEach((e) => {
+      const key = e.user + '\u0000' + e.problem;
+      if ((e.status === 'pass' || e.status === 'solved') && !seen.has(key)) { seen.add(key); e.first = true; }
+    });
+    return ev.reverse();
   }
   function activity(ctx, limit, user) {
     let ev = allEvents(ctx);
@@ -426,7 +432,7 @@
     return '<ol class="feed">' + ev.map((e) => {
       const ok = e.status === 'pass' || e.status === 'solved';
       return '<li><span class="dot ' + (ok ? 'ok' : 'bad') + '" aria-hidden="true"></span><div>' + userLink(ctx, e.user) + ' ' +
-        (ok ? 'solved' : 'submitted') + ' ' + problemLink(ctx, e.problem) +
+        (ok ? (e.first ? 'solved' : 'resubmitted') : 'submitted') + ' ' + problemLink(ctx, e.problem) +
         (ok ? '' : ' · ' + statusPill(e.status)) +
         (num(e.timeUs) != null ? ' · <span class="mono">' + fmtMs(e.timeUs) + '</span>' : '') +
         '<div class="muted small">' + esc(fmtAgo(e.at, ctx.now)) + (e.kind === 'backfill' ? ' · from git history' : '') + '</div></div></li>';
