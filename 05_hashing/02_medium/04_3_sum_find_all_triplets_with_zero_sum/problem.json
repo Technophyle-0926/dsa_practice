@@ -15,7 +15,8 @@
       }
     ],
     "returns": "List<List<int>>",
-    "verified": true
+    "verified": true,
+    "note": "Return each triplet as [i, j, k] with i < j < k; the triplets may be in any order."
   },
   "example": {
     "call": "solve3SumFindAllTriplets([0, -1, 2, -3, 1])",

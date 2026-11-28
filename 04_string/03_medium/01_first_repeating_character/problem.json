@@ -16,7 +16,7 @@
     ],
     "returns": "String",
     "verified": true,
-    "note": "Return \"-1\" if no character repeats."
+    "note": "Return \"-1\" if no character repeats. s may contain spaces as well as lowercase letters; a space counts as a character like any other."
   },
   "example": {
     "call": "firstRepeatingCharacter(\"geeksforgeeks\")",

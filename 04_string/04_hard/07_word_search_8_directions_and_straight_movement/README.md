@@ -18,7 +18,7 @@ Output: [[0, 0], [0, 8], [1, 0]]
 
 ```
 Input:  grid = [[a, b, a, b], [a, b, e, b], [e, b, e, b]], word = "abe"
-Output:  [[0, 0[, [0, 2], [1, 0]]
+Output:  [[0, 0], [0, 2], [1, 0]]
 ```
 
 <!-- signature:start -->
@@ -27,6 +27,8 @@ Output:  [[0, 0[, [0, 2], [1, 0]]
 ```dart
 List<List<int>> wordSearch8DirectionsStraight(List<List<String>> grid, String word)
 ```
+
+> **Note:** Return the distinct starting cells [row, col] in row-major order (sorted); return an empty list if the word is not found.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -47,3 +49,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string hard 7`
+
+_No solutions yet._
+<!-- results:end -->

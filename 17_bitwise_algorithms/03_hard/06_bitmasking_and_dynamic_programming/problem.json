@@ -16,7 +16,10 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Grid cells are 'o' (start), '*' (house), 'x' (blocked), '.' (street); return min moves to visit all houses or -1."
+    "note": "Grid cells are 'o' (start, exactly one), '*' (house, at most 10), 'x' (blocked), '.' (street); the grid is at most 20×20. The walk does not need to return to 'o'. Return the minimum number of moves, 0 if there are no houses, or -1 if some house is unreachable."
   },
-  "example": null
+  "example": {
+    "call": "minDistanceVisitAllHouses([['o', '.', '*'], ['x', '.', 'x'], ['*', '.', '*']])",
+    "expected": "8"
+  }
 }

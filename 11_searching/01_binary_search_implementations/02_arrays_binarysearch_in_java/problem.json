@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "arr is sorted; return the index of key, else -(insertionPoint) - 1 like Java's Arrays.binarySearch."
+    "note": "arr is sorted ascending; return an index of key (any one if key repeats), else -(insertionPoint) - 1, where insertionPoint is the index of the first element greater than key (arr.length if none)."
   },
   "example": {
     "call": "arraysBinarySearch([10, 15, 20, 22, 35], 22)",

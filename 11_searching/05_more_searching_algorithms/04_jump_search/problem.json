@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "arr is sorted; returns the 0-based index of x, or -1 if not present."
+    "note": "arr is non-empty and sorted ascending; returns the 0-based index of x, or -1 if not present. If x occurs several times, any of its indices is accepted."
   },
   "example": {
     "call": "jumpSearch([0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610], 55)",

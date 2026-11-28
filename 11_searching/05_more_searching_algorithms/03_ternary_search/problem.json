@@ -19,7 +19,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "arr is non-empty and sorted ascending; return true if x is present."
   },
   "example": {
     "call": "ternarySearch([1, 2, 3, 4, 6], 6)",

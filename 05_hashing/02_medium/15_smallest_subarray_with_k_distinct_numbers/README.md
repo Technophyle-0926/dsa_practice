@@ -19,7 +19,7 @@ Explanation: K Different numbers are present in range of [5,7]  with the minimum
 Input: arr[] = { 1, 2, 2, 3}
             k = 2
 Output: 0 1
-Explanation: K Different numbers are present in range of [0,2] , with the minimum length and index.
+Explanation: K Different numbers are present in range of [0,1], with the minimum length and index.
 
 Input: arr[] = {1, 1, 2, 1, 2}
             k = 3
@@ -54,3 +54,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 15`
+
+_No solutions yet._
+<!-- results:end -->

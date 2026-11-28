@@ -1,5 +1,5 @@
 {
-  "title": "K-th Smallest",
+  "title": "K Largest Elements",
   "number": 12,
   "category": "Sorting",
   "level": "Medium",
@@ -20,7 +20,7 @@
     ],
     "returns": "List<int>",
     "verified": true,
-    "note": "Returns the k largest elements in decreasing order."
+    "note": "Returns the k largest elements in decreasing order. Duplicates count separately."
   },
   "example": {
     "call": "kLargestElements([12, 5, 787, 1, 23], 2)",

@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Return min(x, y) using bitwise operations, without branching."
+    "note": "Return min(x, y) using bitwise operations, without branching. Inputs are in the range −1e9..1e9."
   },
   "example": null
 }

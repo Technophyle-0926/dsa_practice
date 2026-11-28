@@ -35,6 +35,8 @@ Explanation: There are no adjacent duplicate characters
 String removeAdjacent(String s)
 ```
 
+> **Note:** Each round deletes every block of 2 or more equal adjacent characters at the same time; repeat until no such block remains (e.g. "abbaa" -> "a").
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `removeAdjacent("geeksforgeek")` → `"gksforgk"`
@@ -54,3 +56,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string medium 10`
+
+_No solutions yet._
+<!-- results:end -->

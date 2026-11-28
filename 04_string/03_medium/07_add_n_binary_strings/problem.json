@@ -15,7 +15,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "Each input is \"0\" or has no leading zeros; return the sum with no leading zeros (\"0\" if it is zero)."
   },
   "example": {
     "call": "addNBinaryStrings([\"1101\", \"111\"])",

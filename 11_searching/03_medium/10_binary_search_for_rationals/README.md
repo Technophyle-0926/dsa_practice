@@ -33,7 +33,7 @@ Explanation: The given rational number 1/2 is present at index 0 in the array.
 int searchRational(List<List<int>> arr, List<int> x)
 ```
 
-> **Note:** Each rational is [p, q] meaning p/q; return the index of a value equal to x, or -1.
+> **Note:** Each rational is [p, q] meaning p/q, with p and q positive; values in arr are distinct and strictly increasing, and equality is by value (2/4 equals 1/2). Return the index of a value equal to x, or -1.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -53,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching medium 10`
+
+_No solutions yet._
+<!-- results:end -->

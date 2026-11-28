@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Distinct means appearing exactly once; return the k-th such element in array order, or -1 if there are fewer than k."
   },
   "example": {
     "call": "kThDistinctOrNon([1, 2, 1, 3, 4, 2], 2)",

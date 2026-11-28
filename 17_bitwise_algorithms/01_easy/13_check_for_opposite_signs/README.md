@@ -33,6 +33,8 @@ Explanation: One number is negative and the other is positive, so their signs ar
 bool checkOppositeSigns(int a, int b)
 ```
 
+> **Note:** Zero counts as non-negative: (0, -5) -> true, (0, 5) -> false.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `checkOppositeSigns(-5, 10)` → `true`
@@ -51,3 +53,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 13`
+
+_No solutions yet._
+<!-- results:end -->

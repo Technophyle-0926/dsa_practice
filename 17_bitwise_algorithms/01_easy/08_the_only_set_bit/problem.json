@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Position is 1-based from the LSB; return -1 if n has zero or more than one set bit."
   },
   "example": {
     "call": "onlyBit(2)",

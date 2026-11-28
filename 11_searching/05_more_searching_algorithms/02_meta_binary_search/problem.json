@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "arr is sorted; returns the 0-based index of key, or -1 if not present."
+    "note": "arr is non-empty and sorted ascending; returns the 0-based index of key, or -1 if not present. If key occurs several times, any of its indices is accepted."
   },
   "example": {
     "call": "metaBinarySearch([-10, -5, 4, 6, 8, 10, 11], 10)",

@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an unsorted array arr[] of distinct integers, find the largest pair sum in it. If there are less than 2 elements, then we need to return -1.
+Given an unsorted array arr[] of integers (values may repeat), find the largest sum of two elements at different positions. If there are fewer than 2 elements, return -1.
 
 ```
 Input :  arr[] =  [12, 34, 10, 6, 40]
@@ -15,7 +15,7 @@ Explanation : The two largest elements are `40` and `34`. Their sum is `74`.
 ```
 Input : arr[]  = [10, 10, 10]
 Output : 20
-Explanation : Any two `10'`s give the maximum sum.
+Explanation : Any two 10s give the maximum sum.
 ```
 
 ```
@@ -50,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching medium 3`
+
+_No solutions yet._
+<!-- results:end -->

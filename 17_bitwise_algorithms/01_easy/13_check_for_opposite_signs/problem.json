@@ -19,7 +19,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "Zero counts as non-negative: (0, -5) -> true, (0, 5) -> false."
   },
   "example": {
     "call": "checkOppositeSigns(-5, 10)",

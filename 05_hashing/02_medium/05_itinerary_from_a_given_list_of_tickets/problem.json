@@ -16,7 +16,7 @@
     ],
     "returns": "List<List<String>>",
     "verified": true,
-    "note": "tickets[i] = [from, to]; return the tickets in travel order."
+    "note": "tickets[i] = [from, to]; return the tickets in travel order. Every city name is distinct and the tickets form one path (at least one ticket)."
   },
   "example": {
     "call": "findItinerary([[\"Chennai\", \"Bangalore\"], [\"Bombay\", \"Delhi\"], [\"Goa\", \"Chennai\"], [\"Delhi\", \"Goa\"]])",

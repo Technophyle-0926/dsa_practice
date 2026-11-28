@@ -6,7 +6,7 @@ For every problem with tests that you pass, you get **100 × fastest time / your
 the fastest solution gets 100, one taking twice as long gets 50. Failing solutions get 0.
 Times under 1 ms count as 1 ms (smaller differences are just measurement noise).
 Times are measured on GitHub; all solutions to a problem are re-run together whenever someone
-submits it, so they are compared on the same machine. 123 problems have tests so far.
+submits it, so they are compared on the same machine. 388 problems have tests so far.
 
 | Rank | Contributor | Points | Passing tests | Not passing |
 |---|---|---|---|---|
@@ -18,6 +18,11 @@ submits it, so they are compared on the same machine. 123 problems have tests so
 |---|---|---|
 | [Logic Building](01_logic_building/README.md) | 50 | 300.0 |
 | [Array](03_array/README.md) | 50 | 100.0 |
+| [String](04_string/README.md) | 52 | 0.0 |
+| [Hashing](05_hashing/README.md) | 50 | 0.0 |
+| [Searching](11_searching/README.md) | 45 | 0.0 |
+| [Sorting](12_sorting/README.md) | 51 | 0.0 |
+| [Bitwise Algorithms](17_bitwise_algorithms/README.md) | 67 | 0.0 |
 | [Binary Indexed Tree](19_binary_indexed_tree/README.md) | 8 | 0.0 |
 | [Trie](20_trie/README.md) | 13 | 0.0 |
 | [Sqrt Decomposition](21_sqrt_decomposition/README.md) | 2 | 0.0 |

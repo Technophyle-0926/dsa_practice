@@ -35,6 +35,8 @@ Explanation: There is no triplet with sum 0.
 List<List<int>> solve3SumFindAllTriplets(List<int> arr)
 ```
 
+> **Note:** Return each triplet as [i, j, k] with i < j < k; the triplets may be in any order.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `solve3SumFindAllTriplets([0, -1, 2, -3, 1])` → `[[0, 1, 4], [2, 3, 4]]`
@@ -54,3 +56,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 4`
+
+_No solutions yet._
+<!-- results:end -->

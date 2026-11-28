@@ -15,7 +15,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "Each round deletes every block of 2 or more equal adjacent characters at the same time; repeat until no such block remains (e.g. \"abbaa\" -> \"a\")."
   },
   "example": {
     "call": "removeAdjacent(\"geeksforgeek\")",

@@ -38,7 +38,7 @@ The exact implementation varies, but the basic algorithm has two parts:
 int metaBinarySearch(List<int> arr, int key)
 ```
 
-> **Note:** arr is sorted; returns the 0-based index of key, or -1 if not present.
+> **Note:** arr is non-empty and sorted ascending; returns the 0-based index of key, or -1 if not present. If key occurs several times, any of its indices is accepted.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -58,3 +58,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching more_searching_algorithms 2`
+
+_No solutions yet._
+<!-- results:end -->

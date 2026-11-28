@@ -16,7 +16,7 @@
     ],
     "returns": "List<List<String>>",
     "verified": true,
-    "note": "Groups ordered by first appearance, words within a group in input order; single-word groups included."
+    "note": "Groups ordered by first appearance, words within a group in input order; single-word groups included. Duplicate words are kept: every occurrence is listed in its group."
   },
   "example": {
     "call": "groupWordsSameCharacters([\"may\", \"student\", \"students\", \"dog\", \"studentssess\", \"god\", \"cat\", \"act\", \"tab\", \"bat\", \"flow\", \"wolf\", \"lambs\", \"amy\", \"yam\", \"balms\", \"looped\", \"poodle\"])",

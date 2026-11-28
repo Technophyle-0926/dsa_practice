@@ -16,7 +16,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "n is a power of 2; answer modulo 10^9 + 7."
+    "note": "n is a power of 2, 2 ≤ n ≤ 2^59; answer modulo 10^9 + 7."
   },
   "example": {
     "call": "minimizeProductSwappingBits(4)",

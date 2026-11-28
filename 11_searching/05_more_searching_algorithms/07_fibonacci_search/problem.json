@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "arr is non-empty and sorted ascending; returns the 0-based index of x, or -1 if not present. If x occurs several times, any of its indices is accepted."
   },
   "example": {
     "call": "fibonacciSearch([2, 3, 4, 10, 40], 10)",

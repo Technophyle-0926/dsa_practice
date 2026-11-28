@@ -41,6 +41,8 @@ Explanation: The element 2 is not present in the array, so the output is false.
 bool ternarySearch(List<int> arr, int x)
 ```
 
+> **Note:** arr is non-empty and sorted ascending; return true if x is present.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `ternarySearch([1, 2, 3, 4, 6], 6)` → `true`
@@ -60,3 +62,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching more_searching_algorithms 3`
+
+_No solutions yet._
+<!-- results:end -->

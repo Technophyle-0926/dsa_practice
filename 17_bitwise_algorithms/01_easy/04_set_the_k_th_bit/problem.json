@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "k is 0-based from the LSB (bit 0 is the last bit)."
   },
   "example": {
     "call": "kThBit(10, 2)",

@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Each (insertion position, letter) pair counts as one way, even if two insertions produce the same string (e.g. s1 = \"a\", s2 = \"aa\" -> 2)."
   },
   "example": {
     "call": "waysIncreaseLcsLength2(\"abab\", \"abc\")",

@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Return the value of the first (leftmost) element that qualifies. The first and last elements never count. Return -1 if none qualifies."
   },
   "example": {
     "call": "partitionPoint([5, 1, 4, 3, 6, 8, 10, 7, 9])",

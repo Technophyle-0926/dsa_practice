@@ -16,7 +16,7 @@
     ],
     "returns": "List<String>",
     "verified": true,
-    "note": "Ordered by start index, then by increasing length."
+    "note": "Ordered by start index, then by increasing length. Duplicates are kept (|s|(|s|+1)/2 strings in total)."
   },
   "example": {
     "call": "generateAllSubstrings(\"abc\")",

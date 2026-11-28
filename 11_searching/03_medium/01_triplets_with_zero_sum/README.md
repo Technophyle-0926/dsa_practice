@@ -35,6 +35,8 @@ Explanation: There is no triplet with sum 0.
 List<List<int>> tripletsZeroSum(List<int> arr)
 ```
 
+> **Note:** Each triplet is listed as [i, j, k] with i < j < k; the triplets may be in any order.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `tripletsZeroSum([0, -1, 2, -3, 1])` → `[[0, 1, 4], [2, 3, 4]]`
@@ -54,3 +56,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching medium 1`
+
+_No solutions yet._
+<!-- results:end -->

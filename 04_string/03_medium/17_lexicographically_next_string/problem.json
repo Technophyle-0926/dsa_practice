@@ -15,7 +15,8 @@
       }
     ],
     "returns": "String",
-    "verified": true
+    "verified": true,
+    "note": "Return the next string in this sense: remove the trailing 'z's and increase the last remaining letter by one (\"raavz\" → \"raaw\"); if every letter is 'z', append 'a' (\"zzz\" → \"zzza\"). (Simply appending 'a' to s is not the intended answer.)"
   },
   "example": {
     "call": "lexicographicallyNextString(\"geeks\")",

@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "If several indices are fixed points, return the smallest one; return -1 if there is none."
   },
   "example": {
     "call": "fixedPoint([-10, -5, 0, 3, 7])",

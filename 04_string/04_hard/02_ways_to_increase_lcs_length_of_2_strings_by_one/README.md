@@ -22,7 +22,7 @@ Input: s1 = "abcabc", s2 = "abcd"
 Output: 4
 Explanation: The LCS length of the given two strings is 3. There are 4 valid insertions in s1 which increase the LCS length to 4:
 "abcdabc" -> LCS = 4
-"abcadcb" -> LCS = 4
+"abcadbc" -> LCS = 4
 "abcabdc" -> LCS = 4
 "abcabcd" -> LCS = 4
 ```
@@ -33,6 +33,8 @@ Explanation: The LCS length of the given two strings is 3. There are 4 valid ins
 ```dart
 int waysIncreaseLcsLength2(String s1, String s2)
 ```
+
+> **Note:** Each (insertion position, letter) pair counts as one way, even if two insertions produce the same string (e.g. s1 = "a", s2 = "aa" -> 2).
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -53,3 +55,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string hard 2`
+
+_No solutions yet._
+<!-- results:end -->

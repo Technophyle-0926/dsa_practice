@@ -21,6 +21,8 @@ A valid IPv4 Address is of the form x1.x2.x3.x4 where 0 <= (x1, x2, x3, x4) <= 2
 bool isValidIpv4(String s)
 ```
 
+> **Note:** A part with a leading zero (e.g. "01" or "00") is invalid; "0" on its own is valid.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `isValidIpv4("172.16.254.1")` → `true`
@@ -40,3 +42,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string medium 6`
+
+_No solutions yet._
+<!-- results:end -->

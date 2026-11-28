@@ -29,7 +29,7 @@ Result=1100
 String boothsMultiplicationAlgorithm(String multiplicand, String multiplier)
 ```
 
-> **Note:** Inputs are n-bit two's complement strings (multiplicand BR, multiplier QR); return the 2n-bit product AC+QR.
+> **Note:** Inputs are two's complement strings of the same length n, 2 ≤ n ≤ 31 (multiplicand BR, multiplier QR); the multiplicand is never 100…0 (the most negative value). Return the 2n-bit product: AC followed by QR.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -49,3 +49,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms hard 11`
+
+_No solutions yet._
+<!-- results:end -->

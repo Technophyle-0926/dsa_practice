@@ -25,6 +25,8 @@ Explanation: No pair of intervals overlap.
 bool checkIfAnyTwoIntervals(List<List<int>> arr)
 ```
 
+> **Note:** Intervals are closed: two intervals that only touch at an endpoint (e.g. [1, 3] and [3, 5]) count as overlapping.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `checkIfAnyTwoIntervals([[1, 3], [5, 7], [2, 4], [6, 8]])` → `true`
@@ -44,3 +46,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting easy 8`
+
+_No solutions yet._
+<!-- results:end -->

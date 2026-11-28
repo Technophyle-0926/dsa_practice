@@ -31,6 +31,8 @@ Explanation: There is no rightmost set bit
 int turnOffRightmostBit(int n)
 ```
 
+> **Note:** 0 <= n <= 2^63 - 1 (n can use all 63 bits of a Dart int).
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `turnOffRightmostBit(12)` → `8`
@@ -49,3 +51,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 2`
+
+_No solutions yet._
+<!-- results:end -->

@@ -62,7 +62,7 @@ Below programs illustrate the use of the above-discussed method:
 int listBinarySearch(List<int> list, int item)
 ```
 
-> **Note:** list is sorted; return the index of item, else the bitwise complement (~) of the index of the next larger element (or of list.length).
+> **Note:** list is sorted ascending; return an index of item (any one if item repeats), else the bitwise complement (~) of the index of the first element greater than item (or of list.length).
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -82,3 +82,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching binary_search_implementations 6`
+
+_No solutions yet._
+<!-- results:end -->

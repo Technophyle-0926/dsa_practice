@@ -34,7 +34,7 @@ Below is C++ implementation.
 int binaryGcd(int a, int b)
 ```
 
-> **Note:** Return gcd(a, b) using only shifts, bitwise ops and subtraction (no % or /).
+> **Note:** Return gcd(a, b) using only shifts, bitwise ops and subtraction (no % or /). gcd(x, 0) = x and gcd(0, 0) = 0.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 <!-- signature:end -->
@@ -52,3 +52,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms medium 13`
+
+_No solutions yet._
+<!-- results:end -->

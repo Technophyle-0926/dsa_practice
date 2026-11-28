@@ -43,7 +43,19 @@ public static <T> int binarySearch(List<? extends T> list, T key, Comparator<? s
 
 **Example:** Search an int key in a list, sorted in ascending order
 
+```
+Input: list = [1, 2, 3, 10, 20], key = 10
+Output: 3
+Explanation: 10 is found at index 3.
+```
+
 **Example:** Search an int key in a list, sorted in decending order
+
+```
+Input: list = [100, 50, 30, 10, 2], key = 40 (descending)
+Output: -3
+Explanation: 40 is not in the list. The first element smaller than 40 is 30 at index 2, so the insertion point is 2 and the result is -(2) - 1 = -3.
+```
 
 **Example:** Search in a list of user-defined class objects
 
@@ -67,7 +79,7 @@ Note: Before using binarySearch() with a Comparator, the list must be sorted usi
 int collectionsBinarySearch(List<int> list, int key, bool descending)
 ```
 
-> **Note:** list is sorted ascending (or descending if descending is true); return the index of key, else -(insertionPoint) - 1.
+> **Note:** list is sorted ascending (descending if descending is true); return an index of key (any one if key repeats), else -(insertionPoint) - 1, where insertionPoint is the index of the first element greater than key when ascending, or smaller than key when descending (list.length if none).
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -87,3 +99,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching binary_search_implementations 4`
+
+_No solutions yet._
+<!-- results:end -->

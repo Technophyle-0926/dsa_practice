@@ -45,6 +45,8 @@ We update max length by comparing the following two:
 int longestSequence1sBinaryOne(int n)
 ```
 
+> **Note:** 0 ≤ n < 2^31; a leading 0 bit may be flipped (so 15 → 5 and 0 → 1).
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `longestSequence1sBinaryOne(1775)` → `8`
@@ -63,3 +65,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms hard 4`
+
+_No solutions yet._
+<!-- results:end -->

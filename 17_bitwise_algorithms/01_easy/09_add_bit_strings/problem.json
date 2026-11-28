@@ -20,7 +20,7 @@
     ],
     "returns": "String",
     "verified": true,
-    "note": "Return the binary sum as a string without leading zeros."
+    "note": "Return the sum without leading zeros, or \"0\" if the sum is zero. The strings can be 10^6 characters long; converting them to BigInt is too slow, so add digit by digit."
   },
   "example": {
     "call": "addBitStrings(\"1101\", \"111\")",

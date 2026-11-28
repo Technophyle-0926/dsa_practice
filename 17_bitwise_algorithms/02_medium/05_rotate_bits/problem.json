@@ -19,7 +19,8 @@
       }
     ],
     "returns": "List<int>",
-    "verified": true
+    "verified": true,
+    "note": "n is treated as 16-bit unsigned; d can be larger than 16 (rotate by d mod 16); return [leftRotation, rightRotation]."
   },
   "example": {
     "call": "rotateBits(28, 2)",

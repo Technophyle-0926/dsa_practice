@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Adjacent ones count too: \"11\" is a valid substring."
   },
   "example": {
     "call": "substringsCornersAs1s(\"00100101\")",

@@ -76,6 +76,8 @@ Compare x with the last element of the range covered by fibMm2 (variable a in th
 int fibonacciSearch(List<int> arr, int x)
 ```
 
+> **Note:** arr is non-empty and sorted ascending; returns the 0-based index of x, or -1 if not present. If x occurs several times, any of its indices is accepted.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `fibonacciSearch([2, 3, 4, 10, 40], 10)` → `3`
@@ -94,3 +96,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching more_searching_algorithms 7`
+
+_No solutions yet._
+<!-- results:end -->

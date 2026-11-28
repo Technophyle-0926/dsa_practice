@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Returns the 0-based index of key, or -1 if not present."
+    "note": "arr is non-empty. Returns the 0-based index of key, or -1 if not present. If key occurs several times, any of its indices is accepted."
   },
   "example": {
     "call": "sentinelLinearSearch([10, 20, 180, 30, 60, 50, 110, 100, 70], 180)",

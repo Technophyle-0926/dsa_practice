@@ -25,6 +25,8 @@ Explanation: (15)_10 = (1111)_2, except first and last there are other bits also
 bool checkWhetherNumberHasOnly(int n)
 ```
 
+> **Note:** n = 1 returns true (its MSB and LSB are the same bit); n = 2 returns false.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `checkWhetherNumberHasOnly(9)` → `true`
@@ -44,3 +46,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 16`
+
+_No solutions yet._
+<!-- results:end -->

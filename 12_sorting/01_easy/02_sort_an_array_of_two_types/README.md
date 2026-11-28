@@ -4,7 +4,7 @@
 
 ## Problem
 
-This problem appears in multiple forms as mentioned below. If we take a closer look at the below problems, we can notice that the problem is mainly a variation of partition algorithm in QuickSort.
+Given an array **arr[]** containing only 0s and 1s, return it with all 0s before all 1s.
 
 <!-- signature:start -->
 ## Function Signature
@@ -13,7 +13,7 @@ This problem appears in multiple forms as mentioned below. If we take a closer l
 List<int> sortArrayOfTwoTypes(List<int> arr)
 ```
 
-> **Note:** Canonical form: arr contains only 0s and 1s; return it with all 0s before all 1s.
+> **Note:** arr contains only 0s and 1s; return it with all 0s before all 1s (modify arr in place or return a new list).
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -34,3 +34,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test sorting easy 2`
+
+_No solutions yet._
+<!-- results:end -->

@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given a positive integer **n**, check whether it is a **power of 2** or not.
+Given a non-negative integer **n**, check whether it is a **power of 2** or not.
 
 **Examples:**
 
@@ -33,6 +33,8 @@ Explanation: 2^0 = 1
 bool powerTwo(int n)
 ```
 
+> **Note:** n can be 0 (0 <= n <= 10^18); 0 is not a power of 2.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `powerTwo(16)` → `true`
@@ -52,3 +54,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 7`
+
+_No solutions yet._
+<!-- results:end -->

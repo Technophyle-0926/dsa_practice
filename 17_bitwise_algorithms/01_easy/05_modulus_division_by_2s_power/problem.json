@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "0 <= n <= 10^18; d is a power of 2 up to 2^62."
   },
   "example": {
     "call": "modulusPowerOfTwo(6, 4)",

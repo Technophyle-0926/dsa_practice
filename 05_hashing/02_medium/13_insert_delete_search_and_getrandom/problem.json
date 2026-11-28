@@ -20,7 +20,7 @@
     ],
     "returns": "List<int>",
     "verified": true,
-    "note": "ops[i] is 'insert', 'remove', 'search' (args[i] = [x]) or 'getRandom' (args[i] = []); returns one value per op: 1/0 for insert/remove/search success, the element for getRandom."
+    "note": "ops[i] is 'insert', 'remove', 'search' (args[i] = [x]) or 'getRandom' (args[i] = []); returns one value per op: 1/0 for insert/remove/search success, the element for getRandom. getRandom is only called when the set is non-empty; it must return a uniformly random current element."
   },
   "example": {
     "call": "randomizedSet([\"insert\", \"insert\", \"search\", \"remove\", \"search\", \"getRandom\"], [[10], [20], [10], [10], [10], []])",

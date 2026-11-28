@@ -15,7 +15,8 @@
       }
     ],
     "returns": "bool",
-    "verified": true
+    "verified": true,
+    "note": "n = 1 returns true (its MSB and LSB are the same bit); n = 2 returns false."
   },
   "example": {
     "call": "checkWhetherNumberHasOnly(9)",

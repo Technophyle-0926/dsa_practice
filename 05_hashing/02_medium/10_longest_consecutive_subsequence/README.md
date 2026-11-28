@@ -4,18 +4,22 @@
 
 ## Problem
 
-Given an array arr[] of distinct positive numbers, partition the array into minimum number of subsets (or subsequences) such that each subset contains consecutive numbers only.
+Given an array **arr[]** of non-negative integers, find the length of the longest subsequence such that the elements in the subsequence are consecutive integers. The consecutive numbers can be in any order.
 
 **Examples:**
 
 ```
-Input: arr[] = [100, 56, 5, 6, 102, 58, 101, 57, 7, 103, 59]
-Output: 3
-Explanation: [5, 6, 7], [ 56, 57, 58, 59] and [100, 101, 102, 103] are 3 subsets in which numbers are consecutive.
+Input: arr[] = [2, 6, 1, 9, 4, 5, 3]
+Output: 6
+Explanation: The consecutive numbers 1, 2, 3, 4, 5, 6 form the longest such subsequence.
 
-Input: arr[] = [10, 100, 105]
-Output: 3
-Explanation: [10], [100] and [105] are 3 subsets in which numbers are consecutive.
+Input: arr[] = [1, 9, 3, 10, 4, 20, 2]
+Output: 4
+Explanation: 1, 2, 3, 4 is the longest consecutive subsequence.
+
+Input: arr[] = [15, 13, 12, 14, 11, 10, 9]
+Output: 7
+Explanation: All elements 9, 10, 11, 12, 13, 14, 15 are consecutive, so the answer is 7.
 ```
 
 <!-- signature:start -->
@@ -25,15 +29,17 @@ Explanation: [10], [100] and [105] are 3 subsets in which numbers are consecutiv
 int longestConsecutiveSubsequence(List<int> arr)
 ```
 
+> **Note:** Duplicates may appear; they count once (e.g. [1, 2, 2, 3] → 3).
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
-**Example:** `longestConsecutiveSubsequence([100, 56, 5, 6, 102, 58, 101, 57, 7, 103, 59])` → `3`
+**Example:** `longestConsecutiveSubsequence([2, 6, 1, 9, 4, 5, 3])` → `6`
 <!-- signature:end -->
 
 ## Links
 
-- 📖 Article: https://www.geeksforgeeks.org/dsa/count-minimum-number-subsets-subsequences-consecutive-numbers/
-- 💻 Practice: https://www.geeksforgeeks.org/problems/split-array-into-minimum-subsets/1
+- 📖 Article: https://www.geeksforgeeks.org/dsa/longest-consecutive-subsequence/
+- 💻 Practice: https://www.geeksforgeeks.org/problems/longest-consecutive-subsequence2449/1
 
 ## Solutions
 
@@ -44,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test hashing medium 10`
+
+_No solutions yet._
+<!-- results:end -->

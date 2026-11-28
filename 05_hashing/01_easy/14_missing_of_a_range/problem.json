@@ -23,7 +23,8 @@
       }
     ],
     "returns": "List<int>",
-    "verified": true
+    "verified": true,
+    "note": "Return an empty list if no number in [low, high] is missing; values in arr may repeat or lie outside the range."
   },
   "example": {
     "call": "missingRange([10, 12, 11, 15], 10, 15)",

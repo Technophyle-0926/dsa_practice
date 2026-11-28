@@ -34,6 +34,8 @@ There is only one distinct element
 List<int> largestThreeArray(List<int> arr)
 ```
 
+> **Note:** arr[i] may be negative or zero.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `largestThreeArray([10, 4, 3, 50, 23, 90])` → `[90, 50, 23]`
@@ -53,3 +55,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching easy 3`
+
+_No solutions yet._
+<!-- results:end -->

@@ -88,7 +88,7 @@ pos = lo + ((x - arr[lo]) * (hi - lo)) / (arr[hi] - arr[lo])
 int interpolationSearch(List<int> arr, int x)
 ```
 
-> **Note:** arr is sorted; returns the 0-based index of x, or -1 if not present.
+> **Note:** arr is non-empty, sorted ascending, with distinct elements; returns the 0-based index of x, or -1 if not present.
 
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
@@ -108,3 +108,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test searching more_searching_algorithms 5`
+
+_No solutions yet._
+<!-- results:end -->

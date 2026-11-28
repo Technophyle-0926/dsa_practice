@@ -34,6 +34,8 @@ Explanation: Anything multiplied by 0 is equal to 0.
 String multiply2Strings(String s1, String s2)
 ```
 
+> **Note:** Inputs may start with '-' and have leading zeros; return the product with no leading zeros, and return "0" (never "-0") for zero.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `multiply2Strings("0033", "2")` → `"66"`
@@ -53,3 +55,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test string medium 8`
+
+_No solutions yet._
+<!-- results:end -->

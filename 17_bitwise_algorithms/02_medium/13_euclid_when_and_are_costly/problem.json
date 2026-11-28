@@ -20,7 +20,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "Return gcd(a, b) using only shifts, bitwise ops and subtraction (no % or /)."
+    "note": "Return gcd(a, b) using only shifts, bitwise ops and subtraction (no % or /). gcd(x, 0) = x and gcd(0, 0) = 0."
   },
   "example": null
 }

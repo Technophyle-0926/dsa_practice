@@ -19,7 +19,8 @@
       }
     ],
     "returns": "List<List<int>>",
-    "verified": true
+    "verified": true,
+    "note": "Return the distinct starting cells [row, col] in row-major order (sorted); return an empty list if the word is not found."
   },
   "example": {
     "call": "wordSearch8DirectionsStraight([[\"G\", \"E\", \"E\", \"K\", \"S\", \"F\", \"O\", \"R\", \"G\", \"E\", \"E\", \"K\", \"S\"], [\"G\", \"E\", \"E\", \"K\", \"S\", \"Q\", \"U\", \"I\", \"Z\", \"G\", \"E\", \"E\", \"K\"], [\"I\", \"D\", \"E\", \"Q\", \"A\", \"P\", \"R\", \"A\", \"C\", \"T\", \"I\", \"C\", \"E\"]], \"GEEKS\")",

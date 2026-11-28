@@ -16,7 +16,7 @@
     ],
     "returns": "List<int>",
     "verified": true,
-    "note": "Return [closestGreater, closestSmaller]; use -1 for one that does not exist."
+    "note": "Return [closestGreater, closestSmaller]. 1 ≤ n ≤ 10^9; closestGreater always exists, closestSmaller is -1 when n is of the form 2^k − 1."
   },
   "example": {
     "call": "closestSmallerGreaterSameBits(5)",

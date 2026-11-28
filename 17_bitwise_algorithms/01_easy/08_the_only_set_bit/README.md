@@ -29,6 +29,8 @@ Explanation: Binary representation of 5 is 101. There are 2 set bits, so return 
 int onlyBit(int n)
 ```
 
+> **Note:** Position is 1-based from the LSB; return -1 if n has zero or more than one set bit.
+
 Your solution must define this function with the same name and parameters; the leaderboard calls it.
 
 **Example:** `onlyBit(2)` → `2`
@@ -48,3 +50,11 @@ Write your solution in `solutions/<your-github-username>.dart`. Create it with:
 ```
 
 See the [solutions/](solutions/) folder for everyone's solutions.
+
+<!-- results:start -->
+## Leaderboard
+
+Test it on your computer first: `./dsa test bitwise_algorithms easy 8`
+
+_No solutions yet._
+<!-- results:end -->

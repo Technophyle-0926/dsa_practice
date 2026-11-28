@@ -24,7 +24,7 @@
     ],
     "returns": "int",
     "verified": true,
-    "note": "list is sorted ascending (or descending if descending is true); return the index of key, else -(insertionPoint) - 1."
+    "note": "list is sorted ascending (descending if descending is true); return an index of key (any one if key repeats), else -(insertionPoint) - 1, where insertionPoint is the index of the first element greater than key when ascending, or smaller than key when descending (list.length if none)."
   },
   "example": {
     "call": "collectionsBinarySearch([1, 2, 3, 10, 20], 10, false)",

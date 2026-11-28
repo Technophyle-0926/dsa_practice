@@ -15,7 +15,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "0 ≤ n < 2^31; a leading 0 bit may be flipped (so 15 → 5 and 0 → 1)."
   },
   "example": {
     "call": "longestSequence1sBinaryOne(1775)",

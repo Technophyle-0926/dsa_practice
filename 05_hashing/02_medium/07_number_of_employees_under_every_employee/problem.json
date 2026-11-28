@@ -16,7 +16,7 @@
     ],
     "returns": "Map<String, int>",
     "verified": true,
-    "note": "arr[i] = [employee, manager]; map each employee to the total number of employees under them."
+    "note": "arr[i] = [employee, manager]; map each employee to the total number of employees under them. Every employee appears once as arr[i][0]; exactly one CEO, who reports to himself; include every employee in the map."
   },
   "example": {
     "call": "numberEmployeesUnderEveryEmployee([[\"A\", \"C\"], [\"B\", \"C\"], [\"C\", \"F\"], [\"D\", \"E\"], [\"E\", \"F\"], [\"F\", \"F\"]])",

@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "k is 1-based (k = 1 is the smallest)."
   },
   "example": {
     "call": "kthSmallestLargestUnsorted([7, 10, 4, 3, 20, 15], 3)",

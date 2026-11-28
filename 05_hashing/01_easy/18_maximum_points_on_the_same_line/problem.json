@@ -19,7 +19,8 @@
       }
     ],
     "returns": "int",
-    "verified": true
+    "verified": true,
+    "note": "Points may repeat; identical points all count as lying on the same line."
   },
   "example": {
     "call": "maximumPointsSameLine([1, 2, 3], [1, 2, 3])",

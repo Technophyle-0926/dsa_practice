@@ -14,7 +14,7 @@
 | 9 | [Sort an array of 0s, 1s and 2s](09_sort_an_array_of_0s_1s_and_2s/README.md) | [link](https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1) |  |
 | 10 | [Sort a linked list of 0s, 1s and 2s](10_sort_a_linked_list_of_0s_1s_and_2s/README.md) | [link](https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1) |  |
 | 11 | [Inversion count](11_inversion_count/README.md) | [link](https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1) |  |
-| 12 | [K-th Smallest](12_k_th_smallest/README.md) | [link](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) |  |
+| 12 | [K Largest Elements](12_k_th_smallest/README.md) | [link](https://www.geeksforgeeks.org/problems/k-largest-elements4206/1) |  |
 | 13 | [3 Sum - Find Any](13_3_sum_find_any/README.md) | [link](https://www.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1) |  |
 | 14 | [3 Sum - Closest Triplet](14_3_sum_closest_triplet/README.md) | [link](https://www.geeksforgeeks.org/problems/three-sum-closest/1) |  |
 | 15 | [Smallest Difference Triplet from Three arrays](15_smallest_difference_triplet_from_three_arrays/README.md) | [link](https://www.geeksforgeeks.org/problems/happiest-triplet2921/1) |  |
