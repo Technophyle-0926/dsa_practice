@@ -12,6 +12,8 @@
 import 'dart:io';
 
 import 'src/repo.dart';
+import 'src/results.dart';
+import 'src/stats.dart';
 import 'src/templates.dart';
 
 void main(List<String> args) {
@@ -57,6 +59,7 @@ void main(List<String> args) {
     stdout.writeln(left == 0
         ? 'Nothing left here: you have solved all ${candidates.length} problems. 🎉'
         : 'No new problems here; $left started one(s) are unfinished. Run without --new.');
+    _problemOfTheWeek(user, all);
     return;
   }
 
@@ -65,8 +68,19 @@ void main(List<String> args) {
     stdout.writeln('${pick.category} → ${pick.level} ${pick.number}. ${pick.title}\n'
         '  Problem: ${pick.path}/README.md\n'
         '  Start:   $dsa start ${shortcut(pick)}');
+    _problemOfTheWeek(user, all, except: pick);
     return;
   }
   final existed = started(pick);
   describe(pick, createSolution(pick, user), created: !existed);
+  _problemOfTheWeek(user, all, except: pick);
+}
+
+/// Mentions this week's problem of the week (progress/weekly.json) unless you already solved it.
+void _problemOfTheWeek(String user, List<Problem> all, {Problem? except}) {
+  final cur = WeeklyState.load().current;
+  final p = cur == null ? null : all.where((p) => p.path == cur.path).firstOrNull;
+  if (p == null || p == except || ProblemStanding.of(p).solvedBy(user)) return;
+  stdout.writeln('\n🗓️  Problem of the week: ${problemName(p)}\n'
+      '   Solve it by Sunday (IST) for a badge: $dsa start ${shortcut(p)}');
 }

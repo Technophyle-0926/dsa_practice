@@ -627,3 +627,13 @@ class Snapshot {
 String problemName(Problem p) => '${p.category} ${p.level} ${p.number}. ${p.title}';
 
 String formatPoints(num p) => p.toStringAsFixed(1);
+
+String badgeIcon(String id) => switch (id) {
+      'first-solve' => '🌱',
+      _ when id.startsWith('solved-') => '🎯',
+      _ when id.startsWith('category-') => '📚',
+      _ when id.startsWith('fastest-') => '⚡',
+      _ when id.startsWith('streak-') => '🔥',
+      _ when id.startsWith('potw-') => '🗓️',
+      _ => '🏅',
+    };

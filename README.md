@@ -2,7 +2,11 @@
 
 Practising the [GeeksforGeeks DSA Tutorial](https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/) problems in Dart, together. Every contributor keeps their own solutions and progress.
 
-📊 **[See everyone's progress → PROGRESS.md](PROGRESS.md)**
+📊 **[Dashboard](https://technophyle-0926.github.io/dsa_practice/)** · **[Progress](PROGRESS.md)** ·
+**[Leaderboard](LEADERBOARD.md)**
+
+<!-- weekly:start -->
+<!-- weekly:end -->
 
 ## Quick start
 
