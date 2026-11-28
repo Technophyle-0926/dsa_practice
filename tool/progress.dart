@@ -11,6 +11,7 @@
 
 import 'dart:io';
 
+import 'src/heatmap.dart';
 import 'src/repo.dart';
 import 'src/results.dart';
 import 'src/stats.dart';
@@ -64,6 +65,14 @@ void main(List<String> args) {
   for (final f in progressDir.listSync().whereType<File>()) {
     final name = f.uri.pathSegments.last;
     if (name.endsWith('.md') && !expected.contains(name)) f.deleteSync();
+  }
+  final heatDir = Directory('${progressDir.path}/heatmap')..createSync(recursive: true);
+  for (final u in users) {
+    _writeIfChanged('progress/heatmap/$u.svg', heatmapSvg(u, snap.stats[u]!.solveDays, istDay(snap.at)));
+  }
+  for (final f in heatDir.listSync().whereType<File>()) {
+    final name = f.uri.pathSegments.last;
+    if (name.endsWith('.svg') && !users.contains(name.substring(0, name.length - 4))) f.deleteSync();
   }
 
   // README tables (category + level).
@@ -139,6 +148,24 @@ String _userPage(String user, Map<String, List<Problem>> categories, Map<String,
     ..writeln('**Solved:** ${count(user, all)} / ${all.length} · **Points:** ${points.toStringAsFixed(1)} '
         '([leaderboard](../LEADERBOARD.md))')
     ..writeln();
+  final us = snap.stats[user]!;
+  b
+    ..writeln('**Streak:** ${_days(us.currentStreak)} (longest ${_days(us.longestStreak)}) · '
+        '**Badges:** ${us.badges.length}')
+    ..writeln()
+    ..writeln('![New solves per day](heatmap/$user.svg)')
+    ..writeln();
+  if (us.badges.isNotEmpty) {
+    b
+      ..writeln('## Badges')
+      ..writeln()
+      ..writeln('| Badge | Earned |')
+      ..writeln('|---|---|');
+    for (final badge in us.badges) {
+      b.writeln('| ${_badgeIcon(badge.id)} ${badge.name} | ${badge.earnedAt} |');
+    }
+    b.writeln();
+  }
   if (failing.isNotEmpty) {
     b
       ..writeln('## Not passing yet')
@@ -293,6 +320,24 @@ void _printUser(String me, List<Problem> problems, Map<String, ProblemStanding> 
     final c = e.value.where(mine.contains).length;
     if (c > 0) stdout.writeln('  ${e.key.padRight(24)} $c / ${e.value.length}');
   }
+  final us = snap.stats[me];
+  if (us != null) {
+    stdout.writeln('\nStreak: ${_days(us.currentStreak)} (longest ${_days(us.longestStreak)})');
+    stdout.writeln(us.badges.isEmpty
+        ? 'Badges: none yet'
+        : 'Badges (${us.badges.length}): ${us.badges.map((b) => b.name).join(', ')}');
+    final friends = snap.ranked.where((u) => u != me).toList();
+    if (friends.isNotEmpty) {
+      stdout.writeln('\nYou vs your friends (tested problems you both pass):');
+      final width = friends.map((u) => u.length).reduce((a, b) => a > b ? a : b);
+      for (final f in friends) {
+        final h = headToHead(me, f, problems, standings);
+        stdout.writeln('  ${f.padRight(width)}  ${h.problems.length} shared · ${h.aWins} won, ${h.bWins} lost, '
+            '${h.ties} tied · points ${formatPoints(snap.points(me))} vs ${formatPoints(snap.points(f))}');
+      }
+      stdout.writeln('  Details: $dsa vs <user>');
+    }
+  }
   final failing = problems.where((p) => standings[p.path]!.failingFor(me)).toList();
   if (failing.isNotEmpty) {
     stdout.writeln('\nNot passing the tests (as of your last pull):');
@@ -338,12 +383,18 @@ String _leaderboard(
     return b.toString();
   }
   b
-    ..writeln('| Rank | Contributor | Points | Passing tests | Not passing |')
-    ..writeln('|---|---|---|---|---|');
+    ..writeln('| Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |')
+    ..writeln('|---|---|---|---|---|---|---|');
   for (var i = 0; i < ranked.length; i++) {
     final u = ranked[i];
-    b.writeln('| ${i + 1} | [$u](progress/$u.md) | ${pts(u, all).toStringAsFixed(1)} | ${passed(u)} | ${failing(u)} |');
+    final us = snap.stats[u]!;
+    b.writeln('| ${i + 1} | [$u](progress/$u.md) | ${pts(u, all).toStringAsFixed(1)} | ${passed(u)} | ${failing(u)} | '
+        '${us.currentStreak > 0 ? '🔥 ${us.currentStreak}' : '0'} | ${us.badges.length} |');
   }
+  b
+    ..writeln()
+    ..writeln('Streak: days in a row (IST) with at least one new solve. '
+        'Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor\'s page.');
   final testedCats = categories.entries.where((e) => e.value.any((p) => standings[p.path]!.tested)).toList();
   if (testedCats.isNotEmpty) {
     b
@@ -415,3 +466,15 @@ void _ensureMarkers(String rel) {
   if (text.contains(_resStart)) return;
   f.writeAsStringSync('${text.trimRight()}\n\n$_resStart\n$_resEnd\n');
 }
+
+String _days(int n) => '$n day${n == 1 ? '' : 's'}';
+
+String _badgeIcon(String id) => switch (id) {
+      'first-solve' => '🌱',
+      _ when id.startsWith('solved-') => '🎯',
+      _ when id.startsWith('category-') => '📚',
+      _ when id.startsWith('fastest-') => '⚡',
+      _ when id.startsWith('streak-') => '🔥',
+      _ when id.startsWith('potw-') => '🗓️',
+      _ => '🏅',
+    };
