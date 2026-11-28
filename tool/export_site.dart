@@ -88,6 +88,7 @@ void main(List<String> args) {
           'number': p.number,
           'kind': p.isConcept ? 'reading' : 'problem',
           'tested': st.tested,
+          'solvedBy': st.solvers,
           'gfg': {'article': p.meta['article'], 'practice': p.meta['practice']},
           'results': {
             for (final u in st.implemented)
@@ -116,7 +117,7 @@ void main(List<String> args) {
             {
               'path': p.path,
               'status': snap.standings[p.path]!.results[u]?['status'] ?? 'pending',
-              if (snap.standings[p.path]!.results[u]?['failure'] case final f?) 'failure': f,
+              if (_failure(snap.standings[p.path]!.results[u]) case final f?) 'failure': f,
             },
       ],
       'streak': {'current': s.currentStreak, 'longest': s.longestStreak},
@@ -164,7 +165,9 @@ void main(List<String> args) {
       : <File>[];
   write('weekly.json', {
     'current': snap.weekly.current?.toJson(),
-    'archive': [for (final a in snap.weekly.archive) a.toJson()],
+    'archive': [
+      for (final a in snap.weekly.archive) {...a.toJson(), 'solvedBy': snap.potwSolvers(a)},
+    ],
     'summaries': [
       for (final f in summaries)
         () {
@@ -182,4 +185,19 @@ void main(List<String> args) {
   write('config.json', {'loginWorkerUrl': loginWorkerUrl, 'oauthClientId': oauthClientId});
 
   stdout.writeln('Exported ${snap.problems.length} problems and ${snap.ranked.length} contributor(s) to ${out.path}.');
+}
+
+/// Details of a failing result, as far as results.json has them: {case, large, input, output, message}.
+Map<String, Object?>? _failure(Map<String, Object?>? r) {
+  if (r == null) return null;
+  final f = (r['failure'] as Map?)?.cast<String, Object?>() ?? const {};
+  final out = <String, Object?>{
+    'case': f['case'] ?? r['case'],
+    if (f.containsKey('large')) 'large': f['large'],
+    if (f['input'] ?? r['input'] case final v?) 'input': v,
+    if (f['output'] case final v?) 'output': v,
+    if (r['message'] case final v?) 'message': v,
+  };
+  out.removeWhere((k, v) => v == null);
+  return out.isEmpty ? null : out;
 }

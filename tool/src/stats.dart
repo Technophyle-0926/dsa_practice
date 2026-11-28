@@ -411,9 +411,9 @@ class UserStats {
 
     final badges = <Badge>[];
     final solveOrder = firstSolves.values.toList()..sort((a, b) => a.time.compareTo(b.time));
-    if (solveOrder.isNotEmpty) badges.add(Badge('first-solve', 'First solve', istDay(solveOrder.first.time)));
+    if (solveOrder.isNotEmpty) badges.add(Badge('first_solve', 'First solve', istDay(solveOrder.first.time)));
     for (final n in [10, 50, 100, 250]) {
-      if (solveOrder.length >= n) badges.add(Badge('solved-$n', '$n solved', istDay(solveOrder[n - 1].time)));
+      if (solveOrder.length >= n) badges.add(Badge('solved_$n', '$n solved', istDay(solveOrder[n - 1].time)));
     }
     final byCat = <String, List<Problem>>{};
     for (final p in problems) {
@@ -422,22 +422,22 @@ class UserStats {
     for (final e in byCat.entries) {
       if (e.value.every((p) => firstSolves.containsKey(p.path))) {
         final last = e.value.map((p) => firstSolves[p.path]!.time).reduce((a, b) => a.isAfter(b) ? a : b);
-        badges.add(Badge('category-${e.key.substring(3)}', '${e.value.first.category} complete', istDay(last)));
+        badges.add(Badge('category_${e.key.substring(3)}', '${e.value.first.category} complete', istDay(last)));
       }
     }
     final holds = records.values.where((r) => r.user == user).map((r) => r.at).toList()..sort();
     for (final n in [1, 5, 25]) {
-      if (holds.length >= n) badges.add(Badge('fastest-$n', 'Fastest on $n', istDay(DateTime.parse(holds[n - 1]))));
+      if (holds.length >= n) badges.add(Badge('fastest_$n', 'Fastest on $n', istDay(DateTime.parse(holds[n - 1]))));
     }
     for (final m in reached.entries) {
-      badges.add(Badge('streak-${m.key}', '${m.key}-day streak', m.value));
+      badges.add(Badge('streak_${m.key}', '${m.key}-day streak', m.value));
     }
     for (final pick in weekly.all) {
       final s = firstSolves[pick.path];
       if (s == null) continue;
       final (from, to) = weekRange(pick.week);
       if (!s.time.isBefore(from) && s.time.isBefore(to)) {
-        badges.add(Badge('potw-${pick.week}', 'Problem of the week ${pick.week}', istDay(s.time)));
+        badges.add(Badge('potw_${pick.week}', 'Problem of the week ${pick.week}', istDay(s.time)));
       }
     }
     badges.sort((a, b) {
@@ -629,11 +629,11 @@ String problemName(Problem p) => '${p.category} ${p.level} ${p.number}. ${p.titl
 String formatPoints(num p) => p.toStringAsFixed(1);
 
 String badgeIcon(String id) => switch (id) {
-      'first-solve' => '🌱',
-      _ when id.startsWith('solved-') => '🎯',
-      _ when id.startsWith('category-') => '📚',
-      _ when id.startsWith('fastest-') => '⚡',
-      _ when id.startsWith('streak-') => '🔥',
-      _ when id.startsWith('potw-') => '🗓️',
+      'first_solve' => '🌱',
+      _ when id.startsWith('solved_') => '🎯',
+      _ when id.startsWith('category_') => '📚',
+      _ when id.startsWith('fastest_') => '⚡',
+      _ when id.startsWith('streak_') => '🔥',
+      _ when id.startsWith('potw_') => '🗓️',
       _ => '🏅',
     };
