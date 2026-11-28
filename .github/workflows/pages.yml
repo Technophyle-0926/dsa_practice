@@ -40,10 +40,6 @@ jobs:
       - uses: dart-lang/setup-dart@v1
       - run: dart pub get
       - name: Export data
-        env:
-          # Public values (repository variables, not secrets) for the sign-in button.
-          LOGIN_WORKER_URL: ${{ vars.LOGIN_WORKER_URL }}
-          OAUTH_CLIENT_ID: ${{ vars.OAUTH_CLIENT_ID }}
         run: |
           # Static files come from site/ on main; only the generated data is added.
           rm -rf site/data

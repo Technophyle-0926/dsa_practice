@@ -6,8 +6,7 @@
 //
 // Files (the contract the site is built against):
 //   meta.json, leaderboard.json, problems.json, users/<user>.json, h2h.json, hall.json, weekly.json,
-//   config.json (loginWorkerUrl / oauthClientId from the LOGIN_WORKER_URL / OAUTH_CLIENT_ID environment
-//   variables; empty when not set)
+//   config.json (sign-in settings below)
 import 'dart:convert';
 import 'dart:io';
 
@@ -15,6 +14,11 @@ import 'src/repo.dart';
 import 'src/stats.dart';
 
 const repoSlug = 'Technophyle-0926/dsa_practice';
+
+// Sign-in for the dashboard (public values, not secrets). The login worker and the GitHub OAuth app
+// are described in worker/README.md.
+const loginWorkerUrl = 'https://dsa-login.meet15107.workers.dev'; // no trailing slash
+const oauthClientId = 'Ov23lioaR1SXfMHFIcDC';
 
 void main(List<String> args) {
   final oi = args.indexOf('--out');
@@ -174,12 +178,8 @@ void main(List<String> args) {
     ],
   });
 
-  // config.json (public values, set as repository variables; never secrets)
-  final env = Platform.environment;
-  write('config.json', {
-    'loginWorkerUrl': env['LOGIN_WORKER_URL'] ?? '',
-    'oauthClientId': env['OAUTH_CLIENT_ID'] ?? '',
-  });
+  // config.json
+  write('config.json', {'loginWorkerUrl': loginWorkerUrl, 'oauthClientId': oauthClientId});
 
   stdout.writeln('Exported ${snap.problems.length} problems and ${snap.ranked.length} contributor(s) to ${out.path}.');
 }
