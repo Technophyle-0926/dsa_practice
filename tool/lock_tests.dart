@@ -9,6 +9,11 @@
 // Reference repo layout mirrors this one: <problem path>/reference.dart (required, efficient) and
 // optionally <problem path>/brute.dart (simple, slow). When brute.dart exists, both must give the same
 // answers on every small case, which catches mistakes in either one.
+// Optionally <problem path>/alt_<name>.dart: other reasonable solutions a learner might write (the
+// approach the lesson teaches, a common alternative). After locking, each one is graded like a
+// contributor's solution and must pass every case, large ones included, within the time and memory
+// limits. This proves the large cases are fair to every sensible approach, not only the reference.
+// A reference whose large cases average over 1 s is flagged as too heavy.
 // expected.json stores only fingerprints of the answers, never the answers themselves.
 import 'dart:convert';
 import 'dart:io';
@@ -102,6 +107,39 @@ Future<void> main(List<String> args) async {
     ok++;
     stdout.writeln('  ✅ ${p.path} (${hashes.length} cases, reference ${_ms(r['timeUs'])}'
         '${b == null ? '' : ', brute agrees'})');
+  }
+
+  // Alternatives are graded against the expected answers just computed (or the existing ones with --check).
+  final lockedPaths = {for (var i = 0; i < targets.length; i++) if (!problemsFound.any((e) => e.startsWith('${targets[i].problem.path}:'))) targets[i].problem.path};
+  final alts = <TestTarget>[
+    for (final t in targets)
+      if (lockedPaths.contains(t.problem.path))
+        for (final f in (Directory('${refRoot.path}/${t.problem.path}').listSync().whereType<File>().toList()
+              ..sort((a, b) => a.path.compareTo(b.path))))
+          if (RegExp(r'/alt_[A-Za-z0-9_]+\.dart$').hasMatch(f.path))
+            TestTarget(t.problem, f.uri.pathSegments.last.replaceAll('.dart', ''), f),
+  ];
+  final refTime = {for (var i = 0; i < targets.length; i++) targets[i].problem.path: refResults[i]['timeUs']};
+  if (alts.isNotEmpty) {
+    stdout.writeln('\nGrading ${alts.length} alternative solution(s)…');
+    final altResults = await runTests(alts, verbose: true, log: stdout.writeln);
+    for (var i = 0; i < alts.length; i++) {
+      final a = alts[i], r = altResults[i];
+      final where = '${a.problem.path} ${a.user}';
+      if (r['status'] != 'pass') {
+        problemsFound.add('$where: ${r['status']} ${r['passed'] ?? ''}/${r['total'] ?? ''} '
+            '${r['message'] ?? ''}${r['failure'] == null ? '' : ' ${jsonEncode(r['failure'])}'}');
+      } else {
+        stdout.writeln('  ✅ $where passes (${_ms(r['timeUs'])} vs reference ${_ms(refTime[a.problem.path])}, ${r['memoryMb']} MB)');
+      }
+    }
+  }
+  for (var i = 0; i < targets.length; i++) {
+    final r = refResults[i];
+    if (r['status'] == 'pass' && r['timeUs'] is int && r['largeCases'] is int && (r['largeCases'] as int) > 0 &&
+        (r['timeUs'] as int) / (r['largeCases'] as int) > 1000000) {
+      problemsFound.add('${targets[i].problem.path}: reference averages over 1 s per large case (${_ms(r['timeUs'])} total)');
+    }
   }
 
   stdout.writeln('\n$ok/${targets.length} locked${checkOnly ? ' (check only, nothing written)' : ''}.');

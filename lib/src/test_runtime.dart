@@ -135,6 +135,7 @@ void runEntry(Map<String, Entry> entries, List<String> args) {
     'passed': passed,
     'total': cases.length,
     'timeUs': timeUs,
+    'largeCases': caseTimes.length,
     'memoryMb': double.parse(mem.toStringAsFixed(1)),
     if (failure != null) 'failure': failure,
     if (record) 'hashes': hashes,
