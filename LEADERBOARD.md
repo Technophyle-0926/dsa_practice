@@ -8,9 +8,11 @@ Times under 1 ms count as 1 ms (smaller differences are just measurement noise).
 Times are measured on GitHub; all solutions to a problem are re-run together whenever someone
 submits it, so they are compared on the same machine. 388 problems have tests so far.
 
-| Rank | Contributor | Points | Passing tests | Not passing |
-|---|---|---|---|---|
-| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 400.0 | 4 | 0 |
+| Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |
+|---|---|---|---|---|---|---|
+| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 400.0 | 4 | 0 | 🔥 1 | 2 |
+
+Streak: days in a row (IST) with at least one new solve. Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor's page.
 
 ## Points by category
 
@@ -26,3 +28,9 @@ submits it, so they are compared on the same machine. 388 problems have tests so
 | [Binary Indexed Tree](19_binary_indexed_tree/README.md) | 8 | 0.0 |
 | [Trie](20_trie/README.md) | 13 | 0.0 |
 | [Sqrt Decomposition](21_sqrt_decomposition/README.md) | 2 | 0.0 |
+
+## Head-to-head
+
+Every pair of contributors on the tested problems both pass: who is faster (times under 1 ms are ties). Wins and losses are counted for the first name of each pair. Details for yourself: `./dsa vs <user>`.
+
+_Needs at least two contributors._
