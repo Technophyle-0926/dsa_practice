@@ -1,0 +1,155 @@
+{
+ "generatedAt": "2026-11-29T06:00:00.000Z",
+ "repo": "Technophyle-0926/dsa_practice",
+ "totalProblems": 1048,
+ "testedProblems": 388,
+ "categories": [
+  {
+   "key": "logic_building",
+   "name": "Logic Building",
+   "folder": "01_logic_building",
+   "total": 50,
+   "tested": 50
+  },
+  {
+   "key": "analysis_of_algorithms",
+   "name": "Analysis of Algorithms",
+   "folder": "02_analysis_of_algorithms",
+   "total": 13,
+   "tested": 0
+  },
+  {
+   "key": "array",
+   "name": "Array",
+   "folder": "03_array",
+   "total": 52,
+   "tested": 50
+  },
+  {
+   "key": "string",
+   "name": "String",
+   "folder": "04_string",
+   "total": 53,
+   "tested": 52
+  },
+  {
+   "key": "hashing",
+   "name": "Hashing",
+   "folder": "05_hashing",
+   "total": 54,
+   "tested": 50
+  },
+  {
+   "key": "linked_list",
+   "name": "Linked List",
+   "folder": "06_linked_list",
+   "total": 58,
+   "tested": 0
+  },
+  {
+   "key": "stack",
+   "name": "Stack",
+   "folder": "07_stack",
+   "total": 47,
+   "tested": 0
+  },
+  {
+   "key": "queue",
+   "name": "Queue",
+   "folder": "08_queue",
+   "total": 21,
+   "tested": 0
+  },
+  {
+   "key": "tree",
+   "name": "Tree",
+   "folder": "09_tree",
+   "total": 68,
+   "tested": 0
+  },
+  {
+   "key": "graph",
+   "name": "Graph",
+   "folder": "10_graph",
+   "total": 85,
+   "tested": 0
+  },
+  {
+   "key": "searching",
+   "name": "Searching",
+   "folder": "11_searching",
+   "total": 46,
+   "tested": 45
+  },
+  {
+   "key": "sorting",
+   "name": "Sorting",
+   "folder": "12_sorting",
+   "total": 53,
+   "tested": 51
+  },
+  {
+   "key": "recursion",
+   "name": "Recursion",
+   "folder": "13_recursion",
+   "total": 77,
+   "tested": 0
+  },
+  {
+   "key": "greedy",
+   "name": "Greedy",
+   "folder": "14_greedy",
+   "total": 77,
+   "tested": 0
+  },
+  {
+   "key": "graph_algorithms",
+   "name": "Graph Algorithms",
+   "folder": "15_graph_algorithms",
+   "total": 85,
+   "tested": 0
+  },
+  {
+   "key": "dynamic_programming",
+   "name": "Dynamic Programming",
+   "folder": "16_dynamic_programming",
+   "total": 77,
+   "tested": 0
+  },
+  {
+   "key": "bitwise_algorithms",
+   "name": "Bitwise Algorithms",
+   "folder": "17_bitwise_algorithms",
+   "total": 70,
+   "tested": 67
+  },
+  {
+   "key": "segment_tree",
+   "name": "Segment Tree",
+   "folder": "18_segment_tree",
+   "total": 35,
+   "tested": 0
+  },
+  {
+   "key": "binary_indexed_tree",
+   "name": "Binary Indexed Tree",
+   "folder": "19_binary_indexed_tree",
+   "total": 9,
+   "tested": 8
+  },
+  {
+   "key": "trie",
+   "name": "Trie",
+   "folder": "20_trie",
+   "total": 15,
+   "tested": 13
+  },
+  {
+   "key": "sqrt_decomposition",
+   "name": "Sqrt Decomposition",
+   "folder": "21_sqrt_decomposition",
+   "total": 3,
+   "tested": 2
+  }
+ ]
+}
