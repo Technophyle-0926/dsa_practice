@@ -16,14 +16,20 @@ friend: ./dsa submit
    │  job "test" (no secrets): repeats every check with main's scripts, then runs the tests of the
    │     submitted problems for EVERY contributor (fair timing) → result files as an artifact
    │  job "merge" (main-writer): validates the result files, merges into main (failing solutions too),
+   │     records history + record holders (tool/ci/record_submission.dart),
    │     runs tool/progress.dart, pushes with the deploy key
    │  deletes <friend>/solutions on GitHub (only if nothing newer was pushed to it)
    ▼
-main updated: solutions + results.json + PROGRESS.md + LEADERBOARD.md + progress/<user>.md + READMEs
+main updated: solutions + results.json + history + records + PROGRESS.md + LEADERBOARD.md +
+              HALL_OF_FAME.md + progress/<user>.md (+ heatmap) + READMEs
+   ▼
+"Pages" workflow (after every bot workflow): exports site/data/*.json and deploys the dashboard
 ```
 
 *Retest* runs the same test → merge split when tests or the harness change on `main`, or when you start it
 from the Actions tab (optionally for some problem folders only).
+
+*Weekly* runs every Monday at 09:00 IST (and from the Actions tab): see [Weekly](#weekly-workflow) below.
 
 `Update progress` runs when you push to `main` yourself (e.g. after changing a `problem.json`) and
 regenerates progress tables and README signature sections.
@@ -88,6 +94,65 @@ Do these in order (Settings = the repository's Settings tab).
 
 Friends get an email when their submission fails, as long as GitHub's default
 "Notifications → Actions → failed workflows" setting is on.
+
+## History, records, weekly (Phase 3)
+
+All of this is derived from a few bot-written files plus the current `results.json` files; nothing else
+is stored. Day boundaries are IST (UTC+5:30, hard-coded).
+
+- **`progress/history/<user>.json`**: append-only list of events
+  `{at, problem, status, timeUs, memoryMb, points, kind}`. The merge job adds one event (`kind: "submit"`)
+  per problem a submission changed, using the freshly applied results (`solved` / `unimplemented` for
+  problems without tests). *Retest* never adds events. Personal bests, streaks, heatmaps, badges, points
+  over time and champions of the week are all computed from it. `points` is the score at merge time, so
+  "points gained" counts your own submissions; others getting faster later doesn't show up as a loss.
+- **`progress/records.json`**: record holder per tested problem (`{user, timeUs, at}`), maintained by the
+  merge job (`updateRecord` in `tool/src/stats.dart`): a submission takes the record only if it is at
+  least 5% faster than the holder's freshly re-measured time (1 ms floor); the holder's time follows
+  their current time; if the holder no longer passes, the fastest current passer takes over at the next
+  submission of that problem. Retests never change holders. Problems with passers but no record yet show
+  the fastest passer (not stored).
+- **`progress/weekly.json`** + **`weekly/<YYYY>-W<ww>.md`**: see below.
+- **Backfill** (done once, output committed): `dart run tool/ci/backfill_history.dart` (`--dry-run` to
+  preview) builds history from `git log --first-parent` of every solution file (first finished version =
+  solve date, later ones = resubmits, `kind: "backfill"`) with today's status/points, and initialises
+  `records.json`. It is idempotent; re-running it adds nothing.
+- Testing locally: `DSA_NOW=2026-12-07T03:30:00Z dart run tool/ci/weekly.dart` (any tool) pretends it is
+  that time.
+
+### Weekly workflow
+
+`weekly.yml` (Monday 03:30 UTC = 09:00 IST, or Actions → *Weekly* → Run workflow), environment
+`main-writer`, same retry/push pattern as the other bot workflows:
+
+1. `tool/ci/weekly.dart` picks this week's **problem of the week** (reproducible: seeded by the ISO week;
+   a tested problem nobody passes, otherwise one of the least-solved) into `progress/weekly.json`, and
+   writes `weekly/<last week>.md` (top movers, new solves, new records, streaks, badges, last week's
+   pick and who solved it, this week's pick). Re-running in the same week keeps both.
+2. `tool/progress.dart` refreshes README.md (problem of the week + links between the
+   `<!-- weekly:start/end -->` markers), LEADERBOARD.md and HALL_OF_FAME.md; push with the deploy key.
+3. If the summary is new, it opens an issue labelled `weekly` with the workflow's `GITHUB_TOKEN`
+   (`issues: write`; the label is created if missing). If that step fails after the push, open the
+   issue by hand: re-running won't (the summary exists by then).
+
+### Dashboard (GitHub Pages)
+
+`site/` holds the static dashboard; `tool/export_site.dart` writes its data to `site/data/*.json`
+(git-ignored). `pages.yml` runs after *Merge submission*, *Update progress*, *Retest* and *Weekly*
+finish successfully, on pushes to `main` that touch `site/` or `tool/`, and from the Actions tab: it
+checks out `main`, exports the data and deploys `site/`. The sign-in settings (login worker URL, OAuth
+client id; public values) are constants at the top of `tool/export_site.dart`, see `worker/README.md`.
+
+One-time setup:
+
+- Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+- Settings → Environments → `github-pages` (created by the above): keep its deployment branch rule
+  at `main`.
+- If actions are restricted (Settings → Actions → General), also allow `actions/configure-pages`,
+  `actions/upload-pages-artifact` and `actions/deploy-pages`.
+- Optional: create the `weekly` label yourself (Issues → Labels); the workflow creates it otherwise.
+- Settings → Actions → General → Workflow permissions can stay read-only: `weekly.yml` asks for
+  `issues: write` itself.
 
 ## Routine tasks
 

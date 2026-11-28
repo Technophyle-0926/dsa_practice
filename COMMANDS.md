@@ -12,7 +12,8 @@ For the full workflow, see [CONTRIBUTING.md](CONTRIBUTING.md).
 | [`./dsa test`](#test-check-your-solution) | `t` | check your solution against the tests |
 | [`./dsa submit`](#submit-send-your-solutions) | `sub` | send your solutions to GitHub |
 | [`./dsa status`](#check-your-submission) | `st` | see if they were merged and passed, then return to `main` |
-| [`./dsa me`](#me-see-your-progress) | `p` | see your progress and points |
+| [`./dsa me`](#me-see-your-progress) | `p` | see your progress, points, streak and badges |
+| [`./dsa vs <user>`](#vs-you-vs-a-friend) | `v` | compare your times with a friend's |
 | `./dsa help` | `h` | list all commands |
 
 So `./dsa n`, `./dsa t`, `./dsa sub`, `./dsa st` is a whole round.
@@ -182,11 +183,68 @@ uncommitted changes or commits that aren't merged yet.
 ./dsa me
 ```
 
-Prints how many problems you've solved and your points, overall and per category, and lists solutions
-that don't pass their tests. Everyone's progress is in [PROGRESS.md](PROGRESS.md) and `progress/<user>.md`,
-the points ranking in [LEADERBOARD.md](LEADERBOARD.md), and each problem's README has a "Solved by" column
+Prints how many problems you've solved and your points, overall and per category, your streak, your
+badges, one line per friend (shared tested problems, won / lost / tied, points), and lists solutions
+that don't pass their tests.
+
+```
+Alice: 12 / 1048 solved, 840.5 points
+
+  Logic Building           9 / 50
+  Array                    3 / 52
+
+Streak: 3 days (longest 5 days)
+Badges (3): First solve, 10 solved, Fastest on 1
+
+You vs your friends (tested problems you both pass):
+  Bob    6 shared · 4 won, 1 lost, 1 tied · points 840.5 vs 702.0
+  Details: ./dsa vs <user>
+```
+
+- **Streak:** days in a row (India time, IST) on which you solved at least one problem for the first time
+  (a first pass, or a finished reading note). It's still alive if your last such day was today or
+  yesterday.
+- **Badges** are never taken away (except *Fastest on N*, which counts the records you hold right now):
+  first solve; 10 / 50 / 100 / 250 solved; a whole category complete (reading items too); fastest on
+  1 / 5 / 25 problems; 7-day and 30-day streaks; problem of the week.
+- Your page `progress/<you>.md` also has a heatmap of your new solves over the last year and your
+  **personal bests**: your fastest passing time per problem, with a 🐢 when your current code is
+  slower. Points always come from your current code.
+- `./dsa status` warns you when a merged solution is slower than your best.
+
+Everyone's progress is in [PROGRESS.md](PROGRESS.md) and `progress/<user>.md`,
+the points ranking in [LEADERBOARD.md](LEADERBOARD.md), records in [HALL_OF_FAME.md](HALL_OF_FAME.md),
+the [dashboard](https://technophyle-0926.github.io/dsa_practice/) has all of it with charts, and each problem's README has a "Solved by" column
 and, for tested problems, a leaderboard table. GitHub updates those after every merge, so don't edit or
 commit them yourself.
+
+## `vs`: you vs a friend
+
+```sh
+./dsa vs bob
+```
+
+Lists every tested problem you both pass with both times, who is faster and by how much, then the score:
+
+```
+  Problem               You      Bob      Faster
+  array basic 1  ...    30.0 ms  50.0 ms  you (1.7×)
+  ...
+You win 4, Bob wins 1, 1 tie.
+```
+
+Times under 1 ms count as 1 ms, so two times under 1 ms are a tie. The name can be typed in any case.
+LEADERBOARD.md has a head-to-head table for every pair.
+
+## Problem of the week, records, weekly summary
+
+- Every Monday a **problem of the week** is picked: a tested problem nobody passes yet. It's shown at the
+  top of README.md and LEADERBOARD.md and by `./dsa next`. Solve it (first pass) by Sunday (IST) for a
+  badge. It gives no extra points.
+- **Records** ([HALL_OF_FAME.md](HALL_OF_FAME.md)): the fastest passing solution of each problem. A record
+  changes hands only when a new submission is at least 5% faster than the holder.
+- A **weekly summary** (`weekly/`, also posted as a GitHub issue) lists the top movers, new solves,
+  new records, streaks, badges and who solved the problem of the week.
 
 ## Common situations
 
