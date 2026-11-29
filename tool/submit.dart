@@ -125,7 +125,7 @@ Future<void> main(List<String> args) async {
   stdout.writeln('Pushed to origin/$branch');
 
   // 5. GitHub takes over.
-  final repo = _repoSlug();
+  final repo = repoSlug();
   stdout.writeln('\nGitHub is now checking your files and will merge them into $mainBranch (about a minute).\n'
       'Check with: $dsa status'
       '${repo == null ? '' : '\nOr watch:   https://github.com/$repo/actions'}');
@@ -157,15 +157,9 @@ List<String> _titles(List<String> files) {
   ];
 }
 
-String? _repoSlug() {
-  final url = (git(['remote', 'get-url', 'origin'], check: false).stdout as String).trim();
-  final m = RegExp(r'github\.com[:/]([^/]+)/([^/]+?)(?:\.git)?$').firstMatch(url);
-  return m == null ? null : '${m[1]}/${m[2]}';
-}
-
 /// Shows the latest "Submission" and "Merge submission" runs for your branch (public repos only).
 Future<void> _status(String user) async {
-  final repo = _repoSlug();
+  final repo = repoSlug();
   if (repo == null) {
     stderr.writeln('origin is not a GitHub repository.');
     exit(1);

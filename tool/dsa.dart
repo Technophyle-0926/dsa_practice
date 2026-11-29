@@ -5,6 +5,7 @@ import 'dart:io';
 
 import 'next.dart' as next;
 import 'progress.dart' as progress;
+import 'refresh.dart' as refresh;
 import 'run.dart' as run;
 import 'src/repo.dart';
 import 'start.dart' as start;
@@ -39,6 +40,8 @@ Future<void> main(List<String> args) async {
       progress.main(['--me', ...rest]);
     case 'vs' || 'v':
       vs.main(rest);
+    case 'refresh': // maintainer: rebuild the dashboard now
+      await refresh.main(rest);
     case 'progress': // maintainer: regenerate PROGRESS.md etc.
       progress.main(rest);
     case 'help' || 'h' || '-h' || '--help':
@@ -67,4 +70,5 @@ Usage: $dsa <command> [options]          (short form in brackets)
 
 Problems: category level number (array basic 5, 3 1 5, dp easy 2) or title words (reverse array).
 More: COMMANDS.md''');
+  if (isMaintainer) stdout.writeln('\nMaintainer: $dsa refresh   rebuild the dashboard now (otherwise every 6 hours)');
 }

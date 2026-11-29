@@ -203,6 +203,19 @@ ProcessResult git(List<String> args, {bool check = true}) {
 /// How to call the short command on this system (`./dsa next`, or `dsa next` on Windows).
 String get dsa => Platform.isWindows ? 'dsa' : './dsa';
 
+/// "owner/repo" of the GitHub origin, or null if origin isn't on GitHub.
+String? repoSlug() {
+  final url = (git(['remote', 'get-url', 'origin'], check: false).stdout as String).trim();
+  final m = RegExp(r'github\.com[:/]([^/]+)/([^/]+?)(?:\.git)?$').firstMatch(url);
+  return m == null ? null : '${m[1]}/${m[2]}';
+}
+
+/// True when the configured user is the repository owner (the maintainer).
+bool get isMaintainer {
+  final slug = repoSlug(), me = readUser();
+  return slug != null && me != null && slug.split('/').first.toLowerCase() == me.toLowerCase();
+}
+
 String requireUser() {
   final u = readUser();
   if (u == null) {
