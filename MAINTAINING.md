@@ -23,7 +23,7 @@ friend: ./dsa submit
 main updated: solutions + results.json + history + records + PROGRESS.md + LEADERBOARD.md +
               HALL_OF_FAME.md + progress/<user>.md (+ heatmap) + READMEs
    ▼
-"Pages" workflow (after every bot workflow): exports site/data/*.json and deploys the dashboard
+"Pages" workflow (every 6 hours, only if something changed): exports site/data/*.json and deploys the dashboard
 ```
 
 *Retest* runs the same test → merge split when tests or the harness change on `main`, or when you start it
@@ -131,16 +131,18 @@ is stored. Day boundaries are IST (UTC+5:30, hard-coded).
    pick and who solved it, this week's pick). Re-running in the same week keeps both.
 2. `tool/progress.dart` refreshes README.md (problem of the week + links between the
    `<!-- weekly:start/end -->` markers), LEADERBOARD.md and HALL_OF_FAME.md; push with the deploy key.
-3. If the summary is new, it opens an issue labelled `weekly` with the workflow's `GITHUB_TOKEN`
-   (`issues: write`; the label is created if missing). If that step fails after the push, open the
-   issue by hand: re-running won't (the summary exists by then).
+3. No GitHub issue is opened (kept off to keep the account's automated activity low). To share a
+   summary, link to its file in `weekly/`; `dart run tool/ci/weekly.dart --issue-body <file>` still
+   writes a version with absolute links if you want to post one by hand.
 
 ### Dashboard (GitHub Pages)
 
 `site/` holds the static dashboard; `tool/export_site.dart` writes its data to `site/data/*.json`
-(git-ignored). `pages.yml` runs after *Merge submission*, *Update progress*, *Retest* and *Weekly*
-finish successfully, on pushes to `main` that touch `site/` or `tool/`, and from the Actions tab: it
-checks out `main`, exports the data and deploys `site/`. The sign-in settings (login worker URL, OAuth
+(git-ignored). `pages.yml` runs every 6 hours, on pushes to `main` that touch `site/`, and from the
+Actions tab: it checks out `main`, exports the data and deploys `site/`. A scheduled run deploys only
+when the fingerprint of the site and data differs from the live `data/version.txt`, so quiet periods
+cause no deployments. The dashboard can therefore lag a merge by up to 6 hours; run *Pages* from the
+Actions tab to update it immediately. The sign-in settings (login worker URL, OAuth
 client id; public values) are constants at the top of `tool/export_site.dart`, see `worker/README.md`.
 
 One-time setup:
@@ -150,7 +152,6 @@ One-time setup:
   at `main`.
 - If actions are restricted (Settings → Actions → General), also allow `actions/configure-pages`,
   `actions/upload-pages-artifact` and `actions/deploy-pages`.
-- Optional: create the `weekly` label yourself (Issues → Labels); the workflow creates it otherwise.
 - Settings → Actions → General → Workflow permissions can stay read-only: `weekly.yml` asks for
   `issues: write` itself.
 

@@ -98,13 +98,14 @@ jobs:
               echo "Already merged."; exit 0
             fi
             BASE_SHA=$(git merge-base HEAD "$HEAD_SHA")
-            git merge -q --no-ff --no-edit -m "Merge solutions from $ACTOR [skip ci]" "$HEAD_SHA"
+            # One commit per submission: the merge itself plus the updated results/progress pages.
+            git merge -q --no-ff --no-commit "$HEAD_SHA" || { git merge --abort; echo "Merge conflict."; exit 1; }
             dart run tool/ci/apply_results.dart "$RUNNER_TEMP/results" --only "$BASE_SHA" "$HEAD_SHA"
             # History events + record holders for the submitted problems (only here, never in Retest).
             dart run tool/ci/record_submission.dart "$ACTOR" "$BASE_SHA" "$HEAD_SHA"
             dart run tool/progress.dart
             git add -A  # only our tools changed files here (no contributor code runs in this job)
-            git diff --cached --quiet || git commit -q -m "chore: update progress [skip ci]"
+            git commit -q -m "Merge solutions from $ACTOR [skip ci]"
             if git push -q origin main; then
               echo "Merged $BRANCH ($HEAD_SHA) into main."; exit 0
             fi
