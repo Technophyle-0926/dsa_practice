@@ -5,6 +5,7 @@ import 'dart:io';
 
 import 'next.dart' as next;
 import 'progress.dart' as progress;
+import 'refresh.dart' as refresh;
 import 'run.dart' as run;
 import 'src/repo.dart';
 import 'start.dart' as start;
@@ -39,7 +40,15 @@ Future<void> main(List<String> args) async {
       progress.main(['--me', ...rest]);
     case 'vs' || 'v':
       vs.main(rest);
-    case 'progress': // maintainer: regenerate PROGRESS.md etc.
+    case 'refresh': // maintainer: rebuild the dashboard now
+      await refresh.main(rest);
+    case 'progress': // maintainer: regenerate PROGRESS.md etc. (GitHub runs tool/progress.dart directly)
+      if (!isMaintainer) {
+        stdout.writeln('Only the maintainer regenerates the progress pages; GitHub does it after every merge.\n'
+            'To see your own progress, run: $dsa me');
+        exitCode = 1;
+        return;
+      }
       progress.main(rest);
     case 'help' || 'h' || '-h' || '--help':
       _help();
@@ -63,7 +72,16 @@ Usage: $dsa <command> [options]          (short form in brackets)
   me     [p]    your progress, points, streak and badges
   vs     [v]    you vs another contributor      vs <user>
   user   [u]    show or set your GitHub username   user <github-username>
-  help   [h]    this list
+  help   [h]    this list''');
+  // Shown only to the repository owner (the maintainer); the commands check this too.
+  if (isMaintainer) {
+    stdout.writeln('''
+
+Admin commands (only you see these)
+  refresh       rebuild the dashboard now       otherwise every 6 hours · at most every 15 min
+  progress      regenerate the progress pages   PROGRESS.md, LEADERBOARD.md, READMEs (local)''');
+  }
+  stdout.writeln('''
 
 Problems: category level number (array basic 5, 3 1 5, dp easy 2) or title words (reverse array).
 More: COMMANDS.md''');

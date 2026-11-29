@@ -146,7 +146,7 @@ is stored. Day boundaries are IST (UTC+5:30, hard-coded).
 Actions tab: it checks out `main`, exports the data and deploys `site/`. A scheduled run deploys only
 when the fingerprint of the site and data differs from the live `data/version.txt`, so quiet periods
 cause no deployments. The dashboard can therefore lag a merge by up to 6 hours; run *Pages* from the
-Actions tab to update it immediately. The sign-in settings (login worker URL, OAuth
+Actions tab, or run `./dsa refresh` (owner only, needs `gh auth login`, at most every 15 minutes), to update it immediately. The sign-in settings (login worker URL, OAuth
 client id; public values) are constants at the top of `tool/export_site.dart`, see `worker/README.md`.
 
 One-time setup:
