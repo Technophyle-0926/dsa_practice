@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   weekly:
+    # Manual runs (Actions tab) only for the repository owner; schedules and pushes always run.
+    if: github.event_name != 'workflow_dispatch' || github.actor == github.repository_owner
     runs-on: ubuntu-latest
     environment: main-writer
     steps:
