@@ -138,7 +138,7 @@
     if (!box || !ctx) return;
     const u = ctx.me;
     if (u) {
-      box.innerHTML = '<a class="chip" href="#/me" title="Your dashboard"><span class="avatar-sm">' + R.esc(u.slice(0, 2).toUpperCase()) + '</span><span class="chip-name">' + R.esc(u) + '</span></a>' +
+      box.innerHTML = '<a class="chip" href="#/me" title="Your dashboard">' + R.avatar(ctx, u, 48) + '<span class="chip-name">' + R.esc(u) + '</span></a>' +
         '<button type="button" class="btn btn-ghost" data-sign-out>Sign out</button>';
       return;
     }
