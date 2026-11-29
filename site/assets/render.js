@@ -91,7 +91,20 @@
     if (!user) return '-';
     const me = ctx.me && ctx.me === user;
     return '<a class="user' + (me ? ' is-me' : '') + '" href="#/user/' + encodeURIComponent(user) + '">' +
-      avatar(ctx, user) + '<span>' + esc(user) + '</span>' + (me ? ' <span class="you">you</span>' : '') + '</a>';
+      avatar(ctx, user) + '<span class="uname">' + esc(user) + '</span>' + (me ? ' <span class="you">you</span>' : '') + '</a>';
+  }
+  // Pace bar (the signature element): share of the best value, filled in the user's series color.
+  // Decorative only (aria-hidden): the number next to it carries the meaning.
+  function paceBar(ctx, user, frac) {
+    if (num(frac) == null) return '<span class="pace pace-none" aria-hidden="true"></span>';
+    const w = Math.max(0, Math.min(1, frac)) * 100;
+    return '<span class="pace" aria-hidden="true"><span class="pace-fill s' + (userColorIndex(ctx, user) + 1) + '" style="width:' + w.toFixed(1) + '%"></span></span>';
+  }
+  // Narrow-screen list row: line 1 rank · user · value, line 2 pace bar, line 3 muted details.
+  function rankItem(ctx, user, rank, value, bar, meta, extra) {
+    return '<li class="rl-item' + (ctx.me === user ? ' me-row' : '') + '"><div class="rl-top"><span class="rl-rank">' + esc(rank) + '</span>' +
+      userLink(ctx, user) + (extra || '') + '<span class="rl-val">' + value + '</span></div>' + bar +
+      (meta ? '<div class="rl-meta">' + meta + '</div>' : '') + '</li>';
   }
   function problemHref(path) { return '#/problem/' + String(path || '').split('/').map(encodeURIComponent).join('/'); }
   function problemLink(ctx, path) {
@@ -198,7 +211,8 @@
     s = s.replace(/\u0000(\d+)\u0000/g, (m, i) => '<code>' + esc(codes[+i]) + '</code>');
     return s;
   }
-  function md(src, base) {
+  function md(src, base, shift) {
+    shift = num(shift) != null ? shift : 1; // page already has an h1/h2
     const lines = String(src == null ? '' : src).replace(/\r\n?/g, '\n').split('\n');
     const out = [];
     let i = 0;
@@ -217,7 +231,7 @@
         continue;
       }
       if ((m = /^(#{1,6})\s+(.*)$/.exec(l))) {
-        const n = Math.min(6, m[1].length + 1); // page already has an h1/h2
+        const n = Math.min(6, m[1].length + shift);
         out.push('<h' + n + '>' + mdInline(m[2].replace(/\s+#+\s*$/, ''), base) + '</h' + n + '>');
         i++; continue;
       }
@@ -235,7 +249,7 @@
       if (/^\s*>/.test(l)) {
         const buf = [];
         while (i < lines.length && /^\s*>/.test(lines[i])) buf.push(lines[i++].replace(/^\s*>\s?/, ''));
-        out.push('<blockquote>' + md(buf.join('\n'), base) + '</blockquote>');
+        out.push('<blockquote>' + md(buf.join('\n'), base, shift) + '</blockquote>');
         continue;
       }
       if (/^\s*([-*+]|\d+[.)])\s+/.test(l)) {
@@ -342,7 +356,9 @@
     });
     const tbl = '<details class="as-table"><summary>Show as table</summary>' +
       table(['Contributor', 'First points', 'Last change', 'num:Points'], rows, { caption: 'Points over time' }) + '</details>';
-    return legend + svg + tbl;
+    const lead = series.map((s) => ({ user: s.user, v: s.pts[s.pts.length - 1].v })).sort((a, b) => b.v - a.v)[0];
+    const sum = '<p class="chart-sum">Leader: <strong>' + esc(lead.user) + '</strong> with ' + fmtPts(lead.v) + ' pts</p>';
+    return sum + legend + svg + tbl;
   }
 
   /* GitHub-style heatmap of new solves per IST day, last 52 weeks (+ current week). */
@@ -383,17 +399,55 @@
   function leaderboardTable(ctx, opts) {
     opts = opts || {};
     if (!ctx.lb.length) return empty('No contributors yet', 'Run <code>./dsa user &lt;github-username&gt;</code> and submit a solution to appear here.');
+    const best = Math.max(0, ...ctx.lb.map((r) => num(r.points) || 0));
+    const frac = (r) => (best > 0 ? (num(r.points) || 0) / best : 0);
+    const n = (v) => (num(v) != null ? v : '-');
     const rows = ctx.lb.map((r) => {
       const st = obj(r.streak);
       const cur = num(st.current) || 0;
       return '<tr' + (ctx.me === r.user ? ' class="me-row"' : '') + '><td class="num">' + esc(r.rank != null ? r.rank : '-') + '</td><td>' + userLink(ctx, r.user) +
-        '</td><td class="num strong">' + fmtPts(r.points) + '</td><td class="num">' + esc(num(r.passing) != null ? r.passing : '-') +
+        '</td><td class="num pace-td"><span class="pace-cell">' + paceBar(ctx, r.user, frac(r)) + '<span class="strong">' + fmtPts(r.points) + '</span></span></td><td class="num">' + esc(num(r.passing) != null ? r.passing : '-') +
         '</td><td class="num">' + esc(num(r.failing) != null ? r.failing : '-') + '</td><td class="num">' + esc(num(r.solved) != null ? r.solved : '-') +
         '</td><td class="num">' + (cur > 0 ? '<span class="streak" title="current streak">' + cur + 'd</span>' : '0') +
         (num(st.longest) != null ? ' <span class="muted" title="longest streak">/ ' + st.longest + '</span>' : '') +
         '</td><td class="num">' + esc(num(r.badges) != null ? r.badges : '-') + '</td></tr>';
     });
-    return table(['#', 'Contributor', 'num:Points', 'num:Passing', 'num:Not passing', 'num:Solved', 'num:Streak', 'num:Badges'], rows, { caption: 'Leaderboard', cls: 'lb' });
+    const items = ctx.lb.map((r) => {
+      const st = obj(r.streak);
+      const cur = num(st.current) || 0;
+      const streak = (cur > 0 ? '🔥 ' + cur + 'd' : 'no streak') + (num(st.longest) != null ? ' (best ' + st.longest + ')' : '');
+      const meta = [n(r.passing) + ' passing', n(r.failing) + ' not passing', n(r.solved) + ' solved', streak,
+        n(r.badges) + (r.badges === 1 ? ' badge' : ' badges')].map((x) => '<span class="nw">' + esc(x) + '</span>').join(' · ');
+      return rankItem(ctx, r.user, r.rank != null ? r.rank : '-', '<span class="strong">' + fmtPts(r.points) + '</span> <span class="muted">pts</span>', paceBar(ctx, r.user, frac(r)), meta);
+    });
+    return '<div class="wide-only">' + table(['#', 'Contributor', 'num:Points', 'num:Passing', 'num:Not passing', 'num:Solved', 'num:Streak', 'num:Badges'], rows, { caption: 'Leaderboard', cls: 'lb' }) + '</div>' +
+      '<ol class="rlist narrow-only" aria-label="Leaderboard">' + items.join('') + '</ol>';
+  }
+
+  // "You" strip on the Overview: where the signed-in user stands and the one next action.
+  function youStrip(ctx) {
+    if (!ctx.me) return '';
+    const i = ctx.lb.findIndex((r) => r.user === ctx.me);
+    const r = i >= 0 ? ctx.lb[i] : null;
+    const bits = [];
+    if (r) {
+      bits.push('<span class="ys-rank">#' + esc(r.rank != null ? r.rank : i + 1) + ' <span class="muted">of ' + ctx.lb.length + '</span></span>');
+      bits.push('<span class="ys-pts">' + fmtPts(r.points) + ' <span class="muted">pts</span></span>');
+    } else bits.push('<span class="ys-rank">Not ranked yet</span>');
+    const meta = [];
+    if (r && i > 0) {
+      const above = ctx.lb[i - 1];
+      meta.push(fmtPts((num(above.points) || 0) - (num(r.points) || 0)) + ' pts behind ' + esc(above.user));
+    } else if (r && ctx.lb.length > 1) {
+      meta.push('Leading by ' + fmtPts((num(r.points) || 0) - (num(ctx.lb[1].points) || 0)) + ' pts');
+    }
+    const cur = r ? num(obj(r.streak).current) || 0 : 0;
+    meta.push(cur > 0 ? '<span class="streak nw">' + cur + 'd streak</span>' : 'no streak');
+    const next = suggestions(ctx, ctx.me, 1)[0];
+    const action = next ? '<a class="btn btn-primary ys-next" href="' + problemHref(next.path) + '">Solve next: <span class="ys-next-t">' + esc(next.title || next.path) + '</span></a>' : '';
+    return '<section class="you-strip" aria-label="You">' +
+      '<a class="ys-me" href="#/me" title="Your dashboard">' + avatar(ctx, ctx.me, 96) + '<span class="sr-only">' + esc(ctx.me) + '</span></a>' +
+      '<div class="ys-body"><div class="ys-line">' + bits.join('') + '</div><div class="ys-meta">' + meta.join(' · ') + '</div></div>' + action + '</section>';
   }
 
   function potwCard(ctx) {
@@ -416,9 +470,14 @@
       return '<li><span class="bar-label">' + esc(c.name || c.key) + '</span><span class="bar" aria-hidden="true"><span style="width:' + pct + '%"></span></span>' +
         '<span class="bar-val">' + tested + ' / ' + total + '</span></li>';
     });
+    return '<ul class="bars">' + rows.join('') + '</ul>';
+  }
+  function coverageCounts(ctx) {
     const m = ctx.meta;
-    return (num(m.testedProblems) != null ? '<p class="muted">' + m.testedProblems + ' of ' + (m.totalProblems || '?') + ' problems have tests.</p>' : '') +
-      '<ul class="bars">' + rows.join('') + '</ul>';
+    return {
+      tested: num(m.testedProblems) != null ? m.testedProblems : ctx.problems.filter((p) => p.tested).length,
+      total: num(m.totalProblems) != null ? m.totalProblems : ctx.problems.length,
+    };
   }
 
   function allEvents(ctx) {
@@ -452,18 +511,16 @@
   function overview(ctx) {
     const m = ctx.meta;
     const series = ctx.userOrder.map((u) => ({ user: u, points: obj(ctx.users[u]).pointsOverTime }));
-    const top = ctx.lb[0];
-    const stats = '<div class="stats">' +
-      stat('Contributors', ctx.lb.length) +
-      stat('Problems', num(m.totalProblems) != null ? m.totalProblems : ctx.problems.length) +
-      stat('With tests', num(m.testedProblems) != null ? m.testedProblems : ctx.problems.filter((p) => p.tested).length) +
-      stat('Leader', top ? esc(top.user) : '-', top ? fmtPts(top.points) + ' pts' : '') + '</div>';
-    return '<div class="page-head"><h1>Overview</h1>' + (m.generatedAt ? '<p class="muted">Updated ' + esc(fmtDate(m.generatedAt)) + ' · ' + esc(fmtAgo(m.generatedAt, ctx.now)) + '</p>' : '') + '</div>' +
-      stats +
-      '<div class="grid-2">' + card('Leaderboard', leaderboardTable(ctx), { cls: 'span-2' }) + '</div>' +
-      '<div class="grid-2">' + card('Points over time', pointsChart(ctx, series), { cls: 'span-2' }) + '</div>' +
+    const cov = coverageCounts(ctx);
+    const n = ctx.lb.length;
+    const summary = [n + (n === 1 ? ' contributor' : ' contributors'), cov.tested + ' of ' + cov.total + ' problems tested']
+      .concat(m.generatedAt ? ['<span title="' + esc(fmtDate(m.generatedAt)) + '">updated ' + esc(fmtAgo(m.generatedAt, ctx.now)) + '</span>'] : []);
+    return '<div class="page-head"><h1>Overview</h1><p class="muted">' + summary.join(' · ') + '</p></div>' +
+      youStrip(ctx) +
+      card('Leaderboard', leaderboardTable(ctx), { cls: 'lb-card' }) +
       '<div class="grid-2">' + potwCard(ctx) + card('Latest activity', activity(ctx, 8)) + '</div>' +
-      '<div class="grid-2">' + card('Test coverage by category', coverage(ctx), { cls: 'span-2' }) + '</div>';
+      card('Points over time', pointsChart(ctx, series)) +
+      '<details class="card fold"><summary><h2>Test coverage · ' + cov.tested + ' of ' + cov.total + '</h2></summary>' + coverage(ctx) + '</details>';
   }
   function stat(label, value, sub) {
     return '<div class="stat"><div class="stat-label">' + esc(label) + '</div><div class="stat-value">' + value + '</div>' + (sub ? '<div class="stat-sub">' + esc(sub) + '</div>' : '') + '</div>';
@@ -531,16 +588,26 @@
       if (pa === 0) return (num(ra.timeUs) || 1e15) - (num(rb.timeUs) || 1e15);
       return (num(rb.passed) || 0) - (num(ra.passed) || 0);
     });
+    const floored = (us) => Math.max(num(us) || 0, FLOOR_US);
+    const passTimes = users.filter((u) => obj(res[u]).status === 'pass' && num(obj(res[u]).timeUs) != null).map((u) => floored(res[u].timeUs));
+    const fastest = passTimes.length ? Math.min(...passTimes) : null;
     let rank = 0;
-    const rows = users.map((u) => {
+    const rows = [], items = [];
+    users.forEach((u) => {
       const r = obj(res[u]);
       const pass = r.status === 'pass';
       if (pass) rank++;
-      return '<tr' + (ctx.me === u ? ' class="me-row"' : '') + '><td class="num">' + (pass ? rank : '-') + '</td><td>' + userLink(ctx, u) +
-        (rec.user === u ? ' <span class="pill pill-gold" title="record holder">record</span>' : '') + '</td><td>' + statusPill(r.status) +
-        '</td><td class="num">' + (num(r.passed) != null ? r.passed + (num(r.total) != null ? ' / ' + r.total : '') : '-') +
+      const bar = paceBar(ctx, u, pass && fastest != null && num(r.timeUs) != null ? fastest / floored(r.timeUs) : null);
+      const recPill = rec.user === u ? ' <span class="pill pill-gold" title="record holder">record</span>' : '';
+      const tests = num(r.passed) != null ? r.passed + (num(r.total) != null ? ' / ' + r.total : '') : '-';
+      rows.push('<tr' + (ctx.me === u ? ' class="me-row"' : '') + '><td class="num">' + (pass ? rank : '-') + '</td><td>' + userLink(ctx, u) +
+        recPill + '</td><td>' + statusPill(r.status) +
+        '</td><td class="num">' + tests +
         '</td><td class="num mono">' + (pass ? fmtMs(r.timeUs) : '-') + '</td><td class="num mono">' + (pass ? fmtMb(r.memoryMb) : '-') +
-        '</td><td class="num strong">' + fmtPts(r.points) + '</td></tr>';
+        '</td><td class="num pace-td"><span class="pace-cell">' + bar + '<span class="strong">' + fmtPts(r.points) + '</span></span></td></tr>');
+      const meta = (pass ? '' : statusPill(r.status) + ' · ') + esc(tests) + ' tests' + (pass ? ' · <span class="mono">' + esc(fmtMb(r.memoryMb)) + '</span>' : '') +
+        ' · ' + fmtPts(r.points) + ' pts';
+      items.push(rankItem(ctx, u, pass ? rank : '-', pass ? '<span class="mono strong">' + fmtMs(r.timeUs) + '</span>' : '<span class="muted">-</span>', pass ? bar : '', meta, recPill));
     });
     const g = obj(p.gfg);
     const links = '<a class="btn" href="' + esc(ghUrl(ctx, p.path, 'README.md')) + '" target="_blank" rel="noopener">Problem on GitHub</a>' +
@@ -549,7 +616,8 @@
     const solvers = p.tested ? [] : solversOf(ctx, p);
     let body;
     if (p.tested) {
-      body = rows.length ? table(['#', 'Contributor', 'Status', 'num:Tests', 'num:Time', 'num:Memory', 'num:Points'], rows, { caption: 'Standings' })
+      body = rows.length ? '<div class="wide-only">' + table(['#', 'Contributor', 'Status', 'num:Tests', 'num:Time', 'num:Memory', 'num:Points'], rows, { caption: 'Standings' }) + '</div>' +
+        '<ol class="rlist narrow-only" aria-label="Standings">' + items.join('') + '</ol>'
         : empty('No submissions yet', 'Be the first: <code>./dsa start</code> it and <code>./dsa submit</code>.');
     } else {
       body = '<p class="muted">This ' + (p.kind === 'reading' ? 'reading item' : 'problem') + ' has no tests yet, so there is no timing or points.</p>' +
@@ -587,7 +655,7 @@
   function h2hView(ctx, a, b) {
     const names = ctx.userOrder;
     if (names.length < 2) {
-      return '<div class="page-head"><h1>Head-to-head</h1></div>' + empty('Needs two contributors', 'Head-to-head opens up once a friend submits a solution.');
+      return '<div class="page-head"><h1>Compare</h1></div>' + empty('Needs two contributors', 'Head-to-head opens up once a friend submits a solution.');
     }
     if (!a || names.indexOf(a) < 0) a = ctx.me && names.indexOf(ctx.me) >= 0 ? ctx.me : (ctx.lb[0] || {}).user || names[0];
     if (!b || names.indexOf(b) < 0 || b === a) b = names.find((u) => u !== a);
@@ -605,7 +673,7 @@
       return '<tr><td>' + problemLink(ctx, p.path) + '</td><td class="num mono' + (w < 0 ? ' win' : '') + '">' + fmtMs(p.aUs) + '</td><td class="num mono' + (w > 0 ? ' win' : '') + '">' + fmtMs(p.bUs) +
         '</td><td>' + (w === 0 ? 'tie' : esc(w < 0 ? a : b)) + '</td><td class="num">' + ratio + '</td></tr>';
     });
-    return '<div class="page-head"><h1>Head-to-head</h1><p class="muted">Problems both pass. Times under 1 ms count as 1 ms, so those are ties.</p></div>' +
+    return '<div class="page-head"><h1>Compare</h1><p class="muted">Head-to-head on the problems both pass. Times under 1 ms count as 1 ms, so those are ties.</p></div>' +
       card('', form + score) +
       card('Shared problems', rows.length ? table(['Problem', 'num:' + esc(a), 'num:' + esc(b), 'Faster', 'num:Ratio'], rows, { caption: 'Shared problems' }) : empty('No shared passing problems yet', ''));
   }
@@ -633,24 +701,24 @@
       : empty('No champions yet', 'The contributor with the most points gained in a week becomes its champion.');
     const potwArch = arr(ctx.weekly.archive).filter((w) => w && w.path).slice().sort((a, b) => String(b.week).localeCompare(String(a.week)));
     const potwBody = potwArch.length ? table(['Week', 'Problem', 'Solved that week by'], potwArch.map((w) => '<tr><td>' + esc(w.week || '-') + '</td><td>' + problemLink(ctx, w.path) + '</td><td>' + (Array.isArray(w.solvedBy) ? (w.solvedBy.length ? w.solvedBy.map((u) => userLink(ctx, u)).join(' ') : 'nobody') : '<span class="muted">-</span>') + '</td></tr>'), { caption: 'Problems of the week' }) : empty('No problems of the week yet', '');
-    return '<div class="page-head"><h1>Hall of fame</h1></div>' +
+    return '<div class="page-head"><h1>Hall of fame</h1><p class="muted">Champions, records and the <a href="#/weekly">weekly summaries</a>.</p></div>' +
       '<div class="grid-2">' + card('Champion of the week', champBody) + card('Problem of the week archive', potwBody) + '</div>' +
-      card('Records', summary + recBody);
+      card('Records', summary + recBody) + weeklySection(ctx);
   }
 
-  // Weekly
-  function weeklyView(ctx) {
+  // Weekly summaries: a section of the Hall of fame page (#/weekly scrolls to it).
+  function weeklySection(ctx) {
     const sums = arr(ctx.weekly.summaries).filter((s) => s && (s.markdown || s.week)).slice().sort((a, b) => String(b.week).localeCompare(String(a.week)));
-    const head = '<div class="page-head"><h1>Weekly</h1><p class="muted">A summary is written every Monday for the week that just ended.</p></div>';
-    if (!sums.length) return head + potwCard(ctx) + empty('No weekly summaries yet', 'The first one appears after the first Monday run.');
-    return head + sums.map((s) => {
+    const head = '<h2 class="section-title" id="weekly-h">Weekly summaries</h2><p class="muted">A summary is written every Monday for the week that just ended.</p>';
+    const body = !sums.length ? card('', empty('No weekly summaries yet', 'The first one appears after the first Monday run.')) : sums.map((s) => {
       const file = String(s.file || '');
       const dir = file.indexOf('/') >= 0 ? file.slice(0, file.lastIndexOf('/') + 1) : 'weekly/';
       const base = ghUrl(ctx, '', '').replace(/\/$/, '/') + dir.split('/').map(encodeURIComponent).join('/');
       const link = file ? ' <a class="small" href="' + esc(ghUrl(ctx, file)) + '" target="_blank" rel="noopener">on GitHub</a>' : '';
       const ownTitle = /^\s*#\s/.test(s.markdown || ''); // summary starts with its own "# Week ..." heading
-      return '<article class="card md" id="week-' + esc(s.week) + '"><header class="card-head">' + (ownTitle ? '<span></span>' : '<h2>' + esc(s.week || 'Week') + '</h2>') + link + '</header>' + md(s.markdown || '', base) + '</article>';
+      return '<article class="card md" id="week-' + esc(s.week) + '"><header class="card-head">' + (ownTitle ? '<span></span>' : '<h3>' + esc(s.week || 'Week') + '</h3>') + link + '</header>' + md(s.markdown || '', base, 2) + '</article>';
     }).join('');
+    return '<section class="section" id="weekly" aria-labelledby="weekly-h">' + head + body + '</section>';
   }
 
   // Me / user dashboard
@@ -754,7 +822,7 @@
 
   const api = {
     esc, md, fmtMs, fmtPts, istDay, buildCtx, categoryOf, solversOf, isSolvedBy, filterProblems, suggestions, h2hPair,
-    overview, problemsView, problemRows, problemView, h2hView, hallView, weeklyView, meView, signInView,
+    overview, problemsView, problemRows, problemView, h2hView, hallView, weeklySection, meView, signInView,
     pointsChart, heatmap, leaderboardTable, empty, avatar, GH_ICON,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

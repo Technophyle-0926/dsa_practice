@@ -1,4 +1,5 @@
-/* DSA Practice dashboard: browser glue (data loading, routing, identity, theme, chart hover).
+/* DSA Practice dashboard: browser glue (data loading, routing, identity, chart hover).
+ * Light/dark follows prefers-color-scheme only (no in-app toggle).
  * Rendering lives in render.js (window.DSA). */
 (function () {
   'use strict';
@@ -10,21 +11,6 @@
     del(k) { try { window.localStorage.removeItem(k); } catch (e) { /* ignore */ } },
   };
   const USER_RE = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/;
-
-  // ---------- theme ----------
-  function currentTheme() {
-    const t = document.documentElement.getAttribute('data-theme');
-    if (t === 'light' || t === 'dark') return t;
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  }
-  function syncThemeButton() {
-    const b = $('#theme-toggle');
-    if (!b) return;
-    const dark = currentTheme() === 'dark';
-    b.setAttribute('aria-pressed', String(dark));
-    b.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-    b.title = b.getAttribute('aria-label');
-  }
 
   // ---------- identity ----------
   let flash = null;
@@ -96,7 +82,9 @@
     const parts = (qi >= 0 ? h.slice(0, qi) : h).split('/').filter(Boolean).map((s) => { try { return decodeURIComponent(s); } catch (e) { return s; } });
     return { name: parts[0] || 'overview', rest: parts.slice(1), query };
   }
-  function render() {
+  const animated = new Set(); // pace bars grow once per view, the first time it is shown
+  function render(opts) {
+    opts = opts || {};
     const route = parseRoute();
     ctx = R.buildCtx(data, { me: me() });
     const main = $('#main');
@@ -104,9 +92,9 @@
     switch (route.name) {
       case 'problems': html = R.problemsView(ctx, filters); title = 'Problems'; break;
       case 'problem': html = R.problemView(ctx, route.rest.join('/')); title = (ctx.byPath[route.rest.join('/')] || {}).title || 'Problem'; nav = 'problems'; break;
-      case 'h2h': html = R.h2hView(ctx, route.query.get('a'), route.query.get('b')); title = 'Head-to-head'; break;
+      case 'h2h': html = R.h2hView(ctx, route.query.get('a'), route.query.get('b')); title = 'Compare'; break;
       case 'hall': html = R.hallView(ctx); title = 'Hall of fame'; break;
-      case 'weekly': html = R.weeklyView(ctx); title = 'Weekly'; break;
+      case 'weekly': html = R.hallView(ctx); title = 'Weekly · Hall of fame'; nav = 'hall'; break; // alias: weekly lives on the Hall page
       case 'me':
         title = 'Me';
         html = ctx.me ? R.meView(ctx, ctx.me, { isMe: true }) : R.signInView(signInHref(ctx.config));
@@ -123,15 +111,25 @@
       html = '<div class="flash flash-' + flash.kind + '" role="status">' + R.esc(flash.text) + '</div>' + html;
       flash = null;
     }
+    const view = route.name === 'problem' ? 'problem' : nav;
+    const root = document.documentElement;
+    if (!animated.has(view) && /class="pace"/.test(html)) {
+      animated.add(view);
+      root.classList.add('pace-anim');
+      setTimeout(() => root.classList.remove('pace-anim'), 700);
+    }
     main.innerHTML = html;
     document.title = title + ' · DSA Practice';
-    document.querySelectorAll('.nav a').forEach((a) => {
+    document.querySelectorAll('.nav a, .tabbar a').forEach((a) => {
       if (a.dataset.route === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     renderIdentity();
     bindChart();
     // show the most recent weeks of the heatmap on narrow screens
     document.querySelectorAll('.heatmap-wrap').forEach((w) => { w.scrollLeft = w.scrollWidth; });
+    const weekly = route.name === 'weekly' && document.getElementById('weekly');
+    if (weekly) weekly.scrollIntoView();
+    else if (opts.scrollTop) window.scrollTo(0, 0);
   }
   function renderIdentity() {
     const box = $('#identity');
@@ -161,15 +159,7 @@
     if (t.closest('.filters') && t.name === 'q') { filters.q = t.value; refreshProblems(); }
   });
   document.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-sign-out], #theme-toggle');
-    if (!t) return;
-    if (t.id === 'theme-toggle') {
-      const next = currentTheme() === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      store.set('dsa.theme', next);
-      syncThemeButton();
-      return;
-    }
+    if (!e.target.closest('[data-sign-out]')) return;
     setMe(null);
     render();
   });
@@ -209,11 +199,6 @@
 
   // ---------- boot ----------
   async function boot() {
-    syncThemeButton();
-    if (window.matchMedia) {
-      const mq = window.matchMedia('(prefers-color-scheme: dark)');
-      if (mq.addEventListener) mq.addEventListener('change', syncThemeButton);
-    }
     readLoginFragment();
     const main = $('#main');
     try {
@@ -223,7 +208,7 @@
         R.empty('The dashboard data has not been generated', 'It is built by the Pages workflow from <code>tool/export_site.dart</code>. Locally: <code>dart run tool/export_site.dart</code>, or copy <code>site/sample-data</code> to <code>site/data</code> for a preview.');
       return;
     }
-    window.addEventListener('hashchange', () => { readLoginFragment(); render(); window.scrollTo(0, 0); });
+    window.addEventListener('hashchange', () => { readLoginFragment(); render({ scrollTop: true }); });
     render();
   }
   boot();
