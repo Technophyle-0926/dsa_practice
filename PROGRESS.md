@@ -8,13 +8,13 @@ Speed ranking: [LEADERBOARD.md](LEADERBOARD.md).
 
 | Rank | Contributor | Solved | % of 1048 |
 |---|---|---|---|
-| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 4 | 0.4% |
+| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 5 | 0.5% |
 
 ## By category
 
 | Category | Total | Technophyle-0926 |
 |---|---|---|
-| [Logic Building](01_logic_building/README.md) | 50 | 3 |
+| [Logic Building](01_logic_building/README.md) | 50 | 4 |
 | [Analysis of Algorithms](02_analysis_of_algorithms/README.md) | 13 | 0 |
 | [Array](03_array/README.md) | 52 | 1 |
 | [String](04_string/README.md) | 53 | 0 |

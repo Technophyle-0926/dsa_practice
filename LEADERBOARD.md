@@ -10,7 +10,7 @@ submits it, so they are compared on the same machine. 388 problems have tests so
 
 | Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |
 |---|---|---|---|---|---|---|
-| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 400.0 | 4 | 0 | 🔥 1 | 2 |
+| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 500.0 | 5 | 0 | 🔥 1 | 3 |
 
 Streak: days in a row (IST) with at least one new solve. Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor's page.
 
@@ -18,7 +18,7 @@ Streak: days in a row (IST) with at least one new solve. Badges and records: [HA
 
 | Category | Tested problems | Technophyle-0926 |
 |---|---|---|
-| [Logic Building](01_logic_building/README.md) | 50 | 300.0 |
+| [Logic Building](01_logic_building/README.md) | 50 | 400.0 |
 | [Array](03_array/README.md) | 50 | 100.0 |
 | [String](04_string/README.md) | 52 | 0.0 |
 | [Hashing](05_hashing/README.md) | 50 | 0.0 |
