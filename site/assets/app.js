@@ -39,13 +39,15 @@
       flash = { kind: 'ok', text: 'Signed in as ' + login + '.' };
     } else {
       const err = q.get('login_error') || 'unknown';
-      flash = { kind: 'bad', text: 'Sign-in did not work (' + err.replace(/[^a-z0-9_ -]/gi, '').slice(0, 60) + '). You can pick your name instead.' };
+      flash = { kind: 'bad', text: 'Sign-in did not work (' + err.replace(/[^a-z0-9_ -]/gi, '').slice(0, 60) + '). Please try again.' };
     }
     history.replaceState(null, '', location.pathname + location.search + (login && USER_RE.test(login) ? '#/me' : '#/'));
   }
+  // Signed in = came back from the GitHub login worker (which also sends the signature).
   function me() {
     const u = store.get('dsa.user');
-    return u && USER_RE.test(u) ? u : null;
+    const sig = store.get('dsa.sig');
+    return u && USER_RE.test(u) && sig && /^[0-9a-f]{64}$/.test(sig) ? u : null;
   }
   function setMe(u) {
     if (u && USER_RE.test(u)) store.set('dsa.user', u);
@@ -107,7 +109,7 @@
       case 'weekly': html = R.weeklyView(ctx); title = 'Weekly'; break;
       case 'me':
         title = 'Me';
-        html = ctx.me ? R.meView(ctx, ctx.me, { isMe: true }) : R.pickNameView(ctx, signInHref(ctx.config));
+        html = ctx.me ? R.meView(ctx, ctx.me, { isMe: true }) : R.signInView(signInHref(ctx.config));
         break;
       case 'user': {
         const u = route.rest[0] || '';
@@ -141,16 +143,12 @@
       return;
     }
     const href = signInHref(ctx.config);
-    const names = ctx.lb.map((r) => r.user);
-    box.innerHTML = (href ? '<a class="btn btn-primary" href="' + R.esc(href) + '">' + R.GH_ICON + '<span class="hide-sm">Sign in</span></a>' : '') +
-      (names.length ? '<label class="pick-inline"><span class="sr-only">Pick your name</span><select data-pick-name><option value="">' + (href ? 'or pick name' : 'Pick your name') + '</option>' +
-        names.map((n) => '<option value="' + R.esc(n) + '">' + R.esc(n) + '</option>').join('') + '</select></label>' : '');
+    box.innerHTML = href ? '<a class="btn btn-primary" href="' + R.esc(href) + '">' + R.GH_ICON + '<span class="hide-sm">Sign in</span></a>' : '';
   }
 
   // ---------- events ----------
   document.addEventListener('change', (e) => {
     const t = e.target;
-    if (t.matches('[data-pick-name]') && t.value) { setMe(t.value); location.hash = '#/me'; render(); return; }
     if (t.closest('.h2h-form')) {
       const f = t.closest('form');
       location.hash = '#/h2h?a=' + encodeURIComponent(f.a.value) + '&b=' + encodeURIComponent(f.b.value);
