@@ -31,6 +31,10 @@ from the Actions tab (optionally for some problem folders only).
 
 *Weekly* runs every Monday at 09:00 IST (and from the Actions tab): see [Weekly](#weekly-workflow) below.
 
+Manual runs (Actions → *Run workflow*) of *Retest*, *Weekly*, *Pages* and *Update progress* only do
+something when started by the repository owner; for anyone else the job is skipped. Scheduled and
+push-triggered runs are not affected.
+
 `Update progress` runs when you push to `main` yourself (e.g. after changing a `problem.json`) and
 regenerates progress tables and README signature sections.
 
