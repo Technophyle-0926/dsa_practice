@@ -11,6 +11,7 @@
   --accent: #1a62bb;
   --accent-ink: #ffffff;
   --accent-soft: #e5effc;
+  --accent-hover: #154f97;
   --ok: #137a3f; --ok-bg: #e3f4ea;
   --bad: #b42318; --bad-bg: #fde8e7;
   --warn: #8a5a00; --warn-bg: #fdf1d6;
@@ -29,7 +30,7 @@
     color-scheme: dark;
     --bg: #0f1114; --surface: #171a1f; --surface-2: #1e2228; --border: #2a2f37;
     --text: #eceef1; --text-2: #c2c7cf; --muted: #9aa1ab;
-    --accent: #5b9cf0; --accent-ink: #0b1220; --accent-soft: #1a2a42;
+    --accent: #5b9cf0; --accent-hover: #80b4f5; --accent-ink: #0b1220; --accent-soft: #1a2a42;
     --ok: #5fd08f; --ok-bg: #12301f; --bad: #ff8a80; --bad-bg: #3a1714; --warn: #f1c25b; --warn-bg: #3a2c0b;
     --gold: #f3cf5e; --gold-bg: #3a300c; --me-row: #18263a; --focus: #7cb2f5; --grid: #262a31;
     --shadow: none;
@@ -78,7 +79,7 @@ h2 { font-size: 1.05rem; }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; font-size: .9rem; font-weight: 500; cursor: pointer; white-space: nowrap; }
 .btn:hover { background: var(--surface-2); text-decoration: none; }
 .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.btn-primary:hover { filter: brightness(.92); text-decoration: none; }
+.btn.btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--accent-ink); text-decoration: none; }
 .btn-ghost { border-color: transparent; background: transparent; color: var(--text-2); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .icon-btn { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); cursor: pointer; flex: none; }
