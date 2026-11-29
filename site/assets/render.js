@@ -77,9 +77,15 @@
     const i = ctx.userOrder.indexOf(user);
     return i < 0 ? 0 : i % 8;
   }
-  function avatar(ctx, user) {
+  // GitHub profile photo (github.com/<user>.png), with the initials underneath as a fallback when it can't load.
+  function avatarUrl(user, size) {
+    return /^[A-Za-z0-9-]{1,39}$/.test(String(user || '')) ? 'https://github.com/' + encodeURIComponent(user) + '.png?size=' + (size || 64) : null;
+  }
+  function avatar(ctx, user, size) {
     const initials = String(user || '?').replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase() || '?';
-    return '<span class="avatar c' + (userColorIndex(ctx, user) + 1) + '" aria-hidden="true">' + esc(initials) + '</span>';
+    const url = avatarUrl(user, size);
+    return '<span class="avatar c' + (userColorIndex(ctx, user) + 1) + '" aria-hidden="true">' + esc(initials) +
+      (url ? '<img src="' + esc(url) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '</span>';
   }
   function userLink(ctx, user) {
     if (!user) return '-';
@@ -278,10 +284,13 @@
     const x = (t) => L + (W - L - R) * (t - t0) / (t1 - t0);
     const y = (v) => T + (H - T - B) * (1 - v / ymax);
     let g = '';
+    let over = '';
+    const pct = (a, b) => (100 * a / b).toFixed(2) + '%';
     for (let k = 0; k <= 4; k++) {
       const v = ymax * k / 4;
       g += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v).toFixed(1) + '" y2="' + y(v).toFixed(1) + '"/>' +
-        '<text class="tick" x="' + (L - 6) + '" y="' + (y(v) + 4).toFixed(1) + '" text-anchor="end">' + Math.round(v) + '</text>';
+        '';
+      over += '<span class="ctick ctick-y" style="left:' + pct(L - 6, W) + ';top:' + pct(y(v), H) + '">' + Math.round(v) + '</span>';
     }
     // month ticks
     const d0 = new Date(t0);
@@ -292,7 +301,7 @@
     while (mt <= t1) {
       const md_ = new Date(mt);
       if (mi++ % step === 0) {
-        g += '<text class="tick" x="' + x(mt).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle">' + MONTHS[md_.getUTCMonth()] + '</text>';
+        over += '<span class="ctick ctick-x" style="left:' + pct(x(mt), W) + ';top:' + pct(H - 20, H) + '">' + MONTHS[md_.getUTCMonth()] + '</span>';
       }
       mt = Date.UTC(md_.getUTCFullYear(), md_.getUTCMonth() + 1, 1);
     }
@@ -315,17 +324,18 @@
     });
     if (direct) {
       ends.sort((a, b) => a.yy - b.yy);
-      for (let k = 1; k < ends.length; k++) if (ends[k].yy - ends[k - 1].yy < 13) ends[k].yy = ends[k - 1].yy + 13;
+      for (let k = 1; k < ends.length; k++) if (ends[k].yy - ends[k - 1].yy < 26) ends[k].yy = ends[k - 1].yy + 26;
       ends.forEach((e) => {
-        labels += '<text class="dlabel" x="' + (W - R - 4) + '" y="' + (Math.min(e.yy, H - B) - 5).toFixed(1) + '" text-anchor="end">' + esc(e.user) + '</text>';
+        over += '<span class="cend" style="left:' + pct(W - R, W) + ';top:' + pct(Math.min(e.yy, H - B), H) + '" title="' + esc(e.user) + '">' + avatar(ctx, e.user, 48) + '</span>';
       });
     }
     const payload = { t0, t1, L, R, W, H, T, B, ymax, series: series.map((s) => ({ user: s.user, c: userColorIndex(ctx, s.user) + 1, pts: s.pts.map((p) => [p.t, p.v]) })) };
     const svg = '<div class="chart" data-chart="' + esc(JSON.stringify(payload)) + '">' +
       '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Points over time per contributor" preserveAspectRatio="none">' +
       g + lines + labels + '<line class="crosshair" x1="0" x2="0" y1="' + T + '" y2="' + (H - B) + '" style="display:none"/></svg>' +
+      '<div class="chart-over" aria-hidden="true">' + over + '</div>' +
       '<div class="tooltip" role="status" hidden></div></div>';
-    const legend = '<ul class="legend">' + series.map((s) => '<li><span class="swatch s' + (userColorIndex(ctx, s.user) + 1) + '"></span>' + esc(s.user) + '</li>').join('') + '</ul>';
+    const legend = '<ul class="legend">' + series.map((s) => '<li><span class="swatch s' + (userColorIndex(ctx, s.user) + 1) + '"></span>' + avatar(ctx, s.user, 40) + esc(s.user) + '</li>').join('') + '</ul>';
     const rows = series.map((s) => {
       const last = s.pts[s.pts.length - 1];
       return '<tr><td>' + userLink(ctx, s.user) + '</td><td>' + esc(s.pts[0].date) + '</td><td>' + esc(last.date) + '</td><td class="num">' + fmtPts(last.v) + '</td></tr>';
@@ -721,7 +731,7 @@
         (gap == null ? '-' : (gap > 0 ? '+' : '') + gap.toFixed(1)) + '</td><td>' + (h.shared ? (h.aWins || 0) + 'W · ' + (h.bWins || 0) + 'L · ' + (h.ties || 0) + 'T <span class="muted small">of ' + h.shared + '</span>' : '<span class="muted">no shared problems</span>') +
         '</td><td><a href="#/h2h?a=' + encodeURIComponent(user) + '&b=' + encodeURIComponent(f) + '">compare</a></td></tr>';
     }), { caption: 'Friends' }) : empty('No friends here yet', 'Invite a friend: they clone the repo and run <code>./dsa user &lt;github-username&gt;</code>.');
-    const head = '<div class="page-head user-head">' + avatar(ctx, user).replace('avatar', 'avatar avatar-lg') + '<div><h1>' + esc(user) + (isMe ? ' <span class="you">you</span>' : '') + '</h1>' +
+    const head = '<div class="page-head user-head">' + avatar(ctx, user, 128).replace('avatar', 'avatar avatar-lg') + '<div><h1>' + esc(user) + (isMe ? ' <span class="you">you</span>' : '') + '</h1>' +
       '<p class="muted small"><a href="' + esc(ghUrl(ctx, 'progress', encodeURIComponent(user) + '.md')) + '" target="_blank" rel="noopener">Progress page on GitHub</a></p></div></div>';
     const nothing = !solved && !failing.length && !arr(u.history).length;
     return head + stats +
@@ -745,7 +755,7 @@
   const api = {
     esc, md, fmtMs, fmtPts, istDay, buildCtx, categoryOf, solversOf, isSolvedBy, filterProblems, suggestions, h2hPair,
     overview, problemsView, problemRows, problemView, h2hView, hallView, weeklyView, meView, signInView,
-    pointsChart, heatmap, leaderboardTable, empty, GH_ICON,
+    pointsChart, heatmap, leaderboardTable, empty, avatar, GH_ICON,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.DSA = api;
