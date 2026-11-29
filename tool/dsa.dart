@@ -42,7 +42,13 @@ Future<void> main(List<String> args) async {
       vs.main(rest);
     case 'refresh': // maintainer: rebuild the dashboard now
       await refresh.main(rest);
-    case 'progress': // maintainer: regenerate PROGRESS.md etc.
+    case 'progress': // maintainer: regenerate PROGRESS.md etc. (GitHub runs tool/progress.dart directly)
+      if (!isMaintainer) {
+        stdout.writeln('Only the maintainer regenerates the progress pages; GitHub does it after every merge.\n'
+            'To see your own progress, run: $dsa me');
+        exitCode = 1;
+        return;
+      }
       progress.main(rest);
     case 'help' || 'h' || '-h' || '--help':
       _help();
