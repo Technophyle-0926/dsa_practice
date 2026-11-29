@@ -66,9 +66,17 @@ Usage: $dsa <command> [options]          (short form in brackets)
   me     [p]    your progress, points, streak and badges
   vs     [v]    you vs another contributor      vs <user>
   user   [u]    show or set your GitHub username   user <github-username>
-  help   [h]    this list
+  help   [h]    this list''');
+  // Shown only to the repository owner (the maintainer); the commands check this too.
+  if (isMaintainer) {
+    stdout.writeln('''
+
+Admin commands (only you see these)
+  refresh       rebuild the dashboard now       otherwise every 6 hours · at most every 15 min
+  progress      regenerate the progress pages   PROGRESS.md, LEADERBOARD.md, READMEs (local)''');
+  }
+  stdout.writeln('''
 
 Problems: category level number (array basic 5, 3 1 5, dp easy 2) or title words (reverse array).
 More: COMMANDS.md''');
-  if (isMaintainer) stdout.writeln('\nMaintainer: $dsa refresh   rebuild the dashboard now (otherwise every 6 hours)');
 }
