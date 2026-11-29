@@ -58,6 +58,7 @@ weekly/<YYYY>-W<ww>.md           weekly summaries
 
 The **[dashboard](https://technophyle-0926.github.io/dsa_practice/)** shows the same data with charts:
 leaderboard, problems, each contributor's heatmap, points over time, personal bests and badges.
+It refreshes every few hours (the pages in this repo update right after each merge).
 
 ## Categories (1048 problems)
 

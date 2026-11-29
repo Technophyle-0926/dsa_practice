@@ -1,18 +1,17 @@
 # Builds the dashboard (GitHub Pages) from main: the static files in site/ plus site/data/*.json
-# exported by tool/export_site.dart. Bot commits carry [skip ci] and don't trigger push events, so this
-# runs after the bot workflows finish instead, plus on pushes that change the site or the tools.
+# exported by tool/export_site.dart. To keep the bot quiet it does NOT run after every merge: it checks
+# every 6 hours and deploys only when the data or the site changed (compared with the live site's
+# data/version.txt), plus on pushes that change the site and on demand from the Actions tab.
 # Needs Settings → Pages → Source: "GitHub Actions".
 name: Pages
 
 on:
-  workflow_run:
-    workflows: [Update progress, Retest, Weekly, Merge submission]
-    types: [completed]
+  schedule:
+    - cron: '17 */6 * * *'
   push:
     branches: [main]
     paths:
       - 'site/**'
-      - 'tool/**'
   workflow_dispatch:
 
 # One deployment at a time; a newer run waits and then deploys the newest main.
@@ -27,7 +26,6 @@ permissions:
 
 jobs:
   deploy:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -44,9 +42,24 @@ jobs:
           # Static files come from site/ on main; only the generated data is added.
           rm -rf site/data
           dart run tool/export_site.dart --out site/data
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Skip when nothing changed
+        id: changed
+        run: |
+          # Fingerprint of the site files and the data (meta.json only differs by its timestamp).
+          VERSION=$( (cd site && find . -type f ! -path './data/meta.json' ! -path './data/version.txt' | LC_ALL=C sort | xargs sha256sum) | sha256sum | cut -c1-16)
+          echo "$VERSION" > site/data/version.txt
+          LIVE=$(curl -fsS "https://technophyle-0926.github.io/dsa_practice/data/version.txt" 2>/dev/null || true)
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$LIVE" = "$VERSION" ]; then
+            echo "Live site is up to date ($VERSION)."; echo "deploy=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.changed.outputs.deploy == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.changed.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - id: deployment
+      - if: steps.changed.outputs.deploy == 'true'
+        id: deployment
         uses: actions/deploy-pages@v4

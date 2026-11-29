@@ -243,7 +243,7 @@ LEADERBOARD.md has a head-to-head table for every pair.
   badge. It gives no extra points.
 - **Records** ([HALL_OF_FAME.md](HALL_OF_FAME.md)): the fastest passing solution of each problem. A record
   changes hands only when a new submission is at least 5% faster than the holder.
-- A **weekly summary** (`weekly/`, also posted as a GitHub issue) lists the top movers, new solves,
+- A **weekly summary** (`weekly/`) lists the top movers, new solves,
   new records, streaks, badges and who solved the problem of the week.
 
 ## Common situations
