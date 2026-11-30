@@ -1,4 +1,4 @@
-// CI (Weekly workflow, Monday 09:00 IST): picks this week's problem of the week and writes the summary
+// CI (Weekly workflow, Monday morning IST): picks this week's problem of the week and writes the summary
 // of the week that just ended. Safe to run again in the same week: the pick and an existing summary
 // are kept.
 //

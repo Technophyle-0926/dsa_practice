@@ -468,7 +468,7 @@
 
   function potwCard(ctx) {
     const cur = obj(ctx.weekly.current);
-    if (!cur.path) return card('Problem of the week', empty('No pick yet', 'A new problem is picked every Monday at 09:00 IST.'), { cls: 'potw' });
+    if (!cur.path) return card('Problem of the week', empty('No pick yet', 'A new problem is picked every Monday morning (IST).'), { cls: 'potw' });
     const p = ctx.byPath[cur.path];
     const solvers = p ? solversOf(ctx, p) : [];
     const body = '<p class="potw-title">' + '<a href="' + problemHref(cur.path) + '">' + esc(cur.title || (p && p.title) || cur.path) + '</a></p>' +
@@ -737,7 +737,7 @@
     const solvedBy = (w) => (Array.isArray(w.solvedBy) ? (w.solvedBy.length ? userList(ctx, w.solvedBy) : 'nobody') : '<span class="muted">-</span>');
     const potwBody = potwArch.length ? wide(table(['Week', 'Problem', 'Solved that week by'], potwArch.map((w) => '<tr><td class="week">' + esc(w.week || '-') + '</td><td>' + problemLink(ctx, w.path) + '</td><td>' + solvedBy(w) + '</td></tr>'), { caption: 'Problems of the week' })) +
       nlist(potwArch.map((w) => nlItem(problemLink(ctx, w.path), '<span class="week muted">' + esc(w.week || '-') + '</span>', Array.isArray(w.solvedBy) ? (w.solvedBy.length ? 'Solved that week by ' + solvedBy(w) : 'Nobody solved it that week') : '')), 'Problems of the week')
-      : empty('No problems of the week yet', 'A new problem is picked every Monday at 09:00 IST.');
+      : empty('No problems of the week yet', 'A new problem is picked every Monday morning (IST).');
     return '<div class="page-head"><h1>Hall of fame</h1><p class="muted">Champions, records and the <a href="#/weekly">weekly summaries</a>.</p></div>' +
       '<div class="grid-2">' + card('Champion of the week', champBody) + card('Problem of the week archive', potwBody) + '</div>' +
       card('Records', summary + recBody) + weeklySection(ctx);
