@@ -9,29 +9,30 @@ Speed ranking: [LEADERBOARD.md](LEADERBOARD.md).
 | Rank | Contributor | Solved | % of 1048 |
 |---|---|---|---|
 | 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 6 | 0.6% |
+| 2 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 1 | 0.1% |
 
 ## By category
 
-| Category | Total | Technophyle-0926 |
-|---|---|---|
-| [Logic Building](01_logic_building/README.md) | 50 | 5 |
-| [Analysis of Algorithms](02_analysis_of_algorithms/README.md) | 13 | 0 |
-| [Array](03_array/README.md) | 52 | 1 |
-| [String](04_string/README.md) | 53 | 0 |
-| [Hashing](05_hashing/README.md) | 54 | 0 |
-| [Linked List](06_linked_list/README.md) | 58 | 0 |
-| [Stack](07_stack/README.md) | 47 | 0 |
-| [Queue](08_queue/README.md) | 21 | 0 |
-| [Tree](09_tree/README.md) | 68 | 0 |
-| [Graph](10_graph/README.md) | 85 | 0 |
-| [Searching](11_searching/README.md) | 46 | 0 |
-| [Sorting](12_sorting/README.md) | 53 | 0 |
-| [Recursion](13_recursion/README.md) | 77 | 0 |
-| [Greedy](14_greedy/README.md) | 77 | 0 |
-| [Graph Algorithms](15_graph_algorithms/README.md) | 85 | 0 |
-| [Dynamic Programming](16_dynamic_programming/README.md) | 77 | 0 |
-| [Bitwise Algorithms](17_bitwise_algorithms/README.md) | 70 | 0 |
-| [Segment Tree](18_segment_tree/README.md) | 35 | 0 |
-| [Binary Indexed Tree](19_binary_indexed_tree/README.md) | 9 | 0 |
-| [Trie](20_trie/README.md) | 15 | 0 |
-| [Sqrt Decomposition](21_sqrt_decomposition/README.md) | 3 | 0 |
+| Category | Total | Technophyle-0926 | Cosmic-Dev01 |
+|---|---|---|---|
+| [Logic Building](01_logic_building/README.md) | 50 | 5 | 1 |
+| [Analysis of Algorithms](02_analysis_of_algorithms/README.md) | 13 | 0 | 0 |
+| [Array](03_array/README.md) | 52 | 1 | 0 |
+| [String](04_string/README.md) | 53 | 0 | 0 |
+| [Hashing](05_hashing/README.md) | 54 | 0 | 0 |
+| [Linked List](06_linked_list/README.md) | 58 | 0 | 0 |
+| [Stack](07_stack/README.md) | 47 | 0 | 0 |
+| [Queue](08_queue/README.md) | 21 | 0 | 0 |
+| [Tree](09_tree/README.md) | 68 | 0 | 0 |
+| [Graph](10_graph/README.md) | 85 | 0 | 0 |
+| [Searching](11_searching/README.md) | 46 | 0 | 0 |
+| [Sorting](12_sorting/README.md) | 53 | 0 | 0 |
+| [Recursion](13_recursion/README.md) | 77 | 0 | 0 |
+| [Greedy](14_greedy/README.md) | 77 | 0 | 0 |
+| [Graph Algorithms](15_graph_algorithms/README.md) | 85 | 0 | 0 |
+| [Dynamic Programming](16_dynamic_programming/README.md) | 77 | 0 | 0 |
+| [Bitwise Algorithms](17_bitwise_algorithms/README.md) | 70 | 0 | 0 |
+| [Segment Tree](18_segment_tree/README.md) | 35 | 0 | 0 |
+| [Binary Indexed Tree](19_binary_indexed_tree/README.md) | 9 | 0 | 0 |
+| [Trie](20_trie/README.md) | 15 | 0 | 0 |
+| [Sqrt Decomposition](21_sqrt_decomposition/README.md) | 3 | 0 | 0 |
