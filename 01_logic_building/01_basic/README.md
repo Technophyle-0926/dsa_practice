@@ -7,7 +7,7 @@
 | 2 | [Multiplication Table](02_multiplication_table/README.md) | [link](https://www.geeksforgeeks.org/problems/multiplication-table/1) | [Technophyle-0926](02_multiplication_table/solutions/Technophyle-0926.dart) 0.01 ms |
 | 3 | [Sum of Naturals](03_sum_of_naturals/README.md) | [link](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | [Technophyle-0926](03_sum_of_naturals/solutions/Technophyle-0926.dart) 0.00 ms |
 | 4 | [Sum of Squares](04_sum_of_squares/README.md) | [link](https://www.geeksforgeeks.org/problems/sum-of-squares-of-first-n-natural-numbers/1) | [Technophyle-0926](04_sum_of_squares/solutions/Technophyle-0926.dart) 0.00 ms |
-| 5 | [Swap Two Numbers](05_swap_two_numbers/README.md) | [link](https://www.geeksforgeeks.org/problems/swap-the-numbers/1) |  |
+| 5 | [Swap Two Numbers](05_swap_two_numbers/README.md) | [link](https://www.geeksforgeeks.org/problems/swap-the-numbers/1) | [Technophyle-0926](05_swap_two_numbers/solutions/Technophyle-0926.dart) 0.00 ms |
 | 6 | [Closest Number](06_closest_number/README.md) | [link](https://www.geeksforgeeks.org/problems/closest-number5728/1) |  |
 | 7 | [Dice Problem](07_dice_problem/README.md) | [link](https://www.geeksforgeeks.org/problems/the-dice-problem2316/1) |  |
 <!-- progress:end -->
