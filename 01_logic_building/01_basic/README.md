@@ -3,7 +3,7 @@
 <!-- progress:start -->
 | # | Problem | GfG | Solved by |
 |---|---|---|---|
-| 1 | [Check Even or Odd](01_check_even_or_odd/README.md) | [link](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | [Technophyle-0926](01_check_even_or_odd/solutions/Technophyle-0926.dart) 0.00 ms |
+| 1 | [Check Even or Odd](01_check_even_or_odd/README.md) | [link](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | [Cosmic-Dev01](01_check_even_or_odd/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](01_check_even_or_odd/solutions/Technophyle-0926.dart) 0.00 ms |
 | 2 | [Multiplication Table](02_multiplication_table/README.md) | [link](https://www.geeksforgeeks.org/problems/multiplication-table/1) | [Technophyle-0926](02_multiplication_table/solutions/Technophyle-0926.dart) 0.01 ms |
 | 3 | [Sum of Naturals](03_sum_of_naturals/README.md) | [link](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | [Technophyle-0926](03_sum_of_naturals/solutions/Technophyle-0926.dart) 0.00 ms |
 | 4 | [Sum of Squares](04_sum_of_squares/README.md) | [link](https://www.geeksforgeeks.org/problems/sum-of-squares-of-first-n-natural-numbers/1) | [Technophyle-0926](04_sum_of_squares/solutions/Technophyle-0926.dart) 0.00 ms |
