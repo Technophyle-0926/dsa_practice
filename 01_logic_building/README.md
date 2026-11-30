@@ -20,7 +20,7 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Basic | 4 | [Sum of Squares](01_basic/04_sum_of_squares/README.md) | [link](https://www.geeksforgeeks.org/problems/sum-of-squares-of-first-n-natural-numbers/1) | [Technophyle-0926](01_basic/04_sum_of_squares/solutions/Technophyle-0926.dart) 0.00 ms |
 | Basic | 5 | [Swap Two Numbers](01_basic/05_swap_two_numbers/README.md) | [link](https://www.geeksforgeeks.org/problems/swap-the-numbers/1) | [Technophyle-0926](01_basic/05_swap_two_numbers/solutions/Technophyle-0926.dart) 0.00 ms |
 | Basic | 6 | [Closest Number](01_basic/06_closest_number/README.md) | [link](https://www.geeksforgeeks.org/problems/closest-number5728/1) | [Technophyle-0926](01_basic/06_closest_number/solutions/Technophyle-0926.dart) 0.00 ms |
-| Basic | 7 | [Dice Problem](01_basic/07_dice_problem/README.md) | [link](https://www.geeksforgeeks.org/problems/the-dice-problem2316/1) |  |
+| Basic | 7 | [Dice Problem](01_basic/07_dice_problem/README.md) | [link](https://www.geeksforgeeks.org/problems/the-dice-problem2316/1) | [Technophyle-0926](01_basic/07_dice_problem/solutions/Technophyle-0926.dart) 0.00 ms |
 | Easy | 1 | [Sum of Digits](02_easy/01_sum_of_digits/README.md) | [link](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) |  |
 | Easy | 2 | [Reverse Digits](02_easy/02_reverse_digits/README.md) | [link](https://www.geeksforgeeks.org/problems/reverse-digit0316/1) |  |
 | Easy | 3 | [Prime Testing](02_easy/03_prime_testing/README.md) | [link](https://www.geeksforgeeks.org/problems/prime-number2314/1) |  |
