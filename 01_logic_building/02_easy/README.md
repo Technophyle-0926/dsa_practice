@@ -3,7 +3,7 @@
 <!-- progress:start -->
 | # | Problem | GfG | Solved by |
 |---|---|---|---|
-| 1 | [Sum of Digits](01_sum_of_digits/README.md) | [link](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) |  |
+| 1 | [Sum of Digits](01_sum_of_digits/README.md) | [link](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | [Technophyle-0926](01_sum_of_digits/solutions/Technophyle-0926.dart) 0.00 ms |
 | 2 | [Reverse Digits](02_reverse_digits/README.md) | [link](https://www.geeksforgeeks.org/problems/reverse-digit0316/1) |  |
 | 3 | [Prime Testing](03_prime_testing/README.md) | [link](https://www.geeksforgeeks.org/problems/prime-number2314/1) |  |
 | 4 | [Check Power](04_check_power/README.md) | [link](https://www.geeksforgeeks.org/problems/check-if-a-number-is-power-of-another-number5442/1) |  |

@@ -7,5 +7,6 @@
   {"at":"2026-11-29T19:49:56Z","problem":"01_logic_building/01_basic/04_sum_of_squares","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-11-30T05:37:30Z","problem":"01_logic_building/01_basic/05_swap_two_numbers","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-11-30T09:37:17Z","problem":"01_logic_building/01_basic/06_closest_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-11-30T09:53:02Z","problem":"01_logic_building/01_basic/07_dice_problem","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-11-30T09:53:02Z","problem":"01_logic_building/01_basic/07_dice_problem","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-11-30T10:04:21Z","problem":"01_logic_building/02_easy/01_sum_of_digits","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]
