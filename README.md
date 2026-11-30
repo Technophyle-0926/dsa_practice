@@ -6,7 +6,9 @@ Practising the [GeeksforGeeks DSA Tutorial](https://www.geeksforgeeks.org/dsa/ds
 **[Leaderboard](LEADERBOARD.md)**
 
 <!-- weekly:start -->
-🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week)
+🗓️ **Problem of the week (2026-W49):** [Searching Hard 6. K’th Smallest/Largest in Unsorted](11_searching/04_hard/06_kth_smallest_largest_in_unsorted/README.md): `./dsa start searching hard 6`
+
+🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week) · 📰 Weekly summary: [2026-W48](weekly/2026-W48.md) ([all](weekly/))
 <!-- weekly:end -->
 
 ## Quick start
