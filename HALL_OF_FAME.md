@@ -16,7 +16,7 @@ The record holder of a problem has its fastest passing solution. A record change
 
 | Contributor | Records held |
 |---|---|
-| [Technophyle-0926](progress/Technophyle-0926.md) | 6 |
+| [Technophyle-0926](progress/Technophyle-0926.md) | 7 |
 
 ### Logic Building
 
@@ -27,6 +27,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Basic 3. Sum of Naturals](01_logic_building/01_basic/03_sum_of_naturals/README.md) | Technophyle-0926 | 0.00 ms | 2026-11-28 |
 | [Basic 4. Sum of Squares](01_logic_building/01_basic/04_sum_of_squares/README.md) | Technophyle-0926 | 0.00 ms | 2026-11-30 |
 | [Basic 5. Swap Two Numbers](01_logic_building/01_basic/05_swap_two_numbers/README.md) | Technophyle-0926 | 0.00 ms | 2026-11-30 |
+| [Basic 6. Closest Number](01_logic_building/01_basic/06_closest_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-11-30 |
 
 ### Array
 
