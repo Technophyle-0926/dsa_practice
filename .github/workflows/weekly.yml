@@ -1,12 +1,16 @@
-# Every Monday 09:00 IST (03:30 UTC): picks this week's problem of the week, writes the summary of the
+# Every Monday 09:07 IST (03:37 UTC, backup 12:13 IST): picks this week's problem of the week, writes the summary of the
 # week that just ended (weekly/<YYYY>-W<ww>.md), regenerates the progress pages, pushes with the deploy
 # key. (No automatic GitHub issue: kept off to keep the bot quiet.)
 # Safe to run again from the Actions tab: the pick and an existing summary are kept.
 name: Weekly
 
 on:
+  # GitHub runs schedules "best effort": at busy times (e.g. on the hour) runs are delayed or dropped.
+  # So: an off-peak minute, plus a backup a few hours later. A second run in the same week changes nothing
+  # (the pick and the summary are kept), so the backup only matters when the first run was dropped.
   schedule:
-    - cron: '30 3 * * 1'
+    - cron: '37 3 * * 1'   # Monday 09:07 IST
+    - cron: '43 6 * * 1'   # Monday 12:13 IST (backup)
   workflow_dispatch:
 
 # No concurrency group on purpose (same as the other bot workflows): runs that race for main retry the push.

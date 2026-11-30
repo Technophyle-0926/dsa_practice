@@ -29,7 +29,7 @@ main updated: solutions + results.json + history + records + PROGRESS.md + LEADE
 *Retest* runs the same test → merge split when tests or the harness change on `main`, or when you start it
 from the Actions tab (optionally for some problem folders only).
 
-*Weekly* runs every Monday at 09:00 IST (and from the Actions tab): see [Weekly](#weekly-workflow) below.
+*Weekly* runs every Monday at 09:07 IST (backup run 12:13 IST) (and from the Actions tab): see [Weekly](#weekly-workflow) below.
 
 Manual runs (Actions → *Run workflow*) of *Retest*, *Weekly*, *Pages* and *Update progress* only do
 something when started by the repository owner; for anyone else the job is skipped. Scheduled and
@@ -126,7 +126,7 @@ is stored. Day boundaries are IST (UTC+5:30, hard-coded).
 
 ### Weekly workflow
 
-`weekly.yml` (Monday 03:30 UTC = 09:00 IST, or Actions → *Weekly* → Run workflow), environment
+`weekly.yml` (Monday 03:37 UTC = 09:07 IST, backup 12:13 IST, or Actions → *Weekly* → Run workflow), environment
 `main-writer`, same retry/push pattern as the other bot workflows:
 
 1. `tool/ci/weekly.dart` picks this week's **problem of the week** (reproducible: seeded by the ISO week;
