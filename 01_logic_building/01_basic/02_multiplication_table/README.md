@@ -74,5 +74,6 @@ Test it on your computer first: `./dsa test logic_building basic 2`
 
 | # | Contributor | Result | Time | Extra memory | Points |
 |---|---|---|---|---|---|
-| 1 | Technophyle-0926 | ✅ 38/38 | 0.01 ms | 0.0 MB | 100.0 |
+| 1 | Cosmic-Dev01 | ✅ 38/38 | 0.00 ms | 0.0 MB | 100.0 |
+| 2 | Technophyle-0926 | ✅ 38/38 | 0.00 ms | 0.0 MB | 100.0 |
 <!-- results:end -->

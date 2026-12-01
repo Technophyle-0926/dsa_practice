@@ -24,7 +24,7 @@ Your fastest passing time per problem, from your submission history. Points alwa
 | Problem | Best time | Date | Current time | |
 |---|---|---|---|---|
 | [Logic Building Basic 1. Check Even or Odd](../01_logic_building/01_basic/01_check_even_or_odd/README.md) | 0.00 ms | 2026-11-24 | 0.00 ms |  |
-| [Logic Building Basic 2. Multiplication Table](../01_logic_building/01_basic/02_multiplication_table/README.md) | 0.01 ms | 2026-11-24 | 0.01 ms |  |
+| [Logic Building Basic 2. Multiplication Table](../01_logic_building/01_basic/02_multiplication_table/README.md) | 0.01 ms | 2026-11-24 | 0.00 ms |  |
 | [Logic Building Basic 3. Sum of Naturals](../01_logic_building/01_basic/03_sum_of_naturals/README.md) | 0.00 ms | 2026-11-28 | 0.00 ms |  |
 | [Logic Building Basic 4. Sum of Squares](../01_logic_building/01_basic/04_sum_of_squares/README.md) | 0.00 ms | 2026-11-30 | 0.00 ms |  |
 | [Logic Building Basic 5. Swap Two Numbers](../01_logic_building/01_basic/05_swap_two_numbers/README.md) | 0.00 ms | 2026-11-30 | 0.00 ms |  |
@@ -153,7 +153,7 @@ Your fastest passing time per problem, from your submission history. Points alwa
 ### Logic Building
 
 - [Basic 1. Check Even or Odd](../01_logic_building/01_basic/01_check_even_or_odd/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
-- [Basic 2. Multiplication Table](../01_logic_building/01_basic/02_multiplication_table/solutions/Technophyle-0926.dart) · 0.01 ms · 100.0 pts
+- [Basic 2. Multiplication Table](../01_logic_building/01_basic/02_multiplication_table/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
 - [Basic 3. Sum of Naturals](../01_logic_building/01_basic/03_sum_of_naturals/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
 - [Basic 4. Sum of Squares](../01_logic_building/01_basic/04_sum_of_squares/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
 - [Basic 5. Swap Two Numbers](../01_logic_building/01_basic/05_swap_two_numbers/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
