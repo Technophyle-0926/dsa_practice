@@ -11,5 +11,6 @@
   {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/02_easy/03_prime_testing","status":"pass","timeUs":3271,"memoryMb":0.0,"points":66.98,"kind":"submit"},
   {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/02_easy/04_check_power","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-02T07:25:42Z","problem":"01_logic_building/02_easy/05_overlapping_rectangles","status":"fail","timeUs":null,"memoryMb":null,"points":0.0,"kind":"submit"},
-  {"at":"2026-12-02T07:41:08Z","problem":"01_logic_building/02_easy/06_factorial","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-02T07:41:08Z","problem":"01_logic_building/02_easy/06_factorial","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-02T09:01:31Z","problem":"01_logic_building/02_easy/05_overlapping_rectangles","status":"fail","timeUs":null,"memoryMb":null,"points":0.0,"kind":"submit"}
 ]
