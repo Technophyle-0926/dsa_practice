@@ -12,5 +12,6 @@
   {"at":"2026-11-30T10:08:52Z","problem":"01_logic_building/02_easy/02_reverse_digits","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-11-30T10:57:37Z","problem":"01_logic_building/02_easy/03_prime_testing","status":"pass","timeUs":2197,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-02T07:28:15Z","problem":"01_logic_building/02_easy/04_check_power","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-02T11:11:57Z","problem":"01_logic_building/02_easy/05_overlapping_rectangles","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-02T11:11:57Z","problem":"01_logic_building/02_easy/05_overlapping_rectangles","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-02T11:24:30Z","problem":"01_logic_building/02_easy/06_factorial","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]
