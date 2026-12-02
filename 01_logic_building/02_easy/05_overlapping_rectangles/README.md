@@ -59,5 +59,5 @@ Test it on your computer first: `./dsa test logic_building easy 5`
 
 | # | Contributor | Result | Time | Extra memory | Points |
 |---|---|---|---|---|---|
-| – | Cosmic-Dev01 | ❌ wrong answer | – | – | 0.0 |
+| 1 | Cosmic-Dev01 | ✅ 45/45 | 0.00 ms | 0.0 MB | 100.0 |
 <!-- results:end -->
