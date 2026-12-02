@@ -13,7 +13,7 @@ submits it, so they are compared on the same machine. 388 problems have tests so
 | Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |
 |---|---|---|---|---|---|---|
 | 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 1100.0 | 11 | 0 | 0 | 4 |
-| 2 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 1029.2 | 11 | 0 | 🔥 3 | 3 |
+| 2 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 1029.2 | 11 | 1 | 🔥 3 | 3 |
 
 Streak: days in a row (IST) with at least one new solve. Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor's page.
 
