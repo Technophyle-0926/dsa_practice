@@ -8,7 +8,7 @@ Speed ranking: [LEADERBOARD.md](LEADERBOARD.md).
 
 | Rank | Contributor | Solved | % of 1048 |
 |---|---|---|---|
-| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 17 | 1.6% |
+| 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 18 | 1.7% |
 | 2 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 13 | 1.2% |
 
 ## By category
@@ -25,7 +25,7 @@ Speed ranking: [LEADERBOARD.md](LEADERBOARD.md).
 | [Queue](08_queue/README.md) | 21 | 0 | 0 |
 | [Tree](09_tree/README.md) | 68 | 0 | 0 |
 | [Graph](10_graph/README.md) | 85 | 0 | 0 |
-| [Searching](11_searching/README.md) | 46 | 0 | 0 |
+| [Searching](11_searching/README.md) | 46 | 1 | 0 |
 | [Sorting](12_sorting/README.md) | 53 | 0 | 0 |
 | [Recursion](13_recursion/README.md) | 77 | 0 | 0 |
 | [Greedy](14_greedy/README.md) | 77 | 0 | 0 |

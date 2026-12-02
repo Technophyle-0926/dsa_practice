@@ -16,7 +16,7 @@ The record holder of a problem has its fastest passing solution. A record change
 
 | Contributor | Records held |
 |---|---|
-| [Technophyle-0926](progress/Technophyle-0926.md) | 14 |
+| [Technophyle-0926](progress/Technophyle-0926.md) | 15 |
 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 3 |
 
 ### Logic Building
@@ -45,3 +45,9 @@ The record holder of a problem has its fastest passing solution. A record change
 | Problem | Holder | Time | Since |
 |---|---|---|---|
 | [Basic 1. Print Alternates](03_array/01_basic/01_print_alternates/README.md) | Technophyle-0926 | 40.6 ms | 2026-11-25 |
+
+### Searching
+
+| Problem | Holder | Time | Since |
+|---|---|---|---|
+| [Hard 6. K’th Smallest/Largest in Unsorted](11_searching/04_hard/06_kth_smallest_largest_in_unsorted/README.md) | Technophyle-0926 | 13.1 ms | 2026-12-02 |
