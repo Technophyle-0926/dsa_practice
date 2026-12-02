@@ -58,5 +58,7 @@ See the [solutions/](solutions/) folder for everyone's solutions.
 
 Test it on your computer first: `./dsa test logic_building easy 17`
 
-_No solutions yet._
+| # | Contributor | Result | Time | Extra memory | Points |
+|---|---|---|---|---|---|
+| 1 | Technophyle-0926 | ✅ 53/53 | 0.00 ms | 0.0 MB | 100.0 |
 <!-- results:end -->

@@ -19,6 +19,6 @@
 | 14 | [Decimal to Binary](14_decimal_to_binary/README.md) | [link](https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1) |  |
 | 15 | [N-th term of 1, 3, 6, 10, 15, 21…](15_n_th_term_of_1_3_6_10_15_21/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-nth-term-series-136101521/) |  |
 | 16 | [Armstrong Number](16_armstrong_number/README.md) | [link](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) |  |
-| 17 | [Palindrome Number](17_palindrome_number/README.md) | [link](https://www.geeksforgeeks.org/problems/palindrome0746/1) |  |
+| 17 | [Palindrome Number](17_palindrome_number/README.md) | [link](https://www.geeksforgeeks.org/problems/palindrome0746/1) | [Technophyle-0926](17_palindrome_number/solutions/Technophyle-0926.dart) 0.00 ms |
 | 18 | [Digit Root](18_digit_root/README.md) | [link](https://www.geeksforgeeks.org/problems/digital-root/1) |  |
 <!-- progress:end -->
