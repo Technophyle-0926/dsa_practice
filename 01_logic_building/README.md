@@ -36,7 +36,7 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Easy | 13 | [Nth Fibonacci](02_easy/13_nth_fibonacci/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-fibonacci-number1335/1) |  |
 | Easy | 14 | [Decimal to Binary](02_easy/14_decimal_to_binary/README.md) | [link](https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1) |  |
 | Easy | 15 | [N-th term of 1, 3, 6, 10, 15, 21…](02_easy/15_n_th_term_of_1_3_6_10_15_21/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-nth-term-series-136101521/) |  |
-| Easy | 16 | [Armstrong Number](02_easy/16_armstrong_number/README.md) | [link](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) |  |
+| Easy | 16 | [Armstrong Number](02_easy/16_armstrong_number/README.md) | [link](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) | [Technophyle-0926](02_easy/16_armstrong_number/solutions/Technophyle-0926.dart) 0.00 ms |
 | Easy | 17 | [Palindrome Number](02_easy/17_palindrome_number/README.md) | [link](https://www.geeksforgeeks.org/problems/palindrome0746/1) | [Technophyle-0926](02_easy/17_palindrome_number/solutions/Technophyle-0926.dart) 0.00 ms |
 | Easy | 18 | [Digit Root](02_easy/18_digit_root/README.md) | [link](https://www.geeksforgeeks.org/problems/digital-root/1) |  |
 | Medium | 1 | [Square Root](03_medium/01_square_root/README.md) | [link](https://www.geeksforgeeks.org/problems/square-root/1) |  |
