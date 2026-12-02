@@ -1,16 +1,12 @@
 {
   "users": {
     "Cosmic-Dev01": {
-      "status": "fail",
-      "passed": 20,
+      "status": "pass",
+      "passed": 45,
       "total": 45,
       "timeUs": 0,
       "memoryMb": 0.0,
-      "failure": {
-        "case": 0,
-        "large": false
-      },
-      "tested": "2026-12-02T09:01:06.518700Z"
+      "tested": "2026-12-02T09:04:52.296368Z"
     }
   }
 }

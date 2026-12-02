@@ -17,7 +17,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | Contributor | Records held |
 |---|---|
 | [Technophyle-0926](progress/Technophyle-0926.md) | 11 |
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 2 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 3 |
 
 ### Logic Building
 
@@ -34,6 +34,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 2. Reverse Digits](01_logic_building/02_easy/02_reverse_digits/README.md) | Technophyle-0926 | 0.00 ms | 2026-11-30 |
 | [Easy 3. Prime Testing](01_logic_building/02_easy/03_prime_testing/README.md) | Technophyle-0926 | 2.19 ms | 2026-11-30 |
 | [Easy 4. Check Power](01_logic_building/02_easy/04_check_power/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
+| [Easy 5. Overlapping Rectangles](01_logic_building/02_easy/05_overlapping_rectangles/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
 | [Easy 6. Factorial](01_logic_building/02_easy/06_factorial/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
 
 ### Array

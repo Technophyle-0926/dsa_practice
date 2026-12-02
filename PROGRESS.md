@@ -8,14 +8,14 @@ Speed ranking: [LEADERBOARD.md](LEADERBOARD.md).
 
 | Rank | Contributor | Solved | % of 1048 |
 |---|---|---|---|
-| 1 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 12 | 1.1% |
+| 1 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 13 | 1.2% |
 | 2 | [Technophyle-0926](progress/Technophyle-0926.md) | 12 | 1.1% |
 
 ## By category
 
 | Category | Total | Cosmic-Dev01 | Technophyle-0926 |
 |---|---|---|---|
-| [Logic Building](01_logic_building/README.md) | 50 | 12 | 11 |
+| [Logic Building](01_logic_building/README.md) | 50 | 13 | 11 |
 | [Analysis of Algorithms](02_analysis_of_algorithms/README.md) | 13 | 0 | 0 |
 | [Array](03_array/README.md) | 52 | 0 | 1 |
 | [String](04_string/README.md) | 53 | 0 | 0 |
