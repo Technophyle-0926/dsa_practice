@@ -46,8 +46,13 @@
   },
   "01_logic_building/02_easy/03_prime_testing": {
     "user": "Technophyle-0926",
-    "timeUs": 2197,
+    "timeUs": 2191,
     "at": "2026-11-30T10:57:37Z"
+  },
+  "01_logic_building/02_easy/04_check_power": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 0,
+    "at": "2026-12-02T06:16:47Z"
   },
   "03_array/01_basic/01_print_alternates": {
     "user": "Technophyle-0926",

@@ -32,7 +32,7 @@ Your fastest passing time per problem, from your submission history. Points alwa
 | [Logic Building Basic 7. Dice Problem](../01_logic_building/01_basic/07_dice_problem/README.md) | 0.00 ms | 2026-11-30 | 0.00 ms |  |
 | [Logic Building Easy 1. Sum of Digits](../01_logic_building/02_easy/01_sum_of_digits/README.md) | 0.00 ms | 2026-11-30 | 0.00 ms |  |
 | [Logic Building Easy 2. Reverse Digits](../01_logic_building/02_easy/02_reverse_digits/README.md) | 0.00 ms | 2026-11-30 | 0.00 ms |  |
-| [Logic Building Easy 3. Prime Testing](../01_logic_building/02_easy/03_prime_testing/README.md) | 2.20 ms | 2026-11-30 | 2.20 ms |  |
+| [Logic Building Easy 3. Prime Testing](../01_logic_building/02_easy/03_prime_testing/README.md) | 2.20 ms | 2026-11-30 | 2.19 ms |  |
 | [Array Basic 1. Print Alternates](../03_array/01_basic/01_print_alternates/README.md) | 40.6 ms | 2026-11-25 | 40.6 ms |  |
 
 | Category | Level | Solved |
@@ -161,7 +161,7 @@ Your fastest passing time per problem, from your submission history. Points alwa
 - [Basic 7. Dice Problem](../01_logic_building/01_basic/07_dice_problem/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
 - [Easy 1. Sum of Digits](../01_logic_building/02_easy/01_sum_of_digits/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
 - [Easy 2. Reverse Digits](../01_logic_building/02_easy/02_reverse_digits/solutions/Technophyle-0926.dart) · 0.00 ms · 100.0 pts
-- [Easy 3. Prime Testing](../01_logic_building/02_easy/03_prime_testing/solutions/Technophyle-0926.dart) · 2.20 ms · 100.0 pts
+- [Easy 3. Prime Testing](../01_logic_building/02_easy/03_prime_testing/solutions/Technophyle-0926.dart) · 2.19 ms · 100.0 pts
 
 ### Array
 

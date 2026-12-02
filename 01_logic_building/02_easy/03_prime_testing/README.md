@@ -63,5 +63,6 @@ Test it on your computer first: `./dsa test logic_building easy 3`
 
 | # | Contributor | Result | Time | Extra memory | Points |
 |---|---|---|---|---|---|
-| 1 | Technophyle-0926 | ✅ 60/60 | 2.20 ms | 0.0 MB | 100.0 |
+| 1 | Technophyle-0926 | ✅ 60/60 | 2.19 ms | 0.0 MB | 100.0 |
+| 2 | Cosmic-Dev01 | ✅ 60/60 | 3.27 ms | 0.0 MB | 67.0 |
 <!-- results:end -->

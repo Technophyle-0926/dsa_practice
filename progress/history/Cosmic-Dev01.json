@@ -4,5 +4,10 @@
   {"at":"2026-12-01T06:19:17Z","problem":"01_logic_building/01_basic/03_sum_of_naturals","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-01T06:19:17Z","problem":"01_logic_building/01_basic/04_sum_of_squares","status":"pass","timeUs":1606,"memoryMb":0.0,"points":62.27,"kind":"submit"},
   {"at":"2026-12-01T06:19:17Z","problem":"01_logic_building/01_basic/05_swap_two_numbers","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-02T06:14:40Z","problem":"01_logic_building/01_basic/06_closest_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-02T06:14:40Z","problem":"01_logic_building/01_basic/06_closest_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/01_basic/07_dice_problem","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/02_easy/01_sum_of_digits","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/02_easy/02_reverse_digits","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/02_easy/03_prime_testing","status":"pass","timeUs":3271,"memoryMb":0.0,"points":66.98,"kind":"submit"},
+  {"at":"2026-12-02T06:16:47Z","problem":"01_logic_building/02_easy/04_check_power","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]

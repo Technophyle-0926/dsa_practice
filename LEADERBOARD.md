@@ -13,7 +13,7 @@ submits it, so they are compared on the same machine. 388 problems have tests so
 | Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |
 |---|---|---|---|---|---|---|
 | 1 | [Technophyle-0926](progress/Technophyle-0926.md) | 1100.0 | 11 | 0 | 0 | 4 |
-| 2 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 562.3 | 6 | 0 | 🔥 3 | 1 |
+| 2 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 1029.2 | 11 | 0 | 🔥 3 | 3 |
 
 Streak: days in a row (IST) with at least one new solve. Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor's page.
 
@@ -21,7 +21,7 @@ Streak: days in a row (IST) with at least one new solve. Badges and records: [HA
 
 | Category | Tested problems | Technophyle-0926 | Cosmic-Dev01 |
 |---|---|---|---|
-| [Logic Building](01_logic_building/README.md) | 50 | 1000.0 | 562.3 |
+| [Logic Building](01_logic_building/README.md) | 50 | 1000.0 | 1029.2 |
 | [Array](03_array/README.md) | 50 | 100.0 | 0.0 |
 | [String](04_string/README.md) | 52 | 0.0 | 0.0 |
 | [Hashing](05_hashing/README.md) | 50 | 0.0 | 0.0 |
@@ -38,4 +38,4 @@ Every pair of contributors on the tested problems both pass: who is faster (time
 
 | Contributors | Shared problems | Wins | Losses | Ties |
 |---|---|---|---|---|
-| Cosmic-Dev01 vs Technophyle-0926 | 6 | 0 | 1 | 5 |
+| Cosmic-Dev01 vs Technophyle-0926 | 10 | 0 | 2 | 8 |
