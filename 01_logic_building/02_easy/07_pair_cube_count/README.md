@@ -54,5 +54,6 @@ Test it on your computer first: `./dsa test logic_building easy 7`
 
 | # | Contributor | Result | Time | Extra memory | Points |
 |---|---|---|---|---|---|
-| 1 | Technophyle-0926 | ✅ 42/42 | 1.90 ms | 0.0 MB | 100.0 |
+| 1 | Technophyle-0926 | ✅ 42/42 | 1.57 ms | 0.0 MB | 100.0 |
+| – | Cosmic-Dev01 | ❌ too slow | – | – | 0.0 |
 <!-- results:end -->
