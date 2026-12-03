@@ -16,7 +16,7 @@ The record holder of a problem has its fastest passing solution. A record change
 
 | Contributor | Records held |
 |---|---|
-| [Technophyle-0926](progress/Technophyle-0926.md) | 11 |
+| [Technophyle-0926](progress/Technophyle-0926.md) | 15 |
 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 3 |
 
 ### Logic Building
@@ -36,9 +36,18 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 4. Check Power](01_logic_building/02_easy/04_check_power/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
 | [Easy 5. Overlapping Rectangles](01_logic_building/02_easy/05_overlapping_rectangles/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
 | [Easy 6. Factorial](01_logic_building/02_easy/06_factorial/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
+| [Easy 7. Pair Cube Count](01_logic_building/02_easy/07_pair_cube_count/README.md) | Technophyle-0926 | 1.90 ms | 2026-12-02 |
+| [Easy 16. Armstrong Number](01_logic_building/02_easy/16_armstrong_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
+| [Easy 17. Palindrome Number](01_logic_building/02_easy/17_palindrome_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 
 ### Array
 
 | Problem | Holder | Time | Since |
 |---|---|---|---|
 | [Basic 1. Print Alternates](03_array/01_basic/01_print_alternates/README.md) | Technophyle-0926 | 40.6 ms | 2026-11-25 |
+
+### Searching
+
+| Problem | Holder | Time | Since |
+|---|---|---|---|
+| [Hard 6. K’th Smallest/Largest in Unsorted](11_searching/04_hard/06_kth_smallest_largest_in_unsorted/README.md) | Technophyle-0926 | 13.1 ms | 2026-12-02 |

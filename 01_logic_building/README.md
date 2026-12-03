@@ -25,9 +25,9 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Easy | 2 | [Reverse Digits](02_easy/02_reverse_digits/README.md) | [link](https://www.geeksforgeeks.org/problems/reverse-digit0316/1) | [Cosmic-Dev01](02_easy/02_reverse_digits/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](02_easy/02_reverse_digits/solutions/Technophyle-0926.dart) 0.00 ms |
 | Easy | 3 | [Prime Testing](02_easy/03_prime_testing/README.md) | [link](https://www.geeksforgeeks.org/problems/prime-number2314/1) | [Technophyle-0926](02_easy/03_prime_testing/solutions/Technophyle-0926.dart) 2.19 ms, [Cosmic-Dev01](02_easy/03_prime_testing/solutions/Cosmic-Dev01.dart) 3.27 ms |
 | Easy | 4 | [Check Power](02_easy/04_check_power/README.md) | [link](https://www.geeksforgeeks.org/problems/check-if-a-number-is-power-of-another-number5442/1) | [Cosmic-Dev01](02_easy/04_check_power/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](02_easy/04_check_power/solutions/Technophyle-0926.dart) 0.00 ms |
-| Easy | 5 | [Overlapping Rectangles](02_easy/05_overlapping_rectangles/README.md) | [link](https://www.geeksforgeeks.org/problems/overlapping-rectangles1924/1) | [Cosmic-Dev01](02_easy/05_overlapping_rectangles/solutions/Cosmic-Dev01.dart) 0.00 ms |
-| Easy | 6 | [Factorial](02_easy/06_factorial/README.md) | [link](https://www.geeksforgeeks.org/problems/factorial5739/1) | [Cosmic-Dev01](02_easy/06_factorial/solutions/Cosmic-Dev01.dart) 0.00 ms |
-| Easy | 7 | [Pair Cube Count](02_easy/07_pair_cube_count/README.md) | [link](https://www.geeksforgeeks.org/problems/pair-cube-count4132/1) |  |
+| Easy | 5 | [Overlapping Rectangles](02_easy/05_overlapping_rectangles/README.md) | [link](https://www.geeksforgeeks.org/problems/overlapping-rectangles1924/1) | [Cosmic-Dev01](02_easy/05_overlapping_rectangles/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](02_easy/05_overlapping_rectangles/solutions/Technophyle-0926.dart) 0.00 ms |
+| Easy | 6 | [Factorial](02_easy/06_factorial/README.md) | [link](https://www.geeksforgeeks.org/problems/factorial5739/1) | [Cosmic-Dev01](02_easy/06_factorial/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](02_easy/06_factorial/solutions/Technophyle-0926.dart) 0.00 ms |
+| Easy | 7 | [Pair Cube Count](02_easy/07_pair_cube_count/README.md) | [link](https://www.geeksforgeeks.org/problems/pair-cube-count4132/1) | [Technophyle-0926](02_easy/07_pair_cube_count/solutions/Technophyle-0926.dart) 1.90 ms |
 | Easy | 8 | [GCD or HCF](02_easy/08_gcd_or_hcf/README.md) | [link](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) |  |
 | Easy | 9 | [LCM](02_easy/09_lcm/README.md) | [link](https://www.geeksforgeeks.org/problems/lcm-of-two-numbers/1) |  |
 | Easy | 10 | [Perfect Number](02_easy/10_perfect_number/README.md) | [link](https://www.geeksforgeeks.org/problems/perfect-numbers3207/1) |  |
@@ -36,8 +36,8 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Easy | 13 | [Nth Fibonacci](02_easy/13_nth_fibonacci/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-fibonacci-number1335/1) |  |
 | Easy | 14 | [Decimal to Binary](02_easy/14_decimal_to_binary/README.md) | [link](https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1) |  |
 | Easy | 15 | [N-th term of 1, 3, 6, 10, 15, 21…](02_easy/15_n_th_term_of_1_3_6_10_15_21/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-nth-term-series-136101521/) |  |
-| Easy | 16 | [Armstrong Number](02_easy/16_armstrong_number/README.md) | [link](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) |  |
-| Easy | 17 | [Palindrome Number](02_easy/17_palindrome_number/README.md) | [link](https://www.geeksforgeeks.org/problems/palindrome0746/1) |  |
+| Easy | 16 | [Armstrong Number](02_easy/16_armstrong_number/README.md) | [link](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) | [Technophyle-0926](02_easy/16_armstrong_number/solutions/Technophyle-0926.dart) 0.00 ms |
+| Easy | 17 | [Palindrome Number](02_easy/17_palindrome_number/README.md) | [link](https://www.geeksforgeeks.org/problems/palindrome0746/1) | [Technophyle-0926](02_easy/17_palindrome_number/solutions/Technophyle-0926.dart) 0.00 ms |
 | Easy | 18 | [Digit Root](02_easy/18_digit_root/README.md) | [link](https://www.geeksforgeeks.org/problems/digital-root/1) |  |
 | Medium | 1 | [Square Root](03_medium/01_square_root/README.md) | [link](https://www.geeksforgeeks.org/problems/square-root/1) |  |
 | Medium | 2 | [3 Divisors](03_medium/02_3_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/3-divisors3942/1) |  |
