@@ -36,7 +36,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 4. Check Power](01_logic_building/02_easy/04_check_power/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
 | [Easy 5. Overlapping Rectangles](01_logic_building/02_easy/05_overlapping_rectangles/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
 | [Easy 6. Factorial](01_logic_building/02_easy/06_factorial/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-02 |
-| [Easy 7. Pair Cube Count](01_logic_building/02_easy/07_pair_cube_count/README.md) | Technophyle-0926 | 1.57 ms | 2026-12-02 |
+| [Easy 7. Pair Cube Count](01_logic_building/02_easy/07_pair_cube_count/README.md) | Technophyle-0926 | 2.48 ms | 2026-12-02 |
 | [Easy 16. Armstrong Number](01_logic_building/02_easy/16_armstrong_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 | [Easy 17. Palindrome Number](01_logic_building/02_easy/17_palindrome_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 
