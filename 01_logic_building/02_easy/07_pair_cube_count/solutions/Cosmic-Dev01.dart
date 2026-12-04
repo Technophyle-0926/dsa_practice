@@ -23,7 +23,7 @@ int pairCubeCount(int n) {
     }
 
     if (j >= i && j * j * j == a) {
-      count++;
+      count += (i == j) ? 1 : 2;
     }
   }
 

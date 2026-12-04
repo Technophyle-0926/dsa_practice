@@ -1,24 +1,20 @@
 {
   "users": {
     "Cosmic-Dev01": {
-      "status": "fail",
-      "passed": 18,
+      "status": "pass",
+      "passed": 42,
       "total": 42,
-      "timeUs": 0,
+      "timeUs": 42392,
       "memoryMb": 0.0,
-      "failure": {
-        "case": 0,
-        "large": false
-      },
-      "tested": "2026-12-04T06:48:40.447757Z"
+      "tested": "2026-12-04T07:04:28.938864Z"
     },
     "Technophyle-0926": {
       "status": "pass",
       "passed": 42,
       "total": 42,
-      "timeUs": 2479,
+      "timeUs": 2541,
       "memoryMb": 0.0,
-      "tested": "2026-12-04T06:48:40.447757Z"
+      "tested": "2026-12-04T07:04:28.938864Z"
     }
   }
 }
