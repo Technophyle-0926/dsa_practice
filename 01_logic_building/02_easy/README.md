@@ -10,7 +10,7 @@
 | 5 | [Overlapping Rectangles](05_overlapping_rectangles/README.md) | [link](https://www.geeksforgeeks.org/problems/overlapping-rectangles1924/1) | [Cosmic-Dev01](05_overlapping_rectangles/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](05_overlapping_rectangles/solutions/Technophyle-0926.dart) 0.00 ms |
 | 6 | [Factorial](06_factorial/README.md) | [link](https://www.geeksforgeeks.org/problems/factorial5739/1) | [Cosmic-Dev01](06_factorial/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](06_factorial/solutions/Technophyle-0926.dart) 0.00 ms |
 | 7 | [Pair Cube Count](07_pair_cube_count/README.md) | [link](https://www.geeksforgeeks.org/problems/pair-cube-count4132/1) | [Technophyle-0926](07_pair_cube_count/solutions/Technophyle-0926.dart) 2.54 ms, [Cosmic-Dev01](07_pair_cube_count/solutions/Cosmic-Dev01.dart) 42.4 ms |
-| 8 | [GCD or HCF](08_gcd_or_hcf/README.md) | [link](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) |  |
+| 8 | [GCD or HCF](08_gcd_or_hcf/README.md) | [link](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | [Cosmic-Dev01](08_gcd_or_hcf/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 9 | [LCM](09_lcm/README.md) | [link](https://www.geeksforgeeks.org/problems/lcm-of-two-numbers/1) |  |
 | 10 | [Perfect Number](10_perfect_number/README.md) | [link](https://www.geeksforgeeks.org/problems/perfect-numbers3207/1) |  |
 | 11 | [Add Two Fractions](11_add_two_fractions/README.md) | [link](https://www.geeksforgeeks.org/problems/add-two-fractions/1) |  |
