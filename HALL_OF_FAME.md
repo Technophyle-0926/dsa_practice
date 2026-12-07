@@ -8,6 +8,7 @@ Most points gained in a week (Monday to Sunday, IST), from the submission histor
 
 | Week | Champion | Points gained |
 |---|---|---|
+| [2026-W49](weekly/2026-W49.md) (30 Nov – 6 Dec 2026) | 🏆 Cosmic-Dev01 | +1435.2 |
 | [2026-W48](weekly/2026-W48.md) (23–29 Nov 2026) | 🏆 Technophyle-0926 | +400.0 |
 
 ## Records

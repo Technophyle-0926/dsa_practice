@@ -6,9 +6,9 @@ Practising the [GeeksforGeeks DSA Tutorial](https://www.geeksforgeeks.org/dsa/ds
 **[Leaderboard](LEADERBOARD.md)**
 
 <!-- weekly:start -->
-🗓️ **Problem of the week (2026-W49):** [Searching Hard 6. K’th Smallest/Largest in Unsorted](11_searching/04_hard/06_kth_smallest_largest_in_unsorted/README.md): `./dsa start searching hard 6` · solved this week by Technophyle-0926
+🗓️ **Problem of the week (2026-W50):** [Array Hard 5. Stock Buy and Sell - At Most K Transactions](03_array/04_hard/05_stock_buy_and_sell_at_most_k_transactions/README.md): `./dsa start array hard 5`
 
-🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week) · 📰 Weekly summary: [2026-W48](weekly/2026-W48.md) ([all](weekly/))
+🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week) · 📰 Weekly summary: [2026-W49](weekly/2026-W49.md) ([all](weekly/))
 <!-- weekly:end -->
 
 ## Quick start
