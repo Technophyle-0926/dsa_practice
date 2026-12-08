@@ -1,9 +1,12 @@
 {
   "users": {
     "Cosmic-Dev01": {
-      "status": "timeout",
-      "message": "took longer than 60s in total",
-      "tested": "2026-12-08T07:30:39.307853Z"
+      "status": "pass",
+      "passed": 45,
+      "total": 45,
+      "timeUs": 5185,
+      "memoryMb": 0.0,
+      "tested": "2026-12-08T07:40:38.373294Z"
     }
   }
 }

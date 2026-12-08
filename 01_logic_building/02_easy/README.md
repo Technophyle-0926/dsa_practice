@@ -12,7 +12,7 @@
 | 7 | [Pair Cube Count](07_pair_cube_count/README.md) | [link](https://www.geeksforgeeks.org/problems/pair-cube-count4132/1) | [Technophyle-0926](07_pair_cube_count/solutions/Technophyle-0926.dart) 2.54 ms, [Cosmic-Dev01](07_pair_cube_count/solutions/Cosmic-Dev01.dart) 42.4 ms |
 | 8 | [GCD or HCF](08_gcd_or_hcf/README.md) | [link](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | [Cosmic-Dev01](08_gcd_or_hcf/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 9 | [LCM](09_lcm/README.md) | [link](https://www.geeksforgeeks.org/problems/lcm-of-two-numbers/1) | [Cosmic-Dev01](09_lcm/solutions/Cosmic-Dev01.dart) 0.00 ms |
-| 10 | [Perfect Number](10_perfect_number/README.md) | [link](https://www.geeksforgeeks.org/problems/perfect-numbers3207/1) | [Cosmic-Dev01](10_perfect_number/solutions/Cosmic-Dev01.dart) ❌ |
+| 10 | [Perfect Number](10_perfect_number/README.md) | [link](https://www.geeksforgeeks.org/problems/perfect-numbers3207/1) | [Cosmic-Dev01](10_perfect_number/solutions/Cosmic-Dev01.dart) 5.18 ms |
 | 11 | [Add Two Fractions](11_add_two_fractions/README.md) | [link](https://www.geeksforgeeks.org/problems/add-two-fractions/1) |  |
 | 12 | [Day of the Week](12_day_of_the_week/README.md) | [link](https://www.geeksforgeeks.org/problems/day-of-the-week1637/1) |  |
 | 13 | [Nth Fibonacci](13_nth_fibonacci/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-fibonacci-number1335/1) |  |

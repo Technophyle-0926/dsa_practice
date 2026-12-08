@@ -18,7 +18,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | Contributor | Records held |
 |---|---|
 | [Technophyle-0926](progress/Technophyle-0926.md) | 15 |
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 5 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 6 |
 
 ### Logic Building
 
@@ -40,6 +40,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 7. Pair Cube Count](01_logic_building/02_easy/07_pair_cube_count/README.md) | Technophyle-0926 | 2.54 ms | 2026-12-02 |
 | [Easy 8. GCD or HCF](01_logic_building/02_easy/08_gcd_or_hcf/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-05 |
 | [Easy 9. LCM](01_logic_building/02_easy/09_lcm/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-06 |
+| [Easy 10. Perfect Number](01_logic_building/02_easy/10_perfect_number/README.md) | Cosmic-Dev01 | 5.18 ms | 2026-12-08 |
 | [Easy 16. Armstrong Number](01_logic_building/02_easy/16_armstrong_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 | [Easy 17. Palindrome Number](01_logic_building/02_easy/17_palindrome_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 

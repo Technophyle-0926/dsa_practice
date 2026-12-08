@@ -19,5 +19,6 @@
   {"at":"2026-12-04T07:04:54Z","problem":"01_logic_building/02_easy/07_pair_cube_count","status":"pass","timeUs":42392,"memoryMb":0.0,"points":5.99,"kind":"submit"},
   {"at":"2026-12-05T16:26:48Z","problem":"01_logic_building/02_easy/08_gcd_or_hcf","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-06T16:25:18Z","problem":"01_logic_building/02_easy/09_lcm","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-08T07:31:00Z","problem":"01_logic_building/02_easy/10_perfect_number","status":"timeout","timeUs":null,"memoryMb":null,"points":0.0,"kind":"submit"}
+  {"at":"2026-12-08T07:31:00Z","problem":"01_logic_building/02_easy/10_perfect_number","status":"timeout","timeUs":null,"memoryMb":null,"points":0.0,"kind":"submit"},
+  {"at":"2026-12-08T07:41:05Z","problem":"01_logic_building/02_easy/10_perfect_number","status":"pass","timeUs":5185,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]
