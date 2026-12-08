@@ -73,9 +73,14 @@ Linked list / tree problems use the helpers in `lib/ds.dart`
 3. moves you to your personal branch `<you>/solutions` (created the first time),
 4. commits, merges in the latest `main` (everyone else's work), and pushes.
 
+Commits are always made as **you on GitHub** (`<you>` with GitHub's private no-reply address), whatever
+the computer's own git settings say, so a borrowed laptop never credits your work to its owner, and your
+personal e-mail never appears in the repo. The computer's git settings are left untouched.
+
 Then GitHub takes over, no pull request needed:
 
-- it checks that the branch is yours, that you only changed your own solution files, and that they compile;
+- it checks that the branch is yours, that you only changed your own solution files, that every commit
+  was made as you (see above; always true with `./dsa submit`), and that they compile;
 - if everything passes, it merges your work into `main` and updates `PROGRESS.md`, `progress/<you>.md`
   and the "Solved by" columns (about a minute);
   then it deletes `<you>/solutions` on GitHub. Run `./dsa status`: once it

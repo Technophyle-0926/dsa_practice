@@ -38,6 +38,16 @@ push-triggered runs are not affected.
 `Update progress` runs when you push to `main` yourself (e.g. after changing a `problem.json`) and
 regenerates progress tables and README signature sections.
 
+### Commit identity
+
+`./dsa submit` commits as `<user> <ID+user@users.noreply.github.com>` (the id is looked up once from the
+public GitHub API and cached in `.dart_tool/dsa/github_id`), ignoring the computer's git settings.
+`tool/ci/check_submission.sh` (Submission and the Merge job's re-check) rejects any submitted commit,
+merges included, whose author or committer isn't the pusher's no-reply address. Logs show names only.
+If a friend's branch on GitHub already contains such commits (pushed with plain git), it can't be fixed
+by them (force pushes and deletions of `*/solutions` are blocked): delete the branch on GitHub
+(Branches page → trash icon), then they run `./dsa submit` again.
+
 ### Why it is built this way (security)
 
 Anyone with write access can push a branch containing their *own* workflow file, and such a workflow can

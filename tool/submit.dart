@@ -87,6 +87,9 @@ Future<void> main(List<String> args) async {
     return file.existsSync() && !Problem.isSolved(file);
   }).toList();
 
+  // Commit as you on GitHub (private no-reply address), whatever this computer's git settings say.
+  await useGitHubIdentity(user);
+
   // 3. Switch to the personal branch, carrying the uncommitted changes along.
   if (current != branch) {
     final exists = git(['rev-parse', '--verify', '--quiet', 'refs/heads/$branch'], check: false).exitCode == 0;
@@ -98,9 +101,40 @@ Future<void> main(List<String> args) async {
     stdout.writeln(exists ? 'Switched to your branch $branch' : 'Created your branch $branch');
   }
 
+  // Earlier commits on this branch made under another identity (e.g. a borrowed computer) would be
+  // rejected by GitHub's check. If they were never pushed, fold them into the commit below, made as you.
+  git(['fetch', '-q', 'origin', mainBranch], check: false);
+  final ownBadge = noreplyPattern(user);
+  final local = (git(['log', '--format=%H %ae %ce', 'origin/$mainBranch..HEAD'], check: false).stdout as String)
+      .split('\n')
+      .where((l) => l.trim().isNotEmpty)
+      .map((l) => l.split(' '))
+      .toList();
+  final foreign = local.where((c) => c.length < 3 || !ownBadge.hasMatch(c[1]) || !ownBadge.hasMatch(c[2])).toList();
+  var refolded = false;
+  if (foreign.isNotEmpty) {
+    // Already-pushed commits can't be rewritten (force pushes are blocked), only unpushed ones.
+    final onRemote = git(['fetch', '-q', 'origin', '$branch:refs/remotes/origin/$branch'], check: false).exitCode == 0;
+    final pushed = onRemote &&
+        foreign.any((c) => git(['merge-base', '--is-ancestor', c[0], 'origin/$branch'], check: false).exitCode == 0);
+    if (pushed) {
+      stderr.writeln('Your branch $branch on GitHub already has commits made under another git identity, so '
+          'GitHub will reject it.\nAsk the maintainer to delete that branch on GitHub, then run $dsa submit again.');
+      exit(1);
+    }
+    // Keep what's already on GitHub (all made as you); re-record only the newer local commits.
+    final base = onRemote
+        ? (git(['rev-parse', 'origin/$branch']).stdout as String).trim()
+        : (git(['merge-base', 'HEAD', 'origin/$mainBranch']).stdout as String).trim();
+    git(['reset', '-q', '--soft', base]);
+    refolded = true;
+    stdout.writeln('Re-recorded ${foreign.length} earlier commit(s) under your GitHub account ($user).');
+  }
+
   // 4. Commit, sync with main, push.
-  if (own.isNotEmpty) {
-    git(['add', '-A', '--', ...own]);
+  final staged = git(['diff', '--cached', '--quiet'], check: false).exitCode != 0;
+  if (own.isNotEmpty || (refolded && staged)) {
+    if (own.isNotEmpty) git(['add', '-A', '--', ...own]);
     final titles = _titles(own);
     final message = customMessage ??
         '$user: ${titles.length} solution${titles.length == 1 ? '' : 's'}';
