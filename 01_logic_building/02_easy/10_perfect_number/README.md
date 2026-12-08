@@ -50,5 +50,7 @@ See the [solutions/](solutions/) folder for everyone's solutions.
 
 Test it on your computer first: `./dsa test logic_building easy 10`
 
-_No solutions yet._
+| # | Contributor | Result | Time | Extra memory | Points |
+|---|---|---|---|---|---|
+| – | Cosmic-Dev01 | ❌ too slow | – | – | 0.0 |
 <!-- results:end -->
