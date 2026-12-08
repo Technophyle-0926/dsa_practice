@@ -153,6 +153,11 @@ Sends every solution file of yours that changed since your last submit, in one s
 3. moves you to your personal branch `<you>/solutions`;
 4. commits, merges in the latest `main` (everyone else's work) and pushes.
 
+Commits are made as you on GitHub (your username with GitHub's no-reply address), even on a borrowed
+computer, whose git settings are ignored and left unchanged. If the branch has older unpushed commits made
+under another identity, `submit` re-records them as you. Commits made outside `./dsa submit` under another
+identity are rejected by GitHub's check.
+
 GitHub then checks your files and merges them into `main` by itself in about a minute. There's no pull
 request. If a check fails, nothing is merged and GitHub emails you the reason.
 

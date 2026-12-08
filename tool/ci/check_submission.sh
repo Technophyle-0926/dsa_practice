@@ -37,3 +37,29 @@ if (( ${#bad[@]} > 0 )); then
   exit 1
 fi
 echo "Ownership OK"
+
+# Every commit in the submission (merges included) must be authored and committed as the person who
+# pushed, with their GitHub no-reply address. ./dsa submit does this automatically; it stops commits from
+# a borrowed or misconfigured computer being credited to someone else's GitHub account.
+# Only names are printed (Actions logs are public), never e-mail addresses.
+if [[ "$AUTHOR" != "$OWNER" ]]; then
+  lc_author=$(echo "$AUTHOR" | tr '[:upper:]' '[:lower:]')
+  wrong=()
+  while IFS='|' read -r sha an ae cn ce; do
+    [[ -z "$sha" ]] && continue
+    for e in "$ae" "$ce"; do
+      e_lc=$(echo "$e" | tr '[:upper:]' '[:lower:]')
+      if ! [[ "$e_lc" =~ ^([0-9]+\+)?${lc_author}@users\.noreply\.github\.com$ ]]; then
+        wrong+=("${sha:0:7} by \"$an\"")
+        break
+      fi
+    done
+  done < <(git log --format='%H|%an|%ae|%cn|%ce' "$BASE_SHA..$HEAD_SHA")
+  if (( ${#wrong[@]} > 0 )); then
+    echo "::error::These commits were not made as $AUTHOR on GitHub (another git identity, e.g. a borrowed computer):"
+    printf '  %s\n' "${wrong[@]}"
+    echo "::error::Run ./dsa submit again: it re-records unpushed commits as you. If this branch was already pushed with them, ask the maintainer to delete the branch on GitHub first."
+    exit 1
+  fi
+  echo "Commit identity OK"
+fi

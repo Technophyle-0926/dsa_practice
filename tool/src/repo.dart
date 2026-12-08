@@ -191,8 +191,12 @@ String shortcut(Problem p) => '${p.categoryDir.substring(3)} ${p.levelDir.substr
 // Process helpers
 // ---------------------------------------------------------------------------
 
+/// When set, every git command run through [git] commits as this identity (author and committer),
+/// whatever the computer's own git settings say. Set by [useGitHubIdentity].
+Map<String, String>? _identityEnv;
+
 ProcessResult git(List<String> args, {bool check = true}) {
-  final r = Process.runSync('git', args, workingDirectory: repoRoot.path);
+  final r = Process.runSync('git', args, workingDirectory: repoRoot.path, environment: _identityEnv);
   if (check && r.exitCode != 0) {
     stderr.writeln('git ${args.join(' ')} failed:\n${r.stderr}${r.stdout}');
     exit(1);
@@ -223,4 +227,58 @@ String requireUser() {
     exit(1);
   }
   return u;
+}
+
+// ---------------------------------------------------------------------------
+// Commit identity
+// ---------------------------------------------------------------------------
+
+/// GitHub's private no-reply address for [user]: `<id>+<user>@users.noreply.github.com` (credited to that
+/// account), or `<user>@users.noreply.github.com` when the id can't be looked up.
+String noreplyEmail(String user, int? id) => '${id == null ? '' : '$id+'}$user@users.noreply.github.com';
+
+/// Matches the no-reply address of [user] in either form (case-insensitive).
+RegExp noreplyPattern(String user) =>
+    RegExp('^([0-9]+\\+)?${RegExp.escape(user)}@users\\.noreply\\.github\\.com\$', caseSensitive: false);
+
+/// Makes every following [git] call commit as [user] with GitHub's no-reply address, so commits are
+/// credited to the right account even on a borrowed computer (its own git settings are ignored and left
+/// unchanged). The account id is looked up once (one public GitHub request) and cached in .dart_tool.
+Future<String> useGitHubIdentity(String user) async {
+  final cache = File('${repoRoot.path}/.dart_tool/dsa/github_id');
+  int? id;
+  if (cache.existsSync()) {
+    final parts = cache.readAsStringSync().trim().split(' ');
+    if (parts.length == 2 && parts[0].toLowerCase() == user.toLowerCase()) id = int.tryParse(parts[1]);
+  }
+  if (id == null) {
+    final client = HttpClient()..connectionTimeout = const Duration(seconds: 5);
+    try {
+      final req = await client.getUrl(Uri.parse('https://api.github.com/users/${Uri.encodeComponent(user)}'));
+      req.headers.set('User-Agent', 'dsa-practice-tools');
+      req.headers.set('Accept', 'application/vnd.github+json');
+      final res = await req.close().timeout(const Duration(seconds: 8));
+      if (res.statusCode == 200) {
+        final body = jsonDecode(await res.transform(utf8.decoder).join()) as Map;
+        final found = body['id'];
+        if (found is int && (body['login'] as String?)?.toLowerCase() == user.toLowerCase()) {
+          id = found;
+          cache.parent.createSync(recursive: true);
+          cache.writeAsStringSync('$user $id\n');
+        }
+      }
+    } catch (_) {
+      // Offline or rate-limited: fall back to the id-less form (still accepted by the checks).
+    } finally {
+      client.close(force: true);
+    }
+  }
+  final email = noreplyEmail(user, id);
+  _identityEnv = {
+    'GIT_AUTHOR_NAME': user,
+    'GIT_AUTHOR_EMAIL': email,
+    'GIT_COMMITTER_NAME': user,
+    'GIT_COMMITTER_EMAIL': email,
+  };
+  return email;
 }
