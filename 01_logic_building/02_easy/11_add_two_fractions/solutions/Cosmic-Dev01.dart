@@ -10,7 +10,7 @@ List<int> addTwoFractions(List<int> a, List<int> b) {
   int lcm = d1 * (d2 ~/ _gcd(d1, d2));
   int num = n1 * (lcm ~/ d1) + n2 * (lcm ~/ d2);
   if (num == 0) return [0, 1];
-  int g = _gcd(num.abs(), lcm);
+  int g = _gcd(num.abs(), lcm); 
   return [num ~/ g, lcm ~/ g];
 }
 
