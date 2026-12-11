@@ -13,7 +13,7 @@
 | 8 | [GCD or HCF](08_gcd_or_hcf/README.md) | [link](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | [Cosmic-Dev01](08_gcd_or_hcf/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](08_gcd_or_hcf/solutions/Technophyle-0926.dart) 0.00 ms |
 | 9 | [LCM](09_lcm/README.md) | [link](https://www.geeksforgeeks.org/problems/lcm-of-two-numbers/1) | [Cosmic-Dev01](09_lcm/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](09_lcm/solutions/Technophyle-0926.dart) 0.00 ms |
 | 10 | [Perfect Number](10_perfect_number/README.md) | [link](https://www.geeksforgeeks.org/problems/perfect-numbers3207/1) | [Technophyle-0926](10_perfect_number/solutions/Technophyle-0926.dart) 1.21 ms, [Cosmic-Dev01](10_perfect_number/solutions/Cosmic-Dev01.dart) 7.77 ms |
-| 11 | [Add Two Fractions](11_add_two_fractions/README.md) | [link](https://www.geeksforgeeks.org/problems/add-two-fractions/1) | [Cosmic-Dev01](11_add_two_fractions/solutions/Cosmic-Dev01.dart) 0.00 ms |
+| 11 | [Add Two Fractions](11_add_two_fractions/README.md) | [link](https://www.geeksforgeeks.org/problems/add-two-fractions/1) | [Cosmic-Dev01](11_add_two_fractions/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](11_add_two_fractions/solutions/Technophyle-0926.dart) 0.00 ms |
 | 12 | [Day of the Week](12_day_of_the_week/README.md) | [link](https://www.geeksforgeeks.org/problems/day-of-the-week1637/1) | [Cosmic-Dev01](12_day_of_the_week/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 13 | [Nth Fibonacci](13_nth_fibonacci/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-fibonacci-number1335/1) |  |
 | 14 | [Decimal to Binary](14_decimal_to_binary/README.md) | [link](https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1) |  |
