@@ -18,5 +18,6 @@
   {"at":"2026-12-02T11:52:50Z","problem":"01_logic_building/02_easy/17_palindrome_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-02T12:03:41Z","problem":"01_logic_building/02_easy/16_armstrong_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-02T12:51:23Z","problem":"11_searching/04_hard/06_kth_smallest_largest_in_unsorted","status":"pass","timeUs":13099,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-11T10:35:05Z","problem":"01_logic_building/02_easy/08_gcd_or_hcf","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-11T10:35:05Z","problem":"01_logic_building/02_easy/08_gcd_or_hcf","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-11T10:39:38Z","problem":"01_logic_building/02_easy/09_lcm","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]
