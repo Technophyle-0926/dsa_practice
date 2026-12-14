@@ -19,7 +19,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | Contributor | Records held |
 |---|---|
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 8 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 10 |
 
 ### Logic Building
 
@@ -45,6 +45,8 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 11. Add Two Fractions](01_logic_building/02_easy/11_add_two_fractions/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-09 |
 | [Easy 12. Day of the Week](01_logic_building/02_easy/12_day_of_the_week/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-10 |
 | [Easy 13. Nth Fibonacci](01_logic_building/02_easy/13_nth_fibonacci/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-14 |
+| [Easy 14. Decimal to Binary](01_logic_building/02_easy/14_decimal_to_binary/README.md) | Cosmic-Dev01 | 0.02 ms | 2026-12-14 |
+| [Easy 15. N-th term of 1, 3, 6, 10, 15, 21…](01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-14 |
 | [Easy 16. Armstrong Number](01_logic_building/02_easy/16_armstrong_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 | [Easy 17. Palindrome Number](01_logic_building/02_easy/17_palindrome_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 

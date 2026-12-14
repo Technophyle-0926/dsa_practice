@@ -16,8 +16,8 @@
 | 11 | [Add Two Fractions](11_add_two_fractions/README.md) | [link](https://www.geeksforgeeks.org/problems/add-two-fractions/1) | [Cosmic-Dev01](11_add_two_fractions/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](11_add_two_fractions/solutions/Technophyle-0926.dart) 0.00 ms |
 | 12 | [Day of the Week](12_day_of_the_week/README.md) | [link](https://www.geeksforgeeks.org/problems/day-of-the-week1637/1) | [Cosmic-Dev01](12_day_of_the_week/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](12_day_of_the_week/solutions/Technophyle-0926.dart) 0.00 ms |
 | 13 | [Nth Fibonacci](13_nth_fibonacci/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-fibonacci-number1335/1) | [Cosmic-Dev01](13_nth_fibonacci/solutions/Cosmic-Dev01.dart) 0.00 ms |
-| 14 | [Decimal to Binary](14_decimal_to_binary/README.md) | [link](https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1) |  |
-| 15 | [N-th term of 1, 3, 6, 10, 15, 21…](15_n_th_term_of_1_3_6_10_15_21/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-nth-term-series-136101521/) |  |
+| 14 | [Decimal to Binary](14_decimal_to_binary/README.md) | [link](https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1) | [Cosmic-Dev01](14_decimal_to_binary/solutions/Cosmic-Dev01.dart) 0.02 ms |
+| 15 | [N-th term of 1, 3, 6, 10, 15, 21…](15_n_th_term_of_1_3_6_10_15_21/README.md) | [link](https://www.geeksforgeeks.org/dsa/find-nth-term-series-136101521/) | [Cosmic-Dev01](15_n_th_term_of_1_3_6_10_15_21/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 16 | [Armstrong Number](16_armstrong_number/README.md) | [link](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) | [Technophyle-0926](16_armstrong_number/solutions/Technophyle-0926.dart) 0.00 ms |
 | 17 | [Palindrome Number](17_palindrome_number/README.md) | [link](https://www.geeksforgeeks.org/problems/palindrome0746/1) | [Technophyle-0926](17_palindrome_number/solutions/Technophyle-0926.dart) 0.00 ms |
 | 18 | [Digit Root](18_digit_root/README.md) | [link](https://www.geeksforgeeks.org/problems/digital-root/1) |  |
