@@ -8,6 +8,7 @@ Most points gained in a week (Monday to Sunday, IST), from the submission histor
 
 | Week | Champion | Points gained |
 |---|---|---|
+| 2026-W50 (7–13 Dec 2026) | 🏆 Technophyle-0926 | +500.0 |
 | [2026-W49](weekly/2026-W49.md) (30 Nov – 6 Dec 2026) | 🏆 Cosmic-Dev01 | +1435.2 |
 | [2026-W48](weekly/2026-W48.md) (23–29 Nov 2026) | 🏆 Technophyle-0926 | +400.0 |
 
@@ -18,7 +19,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | Contributor | Records held |
 |---|---|
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 7 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 8 |
 
 ### Logic Building
 
@@ -43,6 +44,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 10. Perfect Number](01_logic_building/02_easy/10_perfect_number/README.md) | Technophyle-0926 | 1.21 ms | 2026-12-11 |
 | [Easy 11. Add Two Fractions](01_logic_building/02_easy/11_add_two_fractions/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-09 |
 | [Easy 12. Day of the Week](01_logic_building/02_easy/12_day_of_the_week/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-10 |
+| [Easy 13. Nth Fibonacci](01_logic_building/02_easy/13_nth_fibonacci/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-14 |
 | [Easy 16. Armstrong Number](01_logic_building/02_easy/16_armstrong_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 | [Easy 17. Palindrome Number](01_logic_building/02_easy/17_palindrome_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 
