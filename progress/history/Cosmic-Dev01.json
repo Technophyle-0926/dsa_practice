@@ -29,5 +29,6 @@
   {"at":"2026-12-14T09:04:24Z","problem":"01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/16_armstrong_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/17_palindrome_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/18_digit_root","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/18_digit_root","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-16T06:35:26Z","problem":"01_logic_building/03_medium/01_square_root","status":"pass","timeUs":1827308,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]

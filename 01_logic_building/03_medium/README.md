@@ -3,7 +3,7 @@
 <!-- progress:start -->
 | # | Problem | GfG | Solved by |
 |---|---|---|---|
-| 1 | [Square Root](01_square_root/README.md) | [link](https://www.geeksforgeeks.org/problems/square-root/1) |  |
+| 1 | [Square Root](01_square_root/README.md) | [link](https://www.geeksforgeeks.org/problems/square-root/1) | [Cosmic-Dev01](01_square_root/solutions/Cosmic-Dev01.dart) 1827 ms |
 | 2 | [3 Divisors](02_3_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/3-divisors3942/1) |  |
 | 3 | [Divisibility by 11](03_divisibility_by_11/README.md) | [link](https://www.geeksforgeeks.org/problems/check-if-divisible-by-114724/1) |  |
 | 4 | [Divisibility by 13](04_divisibility_by_13/README.md) | [link](https://www.geeksforgeeks.org/problems/divisible-by-13/1) |  |
