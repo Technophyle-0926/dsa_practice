@@ -6,9 +6,9 @@ Practising the [GeeksforGeeks DSA Tutorial](https://www.geeksforgeeks.org/dsa/ds
 **[Leaderboard](LEADERBOARD.md)**
 
 <!-- weekly:start -->
-🗓️ **Problem of the week (2026-W50):** [Array Hard 5. Stock Buy and Sell - At Most K Transactions](03_array/04_hard/05_stock_buy_and_sell_at_most_k_transactions/README.md): `./dsa start array hard 5`
+🗓️ **Problem of the week (2026-W51):** [Sorting Easy 6. Sort in Wave Form](12_sorting/01_easy/06_sort_in_wave_form/README.md): `./dsa start sorting easy 6`
 
-🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week) · 📰 Weekly summary: [2026-W49](weekly/2026-W49.md) ([all](weekly/))
+🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week) · 📰 Weekly summary: [2026-W50](weekly/2026-W50.md) ([all](weekly/))
 <!-- weekly:end -->
 
 ## Quick start
