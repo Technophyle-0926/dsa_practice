@@ -101,7 +101,7 @@
   },
   "01_logic_building/02_easy/14_decimal_to_binary": {
     "user": "Cosmic-Dev01",
-    "timeUs": 18,
+    "timeUs": 15,
     "at": "2026-12-14T09:04:24Z"
   },
   "01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21": {
@@ -118,6 +118,11 @@
     "user": "Technophyle-0926",
     "timeUs": 0,
     "at": "2026-12-02T11:52:50Z"
+  },
+  "01_logic_building/02_easy/18_digit_root": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 0,
+    "at": "2026-12-14T09:39:32Z"
   },
   "03_array/01_basic/01_print_alternates": {
     "user": "Technophyle-0926",

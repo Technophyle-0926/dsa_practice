@@ -26,5 +26,8 @@
   {"at":"2026-12-10T12:32:08Z","problem":"01_logic_building/02_easy/12_day_of_the_week","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-14T08:55:00Z","problem":"01_logic_building/02_easy/13_nth_fibonacci","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-14T09:04:24Z","problem":"01_logic_building/02_easy/14_decimal_to_binary","status":"pass","timeUs":18,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-14T09:04:24Z","problem":"01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-14T09:04:24Z","problem":"01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/16_armstrong_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/17_palindrome_number","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/18_digit_root","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]
