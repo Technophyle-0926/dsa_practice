@@ -43,7 +43,7 @@ Your fastest passing time per problem, from your submission history. Points alwa
 | [Logic Building Easy 11. Add Two Fractions](../01_logic_building/02_easy/11_add_two_fractions/README.md) | 0.00 ms | 2026-12-09 | 0.00 ms |  |
 | [Logic Building Easy 12. Day of the Week](../01_logic_building/02_easy/12_day_of_the_week/README.md) | 0.00 ms | 2026-12-10 | 0.00 ms |  |
 | [Logic Building Easy 13. Nth Fibonacci](../01_logic_building/02_easy/13_nth_fibonacci/README.md) | 0.00 ms | 2026-12-14 | 0.00 ms |  |
-| [Logic Building Easy 14. Decimal to Binary](../01_logic_building/02_easy/14_decimal_to_binary/README.md) | 0.02 ms | 2026-12-14 | 0.02 ms |  |
+| [Logic Building Easy 14. Decimal to Binary](../01_logic_building/02_easy/14_decimal_to_binary/README.md) | 0.02 ms | 2026-12-14 | 0.01 ms |  |
 | [Logic Building Easy 15. N-th term of 1, 3, 6, 10, 15, 21…](../01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21/README.md) | 0.00 ms | 2026-12-14 | 0.00 ms |  |
 | [Logic Building Easy 16. Armstrong Number](../01_logic_building/02_easy/16_armstrong_number/README.md) | 0.00 ms | 2026-12-14 | 0.00 ms |  |
 | [Logic Building Easy 17. Palindrome Number](../01_logic_building/02_easy/17_palindrome_number/README.md) | 0.00 ms | 2026-12-14 | 0.00 ms |  |
@@ -186,7 +186,7 @@ Your fastest passing time per problem, from your submission history. Points alwa
 - [Easy 11. Add Two Fractions](../01_logic_building/02_easy/11_add_two_fractions/solutions/Cosmic-Dev01.dart) · 0.00 ms · 100.0 pts
 - [Easy 12. Day of the Week](../01_logic_building/02_easy/12_day_of_the_week/solutions/Cosmic-Dev01.dart) · 0.00 ms · 100.0 pts
 - [Easy 13. Nth Fibonacci](../01_logic_building/02_easy/13_nth_fibonacci/solutions/Cosmic-Dev01.dart) · 0.00 ms · 100.0 pts
-- [Easy 14. Decimal to Binary](../01_logic_building/02_easy/14_decimal_to_binary/solutions/Cosmic-Dev01.dart) · 0.02 ms · 100.0 pts
+- [Easy 14. Decimal to Binary](../01_logic_building/02_easy/14_decimal_to_binary/solutions/Cosmic-Dev01.dart) · 0.01 ms · 100.0 pts
 - [Easy 15. N-th term of 1, 3, 6, 10, 15, 21…](../01_logic_building/02_easy/15_n_th_term_of_1_3_6_10_15_21/solutions/Cosmic-Dev01.dart) · 0.00 ms · 100.0 pts
 - [Easy 16. Armstrong Number](../01_logic_building/02_easy/16_armstrong_number/solutions/Cosmic-Dev01.dart) · 0.00 ms · 100.0 pts
 - [Easy 17. Palindrome Number](../01_logic_building/02_easy/17_palindrome_number/solutions/Cosmic-Dev01.dart) · 0.00 ms · 100.0 pts
