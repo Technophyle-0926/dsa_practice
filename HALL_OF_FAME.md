@@ -19,7 +19,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | Contributor | Records held |
 |---|---|
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 12 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 13 |
 
 ### Logic Building
 
@@ -51,6 +51,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Easy 17. Palindrome Number](01_logic_building/02_easy/17_palindrome_number/README.md) | Technophyle-0926 | 0.00 ms | 2026-12-02 |
 | [Easy 18. Digit Root](01_logic_building/02_easy/18_digit_root/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-14 |
 | [Medium 1. Square Root](01_logic_building/03_medium/01_square_root/README.md) | Cosmic-Dev01 | 1827 ms | 2026-12-16 |
+| [Medium 3. Divisibility by 11](01_logic_building/03_medium/03_divisibility_by_11/README.md) | Cosmic-Dev01 | 23.9 ms | 2026-12-18 |
 
 ### Array
 

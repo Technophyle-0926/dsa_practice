@@ -41,7 +41,7 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Easy | 18 | [Digit Root](02_easy/18_digit_root/README.md) | [link](https://www.geeksforgeeks.org/problems/digital-root/1) | [Cosmic-Dev01](02_easy/18_digit_root/solutions/Cosmic-Dev01.dart) 0.00 ms, [Technophyle-0926](02_easy/18_digit_root/solutions/Technophyle-0926.dart) 0.00 ms |
 | Medium | 1 | [Square Root](03_medium/01_square_root/README.md) | [link](https://www.geeksforgeeks.org/problems/square-root/1) | [Cosmic-Dev01](03_medium/01_square_root/solutions/Cosmic-Dev01.dart) 1827 ms |
 | Medium | 2 | [3 Divisors](03_medium/02_3_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/3-divisors3942/1) | [Cosmic-Dev01](03_medium/02_3_divisors/solutions/Cosmic-Dev01.dart) ❌ |
-| Medium | 3 | [Divisibility by 11](03_medium/03_divisibility_by_11/README.md) | [link](https://www.geeksforgeeks.org/problems/check-if-divisible-by-114724/1) |  |
+| Medium | 3 | [Divisibility by 11](03_medium/03_divisibility_by_11/README.md) | [link](https://www.geeksforgeeks.org/problems/check-if-divisible-by-114724/1) | [Cosmic-Dev01](03_medium/03_divisibility_by_11/solutions/Cosmic-Dev01.dart) 23.9 ms |
 | Medium | 4 | [Divisibility by 13](03_medium/04_divisibility_by_13/README.md) | [link](https://www.geeksforgeeks.org/problems/divisible-by-13/1) |  |
 | Medium | 5 | [K-th Digit in a^b](03_medium/05_k_th_digit_in_a_b/README.md) | [link](https://www.geeksforgeeks.org/problems/print-the-kth-digit3520/1) |  |
 | Medium | 6 | [Fraction to Recurring Decimal](03_medium/06_fraction_to_recurring_decimal/README.md) | [link](https://www.geeksforgeeks.org/problems/a-simple-fraction0921/1) |  |
