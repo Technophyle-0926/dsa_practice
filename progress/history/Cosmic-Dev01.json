@@ -32,5 +32,6 @@
   {"at":"2026-12-14T09:39:32Z","problem":"01_logic_building/02_easy/18_digit_root","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-16T06:35:26Z","problem":"01_logic_building/03_medium/01_square_root","status":"pass","timeUs":1827308,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-17T12:15:57Z","problem":"01_logic_building/03_medium/02_3_divisors","status":"timeout","timeUs":null,"memoryMb":null,"points":0.0,"kind":"submit"},
-  {"at":"2026-12-18T06:02:52Z","problem":"01_logic_building/03_medium/03_divisibility_by_11","status":"pass","timeUs":23899,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-18T06:02:52Z","problem":"01_logic_building/03_medium/03_divisibility_by_11","status":"pass","timeUs":23899,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-19T11:50:29Z","problem":"01_logic_building/03_medium/04_divisibility_by_13","status":"pass","timeUs":13394,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]

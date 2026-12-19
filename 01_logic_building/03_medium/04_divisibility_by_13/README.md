@@ -52,5 +52,7 @@ See the [solutions/](solutions/) folder for everyone's solutions.
 
 Test it on your computer first: `./dsa test logic_building medium 4`
 
-_No solutions yet._
+| # | Contributor | Result | Time | Extra memory | Points |
+|---|---|---|---|---|---|
+| 1 | Cosmic-Dev01 | ✅ 53/53 | 13.4 ms | 0.0 MB | 100.0 |
 <!-- results:end -->
