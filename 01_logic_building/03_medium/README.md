@@ -7,7 +7,7 @@
 | 2 | [3 Divisors](02_3_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/3-divisors3942/1) | [Cosmic-Dev01](02_3_divisors/solutions/Cosmic-Dev01.dart) ❌ |
 | 3 | [Divisibility by 11](03_divisibility_by_11/README.md) | [link](https://www.geeksforgeeks.org/problems/check-if-divisible-by-114724/1) | [Cosmic-Dev01](03_divisibility_by_11/solutions/Cosmic-Dev01.dart) 23.9 ms |
 | 4 | [Divisibility by 13](04_divisibility_by_13/README.md) | [link](https://www.geeksforgeeks.org/problems/divisible-by-13/1) | [Cosmic-Dev01](04_divisibility_by_13/solutions/Cosmic-Dev01.dart) 13.4 ms |
-| 5 | [K-th Digit in a^b](05_k_th_digit_in_a_b/README.md) | [link](https://www.geeksforgeeks.org/problems/print-the-kth-digit3520/1) |  |
+| 5 | [K-th Digit in a^b](05_k_th_digit_in_a_b/README.md) | [link](https://www.geeksforgeeks.org/problems/print-the-kth-digit3520/1) | [Cosmic-Dev01](05_k_th_digit_in_a_b/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 6 | [Fraction to Recurring Decimal](06_fraction_to_recurring_decimal/README.md) | [link](https://www.geeksforgeeks.org/problems/a-simple-fraction0921/1) |  |
 | 7 | [Recurring Sequence in a Fraction](07_recurring_sequence_in_a_fraction/README.md) | [link](https://www.geeksforgeeks.org/problems/a-simple-fraction0921/1) |  |
 | 8 | [Compute nPr](08_compute_npr/README.md) | [link](https://www.geeksforgeeks.org/problems/npr4253/1) |  |

@@ -8,6 +8,7 @@ Most points gained in a week (Monday to Sunday, IST), from the submission histor
 
 | Week | Champion | Points gained |
 |---|---|---|
+| 2026-W51 (14–20 Dec 2026) | 🏆 Cosmic-Dev01 | +900.0 |
 | [2026-W50](weekly/2026-W50.md) (7–13 Dec 2026) | 🏆 Technophyle-0926 | +500.0 |
 | [2026-W49](weekly/2026-W49.md) (30 Nov – 6 Dec 2026) | 🏆 Cosmic-Dev01 | +1435.2 |
 | [2026-W48](weekly/2026-W48.md) (23–29 Nov 2026) | 🏆 Technophyle-0926 | +400.0 |
@@ -19,7 +20,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | Contributor | Records held |
 |---|---|
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 14 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 15 |
 
 ### Logic Building
 
@@ -53,6 +54,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Medium 1. Square Root](01_logic_building/03_medium/01_square_root/README.md) | Cosmic-Dev01 | 1827 ms | 2026-12-16 |
 | [Medium 3. Divisibility by 11](01_logic_building/03_medium/03_divisibility_by_11/README.md) | Cosmic-Dev01 | 23.9 ms | 2026-12-18 |
 | [Medium 4. Divisibility by 13](01_logic_building/03_medium/04_divisibility_by_13/README.md) | Cosmic-Dev01 | 13.4 ms | 2026-12-19 |
+| [Medium 5. K-th Digit in a^b](01_logic_building/03_medium/05_k_th_digit_in_a_b/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-21 |
 
 ### Array
 
