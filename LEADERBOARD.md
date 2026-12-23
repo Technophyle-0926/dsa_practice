@@ -12,7 +12,7 @@ submits it, so they are compared on the same machine. 388 problems have tests so
 
 | Rank | Contributor | Points | Passing tests | Not passing | Streak | Badges |
 |---|---|---|---|---|---|---|
-| 1 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 2750.8 | 30 | 1 | 🔥 1 | 4 |
+| 1 | [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 2850.8 | 31 | 1 | 🔥 2 | 4 |
 | 2 | [Technophyle-0926](progress/Technophyle-0926.md) | 2700.0 | 27 | 0 | 0 | 5 |
 
 Streak: days in a row (IST) with at least one new solve. Badges and records: [HALL_OF_FAME.md](HALL_OF_FAME.md) and each contributor's page.
@@ -21,7 +21,7 @@ Streak: days in a row (IST) with at least one new solve. Badges and records: [HA
 
 | Category | Tested problems | Cosmic-Dev01 | Technophyle-0926 |
 |---|---|---|---|
-| [Logic Building](01_logic_building/README.md) | 50 | 2750.8 | 2500.0 |
+| [Logic Building](01_logic_building/README.md) | 50 | 2850.8 | 2500.0 |
 | [Array](03_array/README.md) | 50 | 0.0 | 100.0 |
 | [String](04_string/README.md) | 52 | 0.0 | 0.0 |
 | [Hashing](05_hashing/README.md) | 50 | 0.0 | 0.0 |
