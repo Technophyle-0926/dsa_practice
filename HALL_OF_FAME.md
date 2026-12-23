@@ -19,7 +19,7 @@ The record holder of a problem has its fastest passing solution. A record change
 
 | Contributor | Records held |
 |---|---|
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 17 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 18 |
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
 
 ### Logic Building
@@ -57,6 +57,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Medium 5. K-th Digit in a^b](01_logic_building/03_medium/05_k_th_digit_in_a_b/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-21 |
 | [Medium 6. Fraction to Recurring Decimal](01_logic_building/03_medium/06_fraction_to_recurring_decimal/README.md) | Cosmic-Dev01 | 487 ms | 2026-12-21 |
 | [Medium 7. Recurring Sequence in a Fraction](01_logic_building/03_medium/07_recurring_sequence_in_a_fraction/README.md) | Cosmic-Dev01 | 312 ms | 2026-12-22 |
+| [Medium 8. Compute nPr](01_logic_building/03_medium/08_compute_npr/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-23 |
 
 ### Array
 

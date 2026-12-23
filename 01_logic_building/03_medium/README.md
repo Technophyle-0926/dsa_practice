@@ -10,7 +10,7 @@
 | 5 | [K-th Digit in a^b](05_k_th_digit_in_a_b/README.md) | [link](https://www.geeksforgeeks.org/problems/print-the-kth-digit3520/1) | [Cosmic-Dev01](05_k_th_digit_in_a_b/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 6 | [Fraction to Recurring Decimal](06_fraction_to_recurring_decimal/README.md) | [link](https://www.geeksforgeeks.org/problems/a-simple-fraction0921/1) | [Cosmic-Dev01](06_fraction_to_recurring_decimal/solutions/Cosmic-Dev01.dart) 487 ms |
 | 7 | [Recurring Sequence in a Fraction](07_recurring_sequence_in_a_fraction/README.md) | [link](https://www.geeksforgeeks.org/problems/a-simple-fraction0921/1) | [Cosmic-Dev01](07_recurring_sequence_in_a_fraction/solutions/Cosmic-Dev01.dart) 312 ms |
-| 8 | [Compute nPr](08_compute_npr/README.md) | [link](https://www.geeksforgeeks.org/problems/npr4253/1) |  |
+| 8 | [Compute nPr](08_compute_npr/README.md) | [link](https://www.geeksforgeeks.org/problems/npr4253/1) | [Cosmic-Dev01](08_compute_npr/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 9 | [Compute nCr](09_compute_ncr/README.md) | [link](https://www.geeksforgeeks.org/problems/ncr1019/1) |  |
 | 10 | [Pascal’s Triangle](10_pascals_triangle/README.md) | [link](https://www.geeksforgeeks.org/dsa/pascal-triangle/) |  |
 | 11 | [All Factor (Or Divisors)](11_all_factor_or_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) |  |
