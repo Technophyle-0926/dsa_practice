@@ -6,7 +6,7 @@ Practising the [GeeksforGeeks DSA Tutorial](https://www.geeksforgeeks.org/dsa/ds
 **[Leaderboard](LEADERBOARD.md)**
 
 <!-- weekly:start -->
-🗓️ **Problem of the week (2026-W52):** [Logic Building Medium 9. Compute nCr](01_logic_building/03_medium/09_compute_ncr/README.md): `./dsa start logic_building medium 9`
+🗓️ **Problem of the week (2026-W52):** [Logic Building Medium 9. Compute nCr](01_logic_building/03_medium/09_compute_ncr/README.md): `./dsa start logic_building medium 9` · solved this week by Cosmic-Dev01
 
 🏆 **[Hall of Fame](HALL_OF_FAME.md)** (records, champions of the week) · 📰 Weekly summary: [2026-W51](weekly/2026-W51.md) ([all](weekly/))
 <!-- weekly:end -->
