@@ -38,5 +38,10 @@
   {"at":"2026-12-21T06:11:15Z","problem":"01_logic_building/03_medium/06_fraction_to_recurring_decimal","status":"pass","timeUs":486971,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-22T05:10:45Z","problem":"01_logic_building/03_medium/07_recurring_sequence_in_a_fraction","status":"pass","timeUs":311794,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-23T05:57:04Z","problem":"01_logic_building/03_medium/08_compute_npr","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-24T05:22:01Z","problem":"01_logic_building/03_medium/09_compute_ncr","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-24T05:22:01Z","problem":"01_logic_building/03_medium/09_compute_ncr","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/10_pascals_triangle","status":"pass","timeUs":58,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/11_all_factor_or_divisors","status":"pass","timeUs":7948,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/12_prime_factorization","status":"pass","timeUs":5171,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/13_largest_prime_factor","status":"pass","timeUs":90704,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/14_modular_exponentiation","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]

@@ -8,6 +8,7 @@ Most points gained in a week (Monday to Sunday, IST), from the submission histor
 
 | Week | Champion | Points gained |
 |---|---|---|
+| 2026-W52 (21–27 Dec 2026) | 🏆 Cosmic-Dev01 | +500.0 |
 | [2026-W51](weekly/2026-W51.md) (14–20 Dec 2026) | 🏆 Cosmic-Dev01 | +900.0 |
 | [2026-W50](weekly/2026-W50.md) (7–13 Dec 2026) | 🏆 Technophyle-0926 | +500.0 |
 | [2026-W49](weekly/2026-W49.md) (30 Nov – 6 Dec 2026) | 🏆 Cosmic-Dev01 | +1435.2 |
@@ -19,7 +20,7 @@ The record holder of a problem has its fastest passing solution. A record change
 
 | Contributor | Records held |
 |---|---|
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 19 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 24 |
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
 
 ### Logic Building
@@ -59,6 +60,11 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Medium 7. Recurring Sequence in a Fraction](01_logic_building/03_medium/07_recurring_sequence_in_a_fraction/README.md) | Cosmic-Dev01 | 312 ms | 2026-12-22 |
 | [Medium 8. Compute nPr](01_logic_building/03_medium/08_compute_npr/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-23 |
 | [Medium 9. Compute nCr](01_logic_building/03_medium/09_compute_ncr/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-24 |
+| [Medium 10. Pascal’s Triangle](01_logic_building/03_medium/10_pascals_triangle/README.md) | Cosmic-Dev01 | 0.06 ms | 2026-12-28 |
+| [Medium 11. All Factor (Or Divisors)](01_logic_building/03_medium/11_all_factor_or_divisors/README.md) | Cosmic-Dev01 | 7.95 ms | 2026-12-28 |
+| [Medium 12. Prime Factorization](01_logic_building/03_medium/12_prime_factorization/README.md) | Cosmic-Dev01 | 5.17 ms | 2026-12-28 |
+| [Medium 13. Largest Prime factor](01_logic_building/03_medium/13_largest_prime_factor/README.md) | Cosmic-Dev01 | 90.7 ms | 2026-12-28 |
+| [Medium 14. Modular Exponentiation](01_logic_building/03_medium/14_modular_exponentiation/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-28 |
 
 ### Array
 

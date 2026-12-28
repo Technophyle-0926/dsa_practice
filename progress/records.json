@@ -164,6 +164,31 @@
     "timeUs": 0,
     "at": "2026-12-24T05:22:01Z"
   },
+  "01_logic_building/03_medium/10_pascals_triangle": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 58,
+    "at": "2026-12-28T07:53:28Z"
+  },
+  "01_logic_building/03_medium/11_all_factor_or_divisors": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 7948,
+    "at": "2026-12-28T07:53:28Z"
+  },
+  "01_logic_building/03_medium/12_prime_factorization": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 5171,
+    "at": "2026-12-28T07:53:28Z"
+  },
+  "01_logic_building/03_medium/13_largest_prime_factor": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 90704,
+    "at": "2026-12-28T07:53:28Z"
+  },
+  "01_logic_building/03_medium/14_modular_exponentiation": {
+    "user": "Cosmic-Dev01",
+    "timeUs": 0,
+    "at": "2026-12-28T07:53:28Z"
+  },
   "03_array/01_basic/01_print_alternates": {
     "user": "Technophyle-0926",
     "timeUs": 40566,

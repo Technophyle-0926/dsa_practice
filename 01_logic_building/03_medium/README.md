@@ -12,11 +12,11 @@
 | 7 | [Recurring Sequence in a Fraction](07_recurring_sequence_in_a_fraction/README.md) | [link](https://www.geeksforgeeks.org/problems/a-simple-fraction0921/1) | [Cosmic-Dev01](07_recurring_sequence_in_a_fraction/solutions/Cosmic-Dev01.dart) 312 ms |
 | 8 | [Compute nPr](08_compute_npr/README.md) | [link](https://www.geeksforgeeks.org/problems/npr4253/1) | [Cosmic-Dev01](08_compute_npr/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 9 | [Compute nCr](09_compute_ncr/README.md) | [link](https://www.geeksforgeeks.org/problems/ncr1019/1) | [Cosmic-Dev01](09_compute_ncr/solutions/Cosmic-Dev01.dart) 0.00 ms |
-| 10 | [Pascal’s Triangle](10_pascals_triangle/README.md) | [link](https://www.geeksforgeeks.org/dsa/pascal-triangle/) |  |
-| 11 | [All Factor (Or Divisors)](11_all_factor_or_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) |  |
-| 12 | [Prime Factorization](12_prime_factorization/README.md) | [link](https://www.geeksforgeeks.org/problems/prime-factors5052/1) |  |
-| 13 | [Largest Prime factor](13_largest_prime_factor/README.md) | [link](https://www.geeksforgeeks.org/problems/largest-prime-factor2601/1) |  |
-| 14 | [Modular Exponentiation](14_modular_exponentiation/README.md) | [link](https://www.geeksforgeeks.org/problems/modular-exponentiation-for-large-numbers5537/1) |  |
+| 10 | [Pascal’s Triangle](10_pascals_triangle/README.md) | [link](https://www.geeksforgeeks.org/dsa/pascal-triangle/) | [Cosmic-Dev01](10_pascals_triangle/solutions/Cosmic-Dev01.dart) 0.06 ms |
+| 11 | [All Factor (Or Divisors)](11_all_factor_or_divisors/README.md) | [link](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | [Cosmic-Dev01](11_all_factor_or_divisors/solutions/Cosmic-Dev01.dart) 7.95 ms |
+| 12 | [Prime Factorization](12_prime_factorization/README.md) | [link](https://www.geeksforgeeks.org/problems/prime-factors5052/1) | [Cosmic-Dev01](12_prime_factorization/solutions/Cosmic-Dev01.dart) 5.17 ms |
+| 13 | [Largest Prime factor](13_largest_prime_factor/README.md) | [link](https://www.geeksforgeeks.org/problems/largest-prime-factor2601/1) | [Cosmic-Dev01](13_largest_prime_factor/solutions/Cosmic-Dev01.dart) 90.7 ms |
+| 14 | [Modular Exponentiation](14_modular_exponentiation/README.md) | [link](https://www.geeksforgeeks.org/problems/modular-exponentiation-for-large-numbers5537/1) | [Cosmic-Dev01](14_modular_exponentiation/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | 15 | [nth Catalan Number](15_nth_catalan_number/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1) |  |
 | 16 | [Binomial Coefficient](16_binomial_coefficient/README.md) | [link](https://www.geeksforgeeks.org/problems/ncr1019/1) |  |
 | 17 | [Power Set](17_power_set/README.md) | [link](https://www.geeksforgeeks.org/problems/power-set-using-recursion/1) |  |
