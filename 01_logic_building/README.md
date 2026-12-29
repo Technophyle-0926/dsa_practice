@@ -53,7 +53,7 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Medium | 12 | [Prime Factorization](03_medium/12_prime_factorization/README.md) | [link](https://www.geeksforgeeks.org/problems/prime-factors5052/1) | [Cosmic-Dev01](03_medium/12_prime_factorization/solutions/Cosmic-Dev01.dart) 5.17 ms |
 | Medium | 13 | [Largest Prime factor](03_medium/13_largest_prime_factor/README.md) | [link](https://www.geeksforgeeks.org/problems/largest-prime-factor2601/1) | [Cosmic-Dev01](03_medium/13_largest_prime_factor/solutions/Cosmic-Dev01.dart) 90.7 ms |
 | Medium | 14 | [Modular Exponentiation](03_medium/14_modular_exponentiation/README.md) | [link](https://www.geeksforgeeks.org/problems/modular-exponentiation-for-large-numbers5537/1) | [Cosmic-Dev01](03_medium/14_modular_exponentiation/solutions/Cosmic-Dev01.dart) 0.00 ms |
-| Medium | 15 | [nth Catalan Number](03_medium/15_nth_catalan_number/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1) |  |
+| Medium | 15 | [nth Catalan Number](03_medium/15_nth_catalan_number/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1) | [Cosmic-Dev01](03_medium/15_nth_catalan_number/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | Medium | 16 | [Binomial Coefficient](03_medium/16_binomial_coefficient/README.md) | [link](https://www.geeksforgeeks.org/problems/ncr1019/1) |  |
 | Medium | 17 | [Power Set](03_medium/17_power_set/README.md) | [link](https://www.geeksforgeeks.org/problems/power-set-using-recursion/1) |  |
 | Hard | 1 | [Sieve of Eratosthenes](04_hard/01_sieve_of_eratosthenes/README.md) | [link](https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1) |  |
