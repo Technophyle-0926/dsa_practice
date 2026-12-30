@@ -44,5 +44,6 @@
   {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/12_prime_factorization","status":"pass","timeUs":5171,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/13_largest_prime_factor","status":"pass","timeUs":90704,"memoryMb":0.0,"points":100.0,"kind":"submit"},
   {"at":"2026-12-28T07:53:28Z","problem":"01_logic_building/03_medium/14_modular_exponentiation","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"},
-  {"at":"2026-12-29T05:08:46Z","problem":"01_logic_building/03_medium/15_nth_catalan_number","status":"pass","timeUs":4,"memoryMb":0.0,"points":100.0,"kind":"submit"}
+  {"at":"2026-12-29T05:08:46Z","problem":"01_logic_building/03_medium/15_nth_catalan_number","status":"pass","timeUs":4,"memoryMb":0.0,"points":100.0,"kind":"submit"},
+  {"at":"2026-12-30T05:21:12Z","problem":"01_logic_building/03_medium/16_binomial_coefficient","status":"pass","timeUs":0,"memoryMb":0.0,"points":100.0,"kind":"submit"}
 ]

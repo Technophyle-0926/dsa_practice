@@ -20,7 +20,7 @@ The record holder of a problem has its fastest passing solution. A record change
 
 | Contributor | Records held |
 |---|---|
-| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 25 |
+| [Cosmic-Dev01](progress/Cosmic-Dev01.md) | 26 |
 | [Technophyle-0926](progress/Technophyle-0926.md) | 16 |
 
 ### Logic Building
@@ -66,6 +66,7 @@ The record holder of a problem has its fastest passing solution. A record change
 | [Medium 13. Largest Prime factor](01_logic_building/03_medium/13_largest_prime_factor/README.md) | Cosmic-Dev01 | 90.7 ms | 2026-12-28 |
 | [Medium 14. Modular Exponentiation](01_logic_building/03_medium/14_modular_exponentiation/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-28 |
 | [Medium 15. nth Catalan Number](01_logic_building/03_medium/15_nth_catalan_number/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-29 |
+| [Medium 16. Binomial Coefficient](01_logic_building/03_medium/16_binomial_coefficient/README.md) | Cosmic-Dev01 | 0.00 ms | 2026-12-30 |
 
 ### Array
 
