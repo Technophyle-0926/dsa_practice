@@ -56,7 +56,7 @@ Source: [GeeksforGeeks – Logic Building Problems](https://www.geeksforgeeks.or
 | Medium | 15 | [nth Catalan Number](03_medium/15_nth_catalan_number/README.md) | [link](https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1) | [Cosmic-Dev01](03_medium/15_nth_catalan_number/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | Medium | 16 | [Binomial Coefficient](03_medium/16_binomial_coefficient/README.md) | [link](https://www.geeksforgeeks.org/problems/ncr1019/1) | [Cosmic-Dev01](03_medium/16_binomial_coefficient/solutions/Cosmic-Dev01.dart) 0.00 ms |
 | Medium | 17 | [Power Set](03_medium/17_power_set/README.md) | [link](https://www.geeksforgeeks.org/problems/power-set-using-recursion/1) | [Cosmic-Dev01](03_medium/17_power_set/solutions/Cosmic-Dev01.dart) 47.8 ms |
-| Hard | 1 | [Sieve of Eratosthenes](04_hard/01_sieve_of_eratosthenes/README.md) | [link](https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1) |  |
+| Hard | 1 | [Sieve of Eratosthenes](04_hard/01_sieve_of_eratosthenes/README.md) | [link](https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1) | [Cosmic-Dev01](04_hard/01_sieve_of_eratosthenes/solutions/Cosmic-Dev01.dart) 403 ms |
 | Hard | 2 | [Super Prime](04_hard/02_super_prime/README.md) | [link](https://www.geeksforgeeks.org/problems/super-primes2443/1) |  |
 | Hard | 3 | [Clock Angle](04_hard/03_clock_angle/README.md) | [link](https://www.geeksforgeeks.org/problems/angle-between-hour-and-minute-hand0545/1) |  |
 | Hard | 4 | [Tower of Hanoi](04_hard/04_tower_of_hanoi/README.md) | [link](https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1) |  |

@@ -3,7 +3,7 @@
 <!-- progress:start -->
 | # | Problem | GfG | Solved by |
 |---|---|---|---|
-| 1 | [Sieve of Eratosthenes](01_sieve_of_eratosthenes/README.md) | [link](https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1) |  |
+| 1 | [Sieve of Eratosthenes](01_sieve_of_eratosthenes/README.md) | [link](https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1) | [Cosmic-Dev01](01_sieve_of_eratosthenes/solutions/Cosmic-Dev01.dart) 403 ms |
 | 2 | [Super Prime](02_super_prime/README.md) | [link](https://www.geeksforgeeks.org/problems/super-primes2443/1) |  |
 | 3 | [Clock Angle](03_clock_angle/README.md) | [link](https://www.geeksforgeeks.org/problems/angle-between-hour-and-minute-hand0545/1) |  |
 | 4 | [Tower of Hanoi](04_tower_of_hanoi/README.md) | [link](https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1) |  |

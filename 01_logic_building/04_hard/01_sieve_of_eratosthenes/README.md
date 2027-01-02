@@ -52,5 +52,7 @@ See the [solutions/](solutions/) folder for everyone's solutions.
 
 Test it on your computer first: `./dsa test logic_building hard 1`
 
-_No solutions yet._
+| # | Contributor | Result | Time | Extra memory | Points |
+|---|---|---|---|---|---|
+| 1 | Cosmic-Dev01 | ✅ 38/38 | 403 ms | 20.7 MB | 100.0 |
 <!-- results:end -->
